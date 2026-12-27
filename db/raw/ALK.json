@@ -1,0 +1,1825 @@
+{
+ "id": "ENSG00000171094",
+ "approvedSymbol": "ALK",
+ "approvedName": "ALK receptor tyrosine kinase",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Neuronal receptor tyrosine kinase that is essentially and transiently expressed in specific regions of the central and peripheral nervous systems and plays an important role in the genesis and differentiation of the nervous system (PubMed:11121404, PubMed:11387242, PubMed:16317043, PubMed:17274988, PubMed:30061385, PubMed:34646012, PubMed:34819673). Also acts as a key thinness protein involved in the resistance to weight gain: in hypothalamic neurons, controls energy expenditure acting as a negative regulator of white adipose tissue lipolysis and sympathetic tone to fine-tune energy homeostasis (By similarity). Following activation by ALKAL2 ligand at the cell surface, transduces an extracellular signal into an intracellular response (PubMed:30061385, PubMed:33411331, PubMed:34646012, PubMed:34819673). In contrast, ALKAL1 is not a potent physiological ligand for ALK (PubMed:34646012). Ligand-binding to the extracellular domain induces tyrosine kinase activation, leading to activation of the mitogen-activated protein kinase (MAPK) pathway (PubMed:34819673). Phosphorylates almost exclusively at the first tyrosine of the Y-x-x-x-Y-Y motif (PubMed:15226403, PubMed:16878150). Induces tyrosine phosphorylation of CBL, FRS2, IRS1 and SHC1, as well as of the MAP kinases MAPK1/ERK2 and MAPK3/ERK1 (PubMed:15226403, PubMed:16878150). ALK activation may also be regulated by pleiotrophin (PTN) and midkine (MDK) (PubMed:11278720, PubMed:11809760, PubMed:12107166, PubMed:12122009). PTN-binding induces MAPK pathway activation, which is important for the anti-apoptotic signaling of PTN and regulation of cell proliferation (PubMed:11278720, PubMed:11809760, PubMed:12107166). MDK-binding induces phosphorylation of the ALK target insulin receptor substrate (IRS1), activates mitogen-activated protein kinases (MAPKs) and PI3-kinase, resulting also in cell proliferation induction (PubMed:12122009). Drives NF-kappa-B activation, probably through IRS1 and the activation of the AKT serine/threonine kinase (PubMed:15226403, PubMed:16878150). Recruitment of IRS1 to activated ALK and the activation of NF-kappa-B are essential for the autocrine growth and survival signaling of MDK (PubMed:15226403, PubMed:16878150). May function as regulator of gastric epithelial differentiation (By similarity). {ECO:0000250|UniProtKB:P97793, ECO:0000269|PubMed:11121404, ECO:0000269|PubMed:11278720, ECO:0000269|PubMed:11387242, ECO:0000269|PubMed:11809760, ECO:0000269|PubMed:12107166, ECO:0000269|PubMed:12122009, ECO:0000269|PubMed:15226403, ECO:0000269|PubMed:16317043, ECO:0000269|PubMed:16878150, ECO:0000269|PubMed:17274988, ECO:0000269|PubMed:30061385, ECO:0000269|PubMed:33411331, ECO:0000269|PubMed:34646012, ECO:0000269|PubMed:34819673}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Plasma membrane"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": true
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 12,
+  "rows": [
+   {
+    "id": "0bc05cf8965dc0c41e86823839ffb1914ab37f8322143846f53363f256c031d7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "LORLATINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "EML4-ALK inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ganglioneuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastasis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse midline glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "0cd0093fe99cf4cc7f90a8cc3dbb6664d940dd42650d800bde418338308ea9c3",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PLB1003",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "EML4-ALK inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "1713f75868dcad4961c6b42c58c2862eb7de9b705a8b0a8174f31a9f2b74c2e5",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ALECTINIB HYDROCHLORIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "EML4-ALK inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "212c773ca607dae6e54a9e4e7946dcc0a6093c3c728c66224396345959ad61d9",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "BRIGATINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "meningioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ependymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Vestibular schwannoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "inflammatory myofibroblastic tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory myofibroblastic tumor"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "257083ae3972a0260543563950f92e09fefc3c188985fa210f2e4bd39880e868",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CRIZOTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "EML4-ALK inhibitor"
+       },
+       {
+        "mechanismOfAction": "NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor) inhibitor"
+       },
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Hepatocyte growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage-stimulating protein receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Proto-oncogene tyrosine-protein kinase ROS inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "inflammatory myofibroblastic tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "papillary renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland follicular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gallbladder carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hereditary diffuse gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Familial gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Familial gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "NF2-related schwannomatosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Vestibular schwannoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "bone cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung signet ring cell carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "464089e78318e28f0f8f1cffd513342ac42ab6af94d85c619851db2b7356340f",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "ENSARTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "5465cab6eab0a07d22eb33f2221d3e81fdac3be15a30e5716a88b1a2a2e99534",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "ASP-3026",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7d8532574e0541cac1138700bf40f3c0c266588660668bfc3f54ce925dec2e15",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "CONTELTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Focal adhesion kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Protein tyrosine kinase 2 beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Insulin-like growth factor I receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "964ac58e5d0134dee2093af1464587144de4f4decc1686fe8b9f1cc059febd8e",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ENTRECTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Proto-oncogene tyrosine-protein kinase ROS inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "childhood malignant neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "invasive lobular breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland follicular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "poorly differentiated thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary brain neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "d41d1f13edd6c05b7f3e183982f05dfd48933bbb0dd83dbf5229efbac847b566",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "CEP-37440",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Focal adhesion kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e5a76f7dc3df70376519adfed67bab770728f1f59dffb56cedce45dc3b5edb3f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CERITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor) inhibitor"
+       },
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "EML4-ALK inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory myofibroblastic tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "faed2105fbd6f082da57ed6e42e54bd30fa6a685dcb4f8f2e4304e0abd2048f3",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ALECTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "EML4-ALK inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "childhood malignant neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastatic malignant neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "bone cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung signet ring cell carcinoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1443,
+  "rows": [
+   {
+    "disease": {
+     "name": "neuroblastoma"
+    },
+    "score": 0.8374556622539696
+   },
+   {
+    "disease": {
+     "name": "neuroblastoma, susceptibility to, 3"
+    },
+    "score": 0.7604815179686226
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.7570645963200133
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.7252841408209163
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.6613767706578668
+   },
+   {
+    "disease": {
+     "name": "lung cancer"
+    },
+    "score": 0.538289831012769
+   },
+   {
+    "disease": {
+     "name": "anaplastic large cell lymphoma"
+    },
+    "score": 0.5146202800833017
+   },
+   {
+    "disease": {
+     "name": "lung adenocarcinoma"
+    },
+    "score": 0.48815936360962275
+   }
+  ]
+ }
+}

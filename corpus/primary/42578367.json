@@ -1,0 +1,10 @@
+{
+ "pmid": "42578367",
+ "doi": "10.1093/nar/gkag783",
+ "title": "Sam68 stimulates polymerase theta-mediated end-joining by suppressing poison exon inclusion in Polq mRNA.",
+ "abstract": "Polymerase theta-mediated end-joining (TMEJ) is a stand-alone mutagenic DNA double-strand break (DSB) repair pathway that becomes critical when high-fidelity repair is compromised. Although the enzymatic mechanism of TMEJ has been extensively studied in recent years, its regulation remains poorly understood. Here, we identify and characterize the RNA-binding protein Sam68 (also known as Khdrbs1) as a modulator of TMEJ in mammalian cells. We demonstrate that Sam68 is required for proper expression of Polq, the gene encoding polymerase theta (Polθ), the central factor in TMEJ; loss of Sam68 results in reduced TMEJ at CRISPR-induced DSBs. Mechanistically, Sam68 promotes correct splicing of Polq messenger RNA by suppressing the inclusion of a conserved poison exon (PE) that introduces a premature termination codon in the transcript. This function depends on the RNA-binding domain of Sam68. Genetic deletion of the PE restores Polq expression and rescues TMEJ activity in Sam68-depleted cells. Together, these findings establish alternative splicing as a direct mechanism controlling TMEJ capacity and reveal a conserved regulatory mechanism that tunes mutagenic DSB repair through modulation of Polθ abundance.",
+ "retrieved_at": "2026-09-13T16:57:25",
+ "url": "https://europepmc.org/article/MED/42578367",
+ "corrections": [],
+ "sha256": "cc50de968b7ea1babf86b94d3f70471066c9fd16344ba08e210f8db334341e7a"
+}

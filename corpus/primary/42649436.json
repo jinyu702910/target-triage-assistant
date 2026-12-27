@@ -1,0 +1,10 @@
+{
+ "pmid": "42649436",
+ "doi": "10.1007/s10637-026-01633-z",
+ "title": "Inhibition of SHP2 enhances the effects of selective receptor tyrosine kinase inhibitors in untreated preclinical models of RET-mutated thyroid cancer.",
+ "abstract": "RET rearrangements and activating point mutations are major oncogenic drivers in thyroid cancer. Although selective RET inhibitors such as selpercatinib (LOXO-292) and pralsetinib (BLU-667) induce significant clinical responses, adaptive resistance frequently arises through reactivation of MAPK signaling. The molecular mechanisms underlying sustained ERK activation in residual RET-mutated thyroid cancer cells remain incompletely defined. Here, we investigated whether SHP2 mediates adaptive ERK reactivation following RET inhibition. RET-mutated thyroid cancer cell lines (TPC-1 and TT) were treated with selective RET inhibitors alone or in combination with the SHP2 inhibitor SHP099. RET inhibition initially suppressed ERK phosphorylation and was followed by compensatory transcriptional upregulation of multiple receptor tyrosine kinases, including MET, EGFR, FGFR2, and PDGFRB, together with ERK reactivation. Pharmacologic inhibition or knockdown of SHP2 attenuated this adaptive MAPK response and sustained ERK suppression. Combined targeting of RET and SHP2 significantly reduced cell proliferation in vitro and produced marked tumor growth inhibition in a TPC-1 xenograft model without significant loss of body weight. These findings support SHP2 as an important mediator of adaptive ERK reactivation following RET inhibition. Dual blockade of RET and SHP2 produces more durable MAPK pathway suppression and enhances antitumor efficacy in the models tested, providing a rationale for further evaluation of this combination in RET-altered thyroid cancer.",
+ "retrieved_at": "2026-09-13T16:59:55",
+ "url": "https://europepmc.org/article/MED/42649436",
+ "corrections": [],
+ "sha256": "d2aebeee95c6071a4d19f4df61d58e2b0a247b63f89f8aa89ea3799cc726d546"
+}

@@ -1,0 +1,3358 @@
+{
+ "id": "ENSG00000163599",
+ "approvedSymbol": "CTLA4",
+ "approvedName": "cytotoxic T-lymphocyte associated protein 4",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Inhibitory receptor acting as a major negative regulator of T-cell responses (PubMed:11279501, PubMed:11279502, PubMed:16551244, PubMed:1714933, PubMed:18641304, PubMed:28484017). Acts as a decoy receptor: the affinity of CTLA4 for its natural B7 family ligands, CD80 and CD86, is considerably stronger than the affinity of their cognate stimulatory coreceptor CD28 (PubMed:11279501, PubMed:11279502, PubMed:16551244, PubMed:1714933, PubMed:28484017). {ECO:0000269|PubMed:11279501, ECO:0000269|PubMed:11279502, ECO:0000269|PubMed:1714933, ECO:0000269|PubMed:18641304, ECO:0000269|PubMed:28484017, ECO:0000303|PubMed:16551244}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 6,
+  "rows": [
+   {
+    "id": "1d9d20a4b6f279fb27d3fc6f267c20f8aab7ac716bee977fa85c9ba61c86e989",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "QUAVONLIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cytotoxic T-lymphocyte protein 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "253f4f66ba39c3cddfd9d7f311334df6149b8c167f94a4ebdc537e410c05c9e4",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ZALIFRELIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cytotoxic T-lymphocyte protein 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "angiosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse midline glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3d27341797d92af5aaf92362c2b22751f1add0a77b70f804edebf62478e09ae0",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "CADONILIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Programmed cell death protein 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cytotoxic T-lymphocyte protein 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "intrahepatic cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vulva cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bile duct adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pleural mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian clear cell cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cervical squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenosquamous carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "liposarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "leptomeningeal metastasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mucosal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4501550a2aac308fe20a1d97855b4873295043c65412bc82113c785322d754ac",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "ERFONRILIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cytotoxic T-lymphocyte protein 4 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Programmed cell death 1 ligand 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thymic carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "digestive system cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "f017ca50092aa33b80aef31c4bef1081cc1b81d322718766535f3c8becc518b7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "IPILIMUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cytotoxic T-lymphocyte protein 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "metastatic melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pleural mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urogenital neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic malignant neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "synovial sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mucosal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "Merkel cell skin cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "meningioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gestational trophoblastic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "seminoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gallbladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "angiosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "choriocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung sarcomatoid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vulva cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneal mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian clear cell cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "teratoma with malignant transformation"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian germ cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenal cortex carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "oral cavity squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "granulosa cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "duodenum cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "intestinal neuroendocrine tumor G1"
+      }
+     },
+     {
+      "disease": {
+       "name": "bronchial endocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "intrahepatic cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vaginal carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "leptomeningeal metastasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acral lentiginous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colon adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ependymoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenoid cystic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary duct carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney medullary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "dedifferentiated liposarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "undifferentiated pleomorphic sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenal cortex carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian clear cell cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "large cell neuroendocrine carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "oropharynx squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ocular melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mismatch repair cancer syndrome 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "pituitary tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "carcinosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myxofibrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rectum adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gliosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "vaginal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyosarcoma of the corpus uteri"
+      }
+     },
+     {
+      "disease": {
+       "name": "gallbladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vulvar squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine carcinosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pleural mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bladder transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcomatoid mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Ewing sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdomyosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "vaginal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Merkel cell skin cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "penile cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "testicular cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "epithelioid sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "chordoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "atypical teratoid rhabdoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "desmoid tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "squamous cell carcinoma of penis"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder small cell neuroendocrine carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bladder squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mixed phenotype acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "precursor B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "histiocytic and dendritic cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "uterine cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fibrolamellar hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant peripheral nerve sheath tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Richter syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "leptomeningeal metastasis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "undifferentiated (embryonal) sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cervical squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "f81b98c8529ace1f7bbf675af7d90ccab8382a14c317896b816f9bca19a8f70d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TREMELIMUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cytotoxic T-lymphocyte protein 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urogenital neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic malignant neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatitis C virus infection"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pleural mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "alveolar soft part sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "undifferentiated pleomorphic sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "synovial sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liposarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chordoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "angiosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mucosal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acral lentiginous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "germ cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "bladder transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "oropharynx cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gallbladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "oropharynx squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "intrahepatic cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urogenital neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "Merkel cell skin cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary cutaneous T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vaginal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vulvar squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "oral cavity squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bladder carcinoma in situ"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bladder transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fallopian tube carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peritoneum cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vaginal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "female reproductive organ cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "vulva cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "bladder transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1709,
+  "rows": [
+   {
+    "disease": {
+     "name": "autoimmune lymphoproliferative syndrome due to CTLA4 haploinsufficiency"
+    },
+    "score": 0.7994303807938373
+   },
+   {
+    "disease": {
+     "name": "Hashimoto thyroiditis"
+    },
+    "score": 0.6708598482383632
+   },
+   {
+    "disease": {
+     "name": "systemic lupus erythematosus"
+    },
+    "score": 0.6226474062944009
+   },
+   {
+    "disease": {
+     "name": "melanoma"
+    },
+    "score": 0.6118633859465845
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.6092189317903295
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.6062645590621728
+   },
+   {
+    "disease": {
+     "name": "rheumatoid arthritis"
+    },
+    "score": 0.6031915353349491
+   },
+   {
+    "disease": {
+     "name": "hypothyroidism"
+    },
+    "score": 0.5890715307163977
+   }
+  ]
+ }
+}

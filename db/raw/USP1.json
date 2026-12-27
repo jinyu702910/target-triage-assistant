@@ -1,0 +1,216 @@
+{
+ "id": "ENSG00000162607",
+ "approvedSymbol": "USP1",
+ "approvedName": "ubiquitin specific peptidase 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Negative regulator of DNA damage repair which specifically deubiquitinates monoubiquitinated FANCD2 (PubMed:15694335). Also involved in PCNA-mediated translesion synthesis (TLS) by deubiquitinating monoubiquitinated PCNA (PubMed:16531995, PubMed:20147293). Has almost no deubiquitinating activity by itself and requires the interaction with WDR48 to have a high activity (PubMed:18082604, PubMed:26388029). {ECO:0000269|PubMed:15694335, ECO:0000269|PubMed:16531995, ECO:0000269|PubMed:18082604, ECO:0000269|PubMed:20147293, ECO:0000269|PubMed:26388029}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 409,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.4466737394258174
+   },
+   {
+    "disease": {
+     "name": "metabolic disease"
+    },
+    "score": 0.31492625130519786
+   },
+   {
+    "disease": {
+     "name": "Hypercholesterolemia"
+    },
+    "score": 0.25966518387510956
+   },
+   {
+    "disease": {
+     "name": "familial hyperlipidemia"
+    },
+    "score": 0.23472755832732445
+   },
+   {
+    "disease": {
+     "name": "gastric ulcer"
+    },
+    "score": 0.22016157058077124
+   },
+   {
+    "disease": {
+     "name": "hemorrhage"
+    },
+    "score": 0.22016157058077124
+   },
+   {
+    "disease": {
+     "name": "metabolic syndrome"
+    },
+    "score": 0.2082855368861432
+   },
+   {
+    "disease": {
+     "name": "diabetes mellitus"
+    },
+    "score": 0.17343175747858636
+   }
+  ]
+ }
+}

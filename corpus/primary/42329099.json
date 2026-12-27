@@ -1,0 +1,10 @@
+{
+ "pmid": "42329099",
+ "doi": "10.1158/2159-8290.cd-25-0477",
+ "title": "EML4-ALK mediates resistance to KRAS G12C inhibition and induces an oncogenic dependency by rewiring signaling through the wild-type RAS pathway.",
+ "abstract": "KRAS mutations are common oncogenic drivers in human cancers, with the KRASG12C variant being a key target in lung adenocarcinoma (LUAD). Despite the FDA approval of KRASG12C-selective inhibitors, their clinical efficacy has been limited, as evidenced by trials showing modest response rates and resistance development through the selection of acquired genomic alterations. Our study explores the mechanisms underlying acquired EML4-ALK fusion in KRASG12C-driven tumors developing resistance to KRASG12C inhibitors and potential therapeutic strategies to overcome it. Our findings reveal that combined ALK/KRASG12C inhibition is an effective therapeutic approach in this context. Moreover, we observed that KRASG12C/EML4-ALK tumor cells kept under constant pressure with KRASG12C inhibitors exhibit sensitivity to single-agent ALK inhibitors, suggesting a potential for rationally designed sequential treatments. Mechanistically, EML4-ALK bypasses KRASG12C inhibition by activating wild-type RAS, highlighting an additional therapeutic opportunity for multi-selective RAS inhibitors under clinical investigation.",
+ "retrieved_at": "2026-09-13T16:04:55",
+ "url": "https://europepmc.org/article/MED/42329099",
+ "corrections": [],
+ "sha256": "6c4ec188f819126dfa13ccfe5e1c4b8b07155ff10f84ef8d35f93ab1c5c1e647"
+}

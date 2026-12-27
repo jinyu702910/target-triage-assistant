@@ -1,0 +1,325 @@
+{
+ "id": "ENSG00000097046",
+ "approvedSymbol": "CDC7",
+ "approvedName": "cell division cycle 7",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Kinase involved in initiation of DNA replication. Phosphorylates critical substrates that regulate the G1/S phase transition and initiation of DNA replication, such as MCM proteins and CLASPIN. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Cytokinetic bridge"
+  },
+  {
+   "location": "Mitotic spindle"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 3,
+  "rows": [
+   {
+    "id": "438db4e894623c1feeb0fb9366686fb7d9214047d3234159cb075a01e350cd28",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "BMS-863233",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cell division cycle 7-related protein kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "aab2169db38186ef1f8c75f047f69c227bacf09e56f967b187cde78816e8e777",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SIMUROSERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cell division cycle 7-related protein kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Ewing sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e1da97d5795d3947771fda19e6f2fb88d3d370562e9af0768fcaf3e1ee813fb6",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "NMS-1116354",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cell division cycle 7-related protein kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 211,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.5286737160193914
+   },
+   {
+    "disease": {
+     "name": "open-angle glaucoma"
+    },
+    "score": 0.3017125474796212
+   },
+   {
+    "disease": {
+     "name": "Cachexia"
+    },
+    "score": 0.2943526532459737
+   },
+   {
+    "disease": {
+     "name": "glaucoma"
+    },
+    "score": 0.29313975525786184
+   },
+   {
+    "disease": {
+     "name": "pathological myopia"
+    },
+    "score": 0.2861902578011278
+   },
+   {
+    "disease": {
+     "name": "liver disorder"
+    },
+    "score": 0.26129051842331186
+   },
+   {
+    "disease": {
+     "name": "hypotensive disorder"
+    },
+    "score": 0.2572014502074291
+   },
+   {
+    "disease": {
+     "name": "scleritis"
+    },
+    "score": 0.19584318999007377
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "pmid": "42481500",
+ "doi": "10.1038/s41467-026-75883-z",
+ "title": "Quiescent tumor cells shape the immunosuppressive microenvironment in pancreatic cancer.",
+ "abstract": "Immunotherapy, including chimeric antigen receptor (CAR) T-cell therapy, has limited activity in pancreatic ductal adenocarcinoma (PDAC). Using orthotopic PDAC mouse models, we identified a rare population of quiescent PDAC cells that increases after CAR-T cell therapy and exhibits relatively higher clonogenic growth and self-renewal potential than bulk tumor cells. These quiescent cells express high levels of Epiregulin (EREG), a secreted ligand for EGFR and ErbB4, and induce an immunosuppressive tumor microenvironment by increasing the frequency of ErbB4-expressing tumor-associated macrophages. Using complementary genetic and pharmacologic approaches, we demonstrate that targeting EREG enhances the sensitivity of quiescent tumor cells and PDAC tumors to CAR T-cell therapy, resulting in reduced relapse and improved overall survival. These findings support a model in which rare quiescent tumor cells contribute to remodeling of the PDAC tumor microenvironment through EREG-associated signaling and suggest that EREG inhibition may enhance the efficacy of adoptive cellular immunotherapy in this disease.",
+ "retrieved_at": "2026-09-13T16:31:17",
+ "url": "https://europepmc.org/article/MED/42481500",
+ "corrections": [],
+ "sha256": "5492aff29499e61f0cbf4c771a22d3f658868cc1edc9bb176d01f850d2216e3b"
+}

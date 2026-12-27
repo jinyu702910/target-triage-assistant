@@ -1,0 +1,10 @@
+{
+ "pmid": "42675086",
+ "doi": "10.1038/s41467-026-76339-0",
+ "title": "Discovery of a covalent FGFR2-selective inhibitor overcoming clinically-acquired resistance mutations.",
+ "abstract": "Abnormal activation of fibroblast growth factor receptor 2 (FGFR2) drives tumorigenesis in various cancers. Clinical use of pan-FGFR inhibitors is limited due to emerging acquired resistance mutations within the FGFR2 kinase domain and adverse effects associated with FGFR1/4 off-target inhibition. Herein, we describe the structure-based discovery of LC-F2-1, an FGFR2-selective inhibitor that demonstrates irreversible covalent binding to the P-loop. Cellular assays confirm the high selectivity of LC-F2-1 for FGFR2 over FGFR1 and FGFR4, along with potent inhibition of FGFR2 signaling. LC-F2-1 maintains strong activity against clinically observed FGFR2 resistance variants, including gatekeeper, molecular brake, and activation loop variants. X-ray crystallography reveals conformational rearrangement of the kinase domain by LC-F2-1, which overcomes the recalcitrant V565F gatekeeper mutation. In vivo, LC-F2-1 induces tumor regression in xenograft models harboring FGFR2 resistance mutations without affecting serum phosphate levels. In this work, we identify LC-F2-1 as a therapeutic candidate for FGFR2-driven cancers.",
+ "retrieved_at": "2026-09-13T16:32:33",
+ "url": "https://europepmc.org/article/MED/42675086",
+ "corrections": [],
+ "sha256": "74d13572f4c20482a485bad4ad41c4665c035566ba59df5d85dd2e4cec060514"
+}

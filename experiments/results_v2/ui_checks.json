@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "143 targets present; offline exact resolver rejects wrong variant",
+    "all 12 cached examples render their Python-generated answers",
+    "uncached offline question is not guessed or executed",
+    "five views render; mobile viewport has no page overflow",
+    "all 50 local API answers equal direct Python answers on current product corpus",
+    "browser live QA: sample size succeeds and wrong-cancer question is refused",
+    "self-contained report and both figures render"
+  ],
+  "javascript_errors": [],
+  "browser": "headless Edge; isolated profile",
+  "screenshots": "experiments\\results_v2\\screenshots"
+}

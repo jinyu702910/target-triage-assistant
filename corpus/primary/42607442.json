@@ -1,0 +1,10 @@
+{
+ "pmid": "42607442",
+ "doi": "10.1016/j.bioorg.2026.110385",
+ "title": "Design, synthesis, and evaluation of aminopyrazolopyrimidopyridone derivatives as RET<sup>V804M</sup> and RET<sup>G810C</sup> inhibitors based on a \"chemical adaptation\" strategy.",
+ "abstract": "Oncogenic conversion of the RET (rearranged during transfection) tyrosine kinase is a well-recognized drug target for cancer treatment. Despite the FDA approval of two selective second-generation RET inhibitors, selpercatinib and pralsetinib, acquired resistance through solvent-front mutations has been identified rapidly. RET G810  mutations at the solvent front site have been identified as the major on-target mutations contributing to resistance against selpercatinib and pralsetinib. Therefore, the development of next-generation RET inhibitors to overcome acquired solvent-front resistance mutations is urgently needed. In this study, a class of aminopyrazolpyrimidopyridone derivatives, such as RET V804M  gatekeeper mutations and RET G810C  solvent-front mutant inhibitors, were designed and synthesized to overcome resistance to second-generation RET inhibitors. One of the optimal compounds, 11ic, inhibited the proliferation of BaF3 cells harboring the CCDC6-RET V804M  and CCDC6-RET G810C  mutations, with IC 50  values of 0.0208 μM and 0.096 μM, respectively. It presented a favorable oral pharmacokinetic profile, with an oral bioavailability of 26.9%, which exceeded that of our previously reported compound. Compound 11ic might be a promising lead compound for the development of novel RET V804M  and RET G810C  inhibitors to overcome clinical acquired resistance.",
+ "retrieved_at": "2026-09-13T17:00:03",
+ "url": "https://europepmc.org/article/MED/42607442",
+ "corrections": [],
+ "sha256": "5cbd78957066c385f51c66fcbb91692327407917959f8ddc9514cb34232d2601"
+}

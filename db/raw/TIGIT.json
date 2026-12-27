@@ -1,0 +1,927 @@
+{
+ "id": "ENSG00000181847",
+ "approvedSymbol": "TIGIT",
+ "approvedName": "T cell immunoreceptor with Ig and ITIM domains",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Inhibitory receptor that plays a role in the modulation of immune responses. Suppresses T-cell activation by promoting the generation of mature immunoregulatory dendritic cells (PubMed:19011627). Upon binding to its ligands PVR/CD155 or NECTIN2/CD112, which are expressed on antigen-presenting cells, sends inhibitory signals to the T-cell or NK cell. Mechanistically, interaction with ligand leads to phosphorylation of the cytoplasmic tail by Src family tyrosine kinases such as FYN or LCK, allowing subsequent binding to adapter GRB2 and SHIP1/INPP5D. In turn, inhibits PI3K and MAPK signaling cascades (PubMed:23154388). In addition, associates with beta-arrestin-2/ARRB2 to recruit SHIP1/INPP5D that suppresses autoubiquitination of TRAF6 and subsequently inhibits NF- kappa-B signaling pathway (PubMed:24817116). Also acts as a receptor for NECTIN4 to inhibit NK cell cytotoxicity (PubMed:32503945). {ECO:0000269|PubMed:19011627, ECO:0000269|PubMed:23154388, ECO:0000269|PubMed:24817116, ECO:0000269|PubMed:32503945}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": true
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 7,
+  "rows": [
+   {
+    "id": "29e665ec433a72228ca2950cbf6cec8d4004bc0941addcb9721badef280f5678",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "OCIPERLIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell immunoreceptor with Ig and ITIM domains inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "54d9f5451178f577d7c2f70f57c7066b804040101f95a22415970c6e306746da",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "TIRAGOLUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell immunoreceptor with Ig and ITIM domains inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urogenital neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "oral cavity squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "765d7e7bd239a3b513964e1657fc70de6a5b6628f91522edbd4c102d4e045a62",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "DOMVANALIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell immunoreceptor with Ig and ITIM domains inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peritoneal mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thymic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gestational trophoblastic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neuroendocrine tumor, grade 1/2"
+      }
+     },
+     {
+      "disease": {
+       "name": "thymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "a35244506874489af23ce452c1970f6de2ecf7be847fa565ba7375a063a5c81f",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "ASP-8374",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell immunoreceptor with Ig and ITIM domains antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "be39ae2b937ff811962ab331f704d50bc362a9156bf0eb2278b8e4cd1e8bb768",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ETIGILIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell immunoreceptor with Ig and ITIM domains inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "ovarian clear cell cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c5afcaba02a1b247b56d12f8b58418a03cb3c81f3f04dae0c7505270b0e21e53",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "IBI-939",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell immunoreceptor with Ig and ITIM domains inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ddf21435bc63a5f38fe70d058a4d4dc2954a48a3b4dc105960fe52663b9321a5",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "VIBOSTOLIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell immunoreceptor with Ig and ITIM domains antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bladder carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 606,
+  "rows": [
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.4232626960881227
+   },
+   {
+    "disease": {
+     "name": "small cell lung carcinoma"
+    },
+    "score": 0.3816158335876107
+   },
+   {
+    "disease": {
+     "name": "esophageal squamous cell carcinoma"
+    },
+    "score": 0.3482520672188868
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.331753602068451
+   },
+   {
+    "disease": {
+     "name": "melanoma"
+    },
+    "score": 0.3190104889245572
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.3186986640949906
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.3076471989751612
+   },
+   {
+    "disease": {
+     "name": "gastric adenocarcinoma"
+    },
+    "score": 0.29158276369105923
+   }
+  ]
+ }
+}

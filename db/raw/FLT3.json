@@ -1,0 +1,5849 @@
+{
+ "id": "ENSG00000122025",
+ "approvedSymbol": "FLT3",
+ "approvedName": "fms related receptor tyrosine kinase 3",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Tyrosine-protein kinase that acts as a cell-surface receptor for the cytokine FLT3LG and regulates differentiation, proliferation and survival of hematopoietic progenitor cells and of dendritic cells. Promotes phosphorylation of SHC1 and AKT1, and activation of the downstream effector MTOR. Promotes activation of RAS signaling and phosphorylation of downstream kinases, including MAPK1/ERK2 and/or MAPK3/ERK1. Promotes phosphorylation of FES, FER, PTPN6/SHP, PTPN11/SHP-2, PLCG1, and STAT5A and/or STAT5B. Activation of wild-type FLT3 causes only marginal activation of STAT5A or STAT5B. Mutations that cause constitutive kinase activity promote cell proliferation and resistance to apoptosis via the activation of multiple signaling pathways. {ECO:0000269|PubMed:10080542, ECO:0000269|PubMed:11090077, ECO:0000269|PubMed:14504097, ECO:0000269|PubMed:16266983, ECO:0000269|PubMed:16627759, ECO:0000269|PubMed:18490735, ECO:0000269|PubMed:20111072, ECO:0000269|PubMed:21067588, ECO:0000269|PubMed:21262971, ECO:0000269|PubMed:21516120, ECO:0000269|PubMed:7507245}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Membrane; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Endoplasmic reticulum lumen"
+  },
+  {
+   "location": "Endoplasmic reticulum"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 45,
+  "rows": [
+   {
+    "id": "020894e4db58556277bcf05cffe373664526d337f54741bcba77c294a2a321f1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "QUIZARTINIB DIHYDROCHLORIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "13466dd80c51cf7257aba7f816bf91e5f8380bca8c500a817c6910ed454e8799",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "NINGETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Hepatocyte growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Proto-oncogene tyrosine-protein kinase MER inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor UFO inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "162404a143cb0d821034cb4d4ae37b6bcb9703d210ab4ef8cd818c07a2562536",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "CEP-2563",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Protein kinase C (PKC) inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "192989340867beae4d4a4e405c13983d889d1e0add024fd476cd4b867b9d9a9a",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "RUSERONTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase ABL inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "1c6fd420c41ca5a23183c6098569c8d7a24fc858805b0c3989962843daa7d419",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "PACRITINIB CITRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Activin receptor type-1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Interleukin-1 receptor-associated kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     }
+    ]
+   },
+   {
+    "id": "1f54a0dba4003564e404319e25d64739441f5aaaac089a577475c13d7bdaf69a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "FORETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TIE-2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Hepatocyte growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "papillary renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2cb1453c6f72e781317332d0f9d58e61275e4b0088bb93575e98f8a56ed20adb",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CM-082",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mucosal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "wet macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "365f95252a536ac91990c63728dba85a7585cfb48c1492aedc68ea73cdf67065",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "PACRITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Activin receptor type-1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Interleukin-1 receptor-associated kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "marginal zone lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoplasmacytic lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sezary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary cutaneous T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mycosis fungoides"
+      }
+     },
+     {
+      "disease": {
+       "name": "angioimmunoblastic T-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "VEXAS syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Waldenstrom macroglobulinemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Thrombocytopenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoproliferative syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "VEXAS syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3ae87c7c63dcb4e9815e632a35dee4ba183ce9adc354e43295676419097b6576",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "AT-9283",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase ABL inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis with myeloid metaplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3bf0ad82182c2e6adb22283c587e58d911d1152b5823e5cebf2845b0c68860ad",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SUNITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor alpha inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "papillary renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "digestive system neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant germ cell tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenal cortex carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mucosal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acral lentiginous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemangioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemangiopericytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "meningioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic astrocytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenal gland pheochromocytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "grade III glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chromophobe renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "von Hippel-Lindau disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pheochromocytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "alveolar soft part sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thymic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian clear cell cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gliosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "age-related macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic macular edema"
+      }
+     },
+     {
+      "disease": {
+       "name": "retinal vein occlusion"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neuroendocrine tumor, grade 1/2"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Ebola hemorrhagic fever"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "clear cell sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "intimal sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "angiosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "dedifferentiated chondrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bone sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "extraskeletal myxoid chondrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "solitary fibrous tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "undifferentiated pleomorphic sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vascular sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemangioendothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "carcinosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "delirium"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hypertension"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3ed32170bf357c2391e72d7ec9135d942bb720269170024f2bce7d6be6a90655",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "AKN-028",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     }
+    ]
+   },
+   {
+    "id": "42cb9360d51ffcebef55590026bc52208384e8bb87e29d120a43bc9fe4b758f6",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "PEXIDARTINIB HYDROCHLORIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "tenosynovial giant cell tumor"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4f9b57ab46b9d95cbd5d331c91ece88b0d3a96efdca3fcc7bec4b640118ac61e",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "FEDRATINIB HYDROCHLORIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "50e5e7280f40d92fd6ae058318cbf4d0a18459b1f44db49f4afabd4e1b5ba380",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SUNITINIB MALATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "von Hippel-Lindau disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyosarcoma of the corpus uteri"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pleural mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "undifferentiated pleomorphic sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liposarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fibrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neuroendocrine tumor, grade 1/2"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "germ cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "papillary renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "carcinosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ocular melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Kaposi's sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bladder transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenoid cystic carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "nongerminomatous germ cell tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian clear cell cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ependymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "age-related macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic macular edema"
+      }
+     },
+     {
+      "disease": {
+       "name": "retinal vein occlusion"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hemangioma of retina"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5204f6386ca72b1de7b4fe077c7a3bd0bc3efe057990829bacc850c43d95a844",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MIDOSTAURIN",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Protein kinase C (PKC) inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mast cell leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mastocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic mastocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "juvenile myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mast cell leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "aggressive systemic mastocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic mastocytosis with an associated clonal hematologic non-mast cell lineage disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myeloid sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Myelodysplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "mast cell sarcoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "77abc87b751f1702fc8b974205c19c6ada34bc21f0cad276899797ddf4bfcb32",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "FF-10101",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "781bad003d4bb4c3cb763665cdbf89dc2ebada7370c410fde49fdbf5d269b1c6",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AMG553",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7a96976d935e65e9f37f316d83a824fa42968e2c0c38a4f8500bf1709a5a8d6a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ENMD-2076",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Fibroblast growth factor receptor 3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fibrolamellar hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "809fc072468b36a5e3a2cb679bba52c4e7cbf9bc741815c26f0f4c68ac47e07e",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RG-1530",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Fibroblast growth factor receptor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase PLK4 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Fibroblast growth factor receptor 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "8d6148a292e0f279b6862efefee0d5dba8778857b69b973c0712f7458537e24f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SORAFENIB TOSYLATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase RAF inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase B-raf inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cirrhosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "desmoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "desmoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneum cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "angiosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "epithelioid hemangioendothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bladder transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Wilms tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8f68ce3dcc60d236d864657e1da67c1c7769a4a5128c92b9411b9aaf2a8ab1f1",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "FAMITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "intrahepatic cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "mucosal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "936e6db3a0269a6e011ecfb8d9de97a98ed77eed233af4ed83b1c14c4c1fdb5b",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SU-014813",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "97c4baed26c81b7a1833ef6a0f5003d3dcead04498597304b3306ed1749d4a06",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "CRENOLANIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "mixed phenotype acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "97d2e7072293c133b094f4b92a20ca3715d603cbc5643fd102a0eb920bd85e91",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "PEXIDARTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "tenosynovial giant cell tumor, diffuse type"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "pigmented villonodular synovitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "tenosynovial giant cell tumor, diffuse type"
+      }
+     },
+     {
+      "disease": {
+       "name": "tenosynovial giant cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "tenosynovial giant cell tumor, diffuse type"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "mucosal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acral lentiginous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant peripheral nerve sheath tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "tenosynovial giant cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pigmented villonodular synovitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "tenosynovial giant cell tumor"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9d1d6733bac2e85a385eee00bea3d7018264778234cffee6ad430326aa1bf99e",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "C-1311",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "DNA topoisomerase II inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9ddc8bf8557a730f0a4a9510adfcb306c88530a12e84587c4e519578b3b1e5e4",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "KW-2449",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase ABL inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9ed5bb4caa76d3582e85ecc291225c5e1952f84d9c9b6499bffb947931433157",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "FLYSYN",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9eea1b3eabd977d74b453171573463937523230324812971315396d728f2fbfc",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "LESTAURTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Nerve growth factor receptor Trk-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor type 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "NT-3 growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "a0bd9dd6d168609f242e80aae642aabbda17d25be94f90259b29542255dfbb9a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "XL-999",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Fibroblast growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "a3d1bc665c41abc876b04dea73ece742fd9f445583223f31535fef4ce77dc637",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CDX-301",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "af8155af5a7f7e27a087eab3173cf13a0de40e338c89292b6072049ae8a082da",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "FEDRATINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic neutrophilic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "b2aef275d306ce538799dbcce21ec5d5f35461a44efb654d3d37bf67d57f70d6",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "GILTERITINIB FUMARATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor UFO inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "b69e91b77cbf0a3f2b4f0ff89f44f802436f39449288477f8e2948a0a505944d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "TANDUTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "grade III glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "bd7a37b0d2e8047cf03a0ffd8aa1d10aa05f8f347bc26bc3ab27ffdfb9077ada",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "QUIZARTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "childhood leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "beb9adf7125cdc33052894013a3f5a2e04dffdb44c2276f2bddafc72b2033ead",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "LINIFANIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "age-related macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c0eb58b39fe447d5d3be85dd3dbfdb140d1838ed62f22808232bde82a3e1e603",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "DOVITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Fibroblast growth factor receptor 3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "von Hippel-Lindau disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenoid cystic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenal cortex carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pheochromocytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland adenoid cystic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pleural mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c9096ec2ecd75f0106bca86c012a00e119e50af433f2b1506f712776b85039e2",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "4SC-203",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "d3e9df09e20a01513f358c6c38bf541298b28be03087aefec13e255b588b3314",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "AMUVATINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Hepatocyte growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor alpha inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e19ae680d4033e237f02660257a72216df06afd49d284206056f1ca2f2dd1397",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "GILTERITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor UFO inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor UFO inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "disease recurrence"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e780a7a0daa18d24ae94742880de2d7d1280476875a91f9bf309117e0023ccd0",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "CT-1578",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "ec9da95eedf3c534b3ec0c141fde2bb93ab5c2728196938bf767460e6ef13629",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ENMD-981693",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Fibroblast growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "SRC inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f41541002c026a8b7975d18ce7ea256e6f41b7ea8b775a2e63287237f5a850d4",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SORAFENIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase RAF inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase B-raf inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Neoplasm of the liver"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver and intrahepatic bile duct neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Portal vein thrombosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatoblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute monocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine carcinosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gallbladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peritoneum cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bronchioloalveolar carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bladder transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adrenal cortex carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bone sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bile duct cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "gallbladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "low-grade astrocytoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "keloid"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "collecting duct carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Ewing sarcoma/peripheral primitive neuroectodermal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "desmoplastic small round cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hermansky-Pudlak syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mixed phenotype acute leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gliosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic hepatitis B virus infection"
+      }
+     },
+     {
+      "disease": {
+       "name": "cirrhosis of liver"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland follicular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "poorly differentiated thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "carcinoma of liver and intrahepatic biliary tract"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "grade III glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "thrombotic disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rhabdoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "fibrolamellar hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Kaposi's sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "spindle cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenal gland cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "astrocytoma (excluding glioblastoma)"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic oligoastrocytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic oligodendroglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic astrocytoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute promyelocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenoid cystic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectum adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary cutaneous T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "angioimmunoblastic T-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cirrhosis of liver"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia of ambiguous lineage"
+      }
+     },
+     {
+      "disease": {
+       "name": "Barrett esophagus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "brain neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatobiliary neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f4a03b7ed24edc04d7c99d7f495e66790aa3d1d9ed51b182502e4a832712ba6a",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "ZOTIRACICLIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 7 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 9 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "anaplastic astrocytoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gliosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f4bcd8ff322b59e8a6ce842677ce79c9d159f560c7372eba414b06dff1278ae7",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "IMC-EB10",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f88c0b66a55da0a97b466b5767786643a69068cfbb628c6e4bc21c88e9e4a5ba",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AS-602868",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Inhibitor of nuclear factor kappa B kinase beta subunit inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 959,
+  "rows": [
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.8354100756215777
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.6671636191459757
+   },
+   {
+    "disease": {
+     "name": "gastrointestinal stromal tumor"
+    },
+    "score": 0.6518163734476127
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.6467863369246982
+   },
+   {
+    "disease": {
+     "name": "renal cell carcinoma"
+    },
+    "score": 0.6422357356970931
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.6309271689233309
+   },
+   {
+    "disease": {
+     "name": "myelofibrosis"
+    },
+    "score": 0.6244097365111229
+   },
+   {
+    "disease": {
+     "name": "acute lymphoblastic leukemia"
+    },
+    "score": 0.6022771884468645
+   }
+  ]
+ }
+}

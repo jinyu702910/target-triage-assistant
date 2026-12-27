@@ -1,0 +1,283 @@
+{
+ "id": "ENSG00000100462",
+ "approvedSymbol": "PRMT5",
+ "approvedName": "protein arginine methyltransferase 5",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Arginine methyltransferase that can both catalyze the formation of omega-N monomethylarginine (MMA) and symmetrical dimethylarginine (sDMA), with a preference for the formation of MMA (PubMed:10531356, PubMed:11152681, PubMed:11747828, PubMed:12411503, PubMed:15737618, PubMed:17709427, PubMed:20159986, PubMed:20810653, PubMed:21081503, PubMed:21258366, PubMed:21917714, PubMed:22269951). Specifically mediates the symmetrical dimethylation of arginine residues in the small nuclear ribonucleoproteins Sm D1 (SNRPD1) and Sm D3 (SNRPD3); such methylation being required for the assembly and biogenesis of snRNP core particles (PubMed:11747828, PubMed:12411503, PubMed:17709427). Methylates SUPT5H and may regulate its transcriptional elongation properties (PubMed:12718890). May methylate the N-terminal region of MBD2 (PubMed:16428440). Mono- and dimethylates arginine residues of myelin basic protein (MBP) in vitro. May play a role in cytokine-activated transduction pathways. Negatively regulates cyclin E1 promoter activity and cellular proliferation. Methylates histone H2A and H4 'Arg-3' during germ cell development (By similarity). Methylates histone H3 'Arg-8', which may repress transcription (By similarity). Methylates the Piwi proteins (PIWIL1, PIWIL2 and PIWIL4), methylation of Piwi proteins being required for the interaction with Tudor domain-containing proteins and subsequent localization to the meiotic nuage (By similarity). Methylates RPS10. Attenuates EGF signaling through the MAPK1/MAPK3 pathway acting at 2 levels. First, monomethylates EGFR; this enhances EGFR 'Tyr-1197' phosphorylation and PTPN6 recruitment, eventually leading to reduced SOS1 phosphorylation (PubMed:21258366, PubMed:21917714). Second, methylates RAF1 and probably BRAF, hence destabilizing these 2 signaling proteins and reducing their catalytic activity (PubMed:21917714). Required for induction of E-selectin and VCAM-1, on the endothelial cells surface at sites of inflammation. Methylates HOXA9 (PubMed:22269951). Methylates and regulates SRGAP2 which is involved in cell migration and differentiation (PubMed:20810653). Acts as a transcriptional corepressor in CRY1-mediated repression of the core circadian component PER1 by regulating the H4R3 dimethylation at the PER1 promoter (By similarity). Methylates GM130/GOLGA2, regulating Golgi ribbon formation (PubMed:20421892). Methylates H4R3 in genes involved in glioblastomagenesis in a CHTOP- and/or TET1-dependent manner (PubMed:25284789). Symmetrically methylates POLR2A, a modification that allows the recruitment to POLR2A of proteins including SMN1/SMN2 and SETX. This is required for resolving RNA-DNA hybrids created by RNA polymerase II, that form R-loop in transcription terminal regions, an important step in proper transcription termination (PubMed:26700805). Along with LYAR, binds the promoter of gamma-globin HBG1/HBG2 and represses its expression (PubMed:25092918). Symmetrically methylates NCL (PubMed:21081503). Methylates p53/TP53; methylation might possibly affect p53/TP53 target gene specificity (PubMed:19011621). Involved in spliceosome maturation and mRNA splicing in prophase I spermatocytes through the catalysis of the symmetrical arginine dimethylation of SNRPB (small nuclear ribonucleoprotein- associated protein) and the interaction with tudor domain-containing protein TDRD6 (By similarity). {ECO:0000250|UniProtKB:Q8CIG8, ECO:0000269|PubMed:10531356, ECO:0000269|PubMed:11152681, ECO:0000269|PubMed:11747828, ECO:0000269|PubMed:12411503, ECO:0000269|PubMed:12718890, ECO:0000269|PubMed:15737618, ECO:0000269|PubMed:16428440, ECO:0000269|PubMed:17709427, ECO:0000269|PubMed:19011621, ECO:0000269|PubMed:20159986, ECO:0000269|PubMed:20421892, ECO:0000269|PubMed:20810653, ECO:0000269|PubMed:21081503, ECO:0000269|PubMed:21258366, ECO:0000269|PubMed:21917714, ECO:0000269|PubMed:22269951, ECO:0000269|PubMed:25092918, ECO:0000269|PubMed:25284789, ECO:0000269|PubMed:26700805}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Golgi apparatus"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "da7d149fec7dde057d82eafb85314fe3734aa7df60fcd314168ef08588ca6704",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "PEMRAMETOSTAT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Protein arginine N-methyltransferase 5 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 436,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.2061986133110683
+   },
+   {
+    "disease": {
+     "name": "breast cancer"
+    },
+    "score": 0.13960852546495708
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.11772898144286444
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.11689959882578775
+   },
+   {
+    "disease": {
+     "name": "colorectal carcinoma"
+    },
+    "score": 0.116109301869081
+   },
+   {
+    "disease": {
+     "name": "lung carcinoma"
+    },
+    "score": 0.11555010692984766
+   },
+   {
+    "disease": {
+     "name": "lung cancer"
+    },
+    "score": 0.11549654779814933
+   },
+   {
+    "disease": {
+     "name": "breast carcinoma"
+    },
+    "score": 0.11532233462159702
+   }
+  ]
+ }
+}

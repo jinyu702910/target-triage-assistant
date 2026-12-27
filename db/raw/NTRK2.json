@@ -1,0 +1,1306 @@
+{
+ "id": "ENSG00000148053",
+ "approvedSymbol": "NTRK2",
+ "approvedName": "neurotrophic receptor tyrosine kinase 2",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Receptor tyrosine kinase involved in the development and the maturation of the central and the peripheral nervous systems through regulation of neuron survival, proliferation, migration, differentiation, and synapse formation and plasticity (By similarity). Receptor for BDNF/brain-derived neurotrophic factor and NTF4/neurotrophin-4. Alternatively can also bind NTF3/neurotrophin-3 which is less efficient in activating the receptor but regulates neuron survival through NTRK2 (PubMed:15494731, PubMed:7574684). Upon ligand- binding, undergoes homodimerization, autophosphorylation and activation (PubMed:15494731). Recruits, phosphorylates and/or activates several downstream effectors including SHC1, FRS2, SH2B1, SH2B2 and PLCG1 that regulate distinct overlapping signaling cascades. Through SHC1, FRS2, SH2B1, SH2B2 activates the GRB2-Ras-MAPK cascade that regulates for instance neuronal differentiation including neurite outgrowth. Through the same effectors controls the Ras-PI3 kinase-AKT1 signaling cascade that mainly regulates growth and survival. Through PLCG1 and the downstream protein kinase C-regulated pathways controls synaptic plasticity. Thereby, plays a role in learning and memory by regulating both short term synaptic function and long-term potentiation. PLCG1 also leads to NF-Kappa-B activation and the transcription of genes involved in cell survival. Hence, it is able to suppress anoikis, the apoptosis resulting from loss of cell-matrix interactions. May also play a role in neutrophin-dependent calcium signaling in glial cells and mediate communication between neurons and glia. {ECO:0000250|UniProtKB:P15209, ECO:0000269|PubMed:15494731, ECO:0000269|PubMed:7574684}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Endosome membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Early endosome membrane"
+  },
+  {
+   "location": "Cell projection, axon"
+  },
+  {
+   "location": "Cell projection, dendrite"
+  },
+  {
+   "location": "Cytoplasm, perinuclear region"
+  },
+  {
+   "location": "Postsynaptic density"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Primary cilium tip"
+  },
+  {
+   "location": "Vesicles"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 13,
+  "rows": [
+   {
+    "id": "11cddc13f19e4c9a499d1fe12374b202b595807ba7c617c0379e7a83845da6f6",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "LESTAURTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Nerve growth factor receptor Trk-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor type 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "NT-3 growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2244e6797bd179a828467745f405315342e59893b26907674fc2e056ede0bc67",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "LAROTRECTINIB SULFATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "43013ea19db9c01500a422e898356758b518d3a84f39b2e4099bcf1a589221c2",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "CEP-2563",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Protein kinase C (PKC) inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "46fbf4fb3967ce7679ebfca929255021593ab3ecf2f1c4b09c7726288763d49d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "LAROTRECTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "congenital fibrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "fibrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland follicular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "poorly differentiated thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bone sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "50b5846b2e2f1e8db0c30b0222faf38ca857439d5fc1c3b5b614548dc49b2d94",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CENEGERMIN",
+     "drugType": "Protein",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "keratitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "eye disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Sensory neuropathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Keratoconjunctivitis sicca"
+      }
+     },
+     {
+      "disease": {
+       "name": "dry eye syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "retinitis pigmentosa"
+      }
+     },
+     {
+      "disease": {
+       "name": "open-angle glaucoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Optic neuropathy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "corneal ulcer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "67e93519763d98deec8f9378f995ac23592dd770498473c98e245532fcc55370",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ENTRECTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "ALK tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Proto-oncogene tyrosine-protein kinase ROS inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "childhood malignant neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "invasive lobular breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland follicular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "poorly differentiated thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary brain neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "9980eccb883b829d9627b63cef481cea246d5f044124908ab08979b1658fb56a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "REPOTRECTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "NT-3 growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor type 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "CD74-ROS1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Nerve growth factor receptor Trk-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Proto-oncogene tyrosine-protein kinase ROS inhibitor"
+       },
+       {
+        "mechanismOfAction": "ROS1-SDC4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "invasive lobular breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "desmoplastic small round cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "9ca1557fe56100828905edd4fbb4bd61b0532b4672bbf439ae4d9599b72e3fd7",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "ALTIRATINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Hepatocyte growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TIE-2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c0b7b2307b27d69dbac718230788e1d2fa64184b583c4db3d261a648f0db5b9e",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AZD-6918",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c21f25608bbcf8994027ab136e6031a88503e97c1a57e35b0d784af6c493b8e1",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "TALETRECTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Proto-oncogene tyrosine-protein kinase ROS inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c552053000e9d584a95beb44cec68023decbdfd3f7b49c97ca2d1076ff0f7559",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PLX-7486",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Nerve growth factor receptor Trk-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "NT-3 growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor type 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "d6dd5959b8d2213c2674d3e70c616fd48cfde1744ec6cb26958376b5fc8c5734",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "SELITRECTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid system neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e9664f1a1fac14387e2425f7f73508b2c056d2cab79caaf05ffa5757e6fb465c",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AZD-7451",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "NT-3 growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Nerve growth factor receptor Trk-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Neurotrophic tyrosine kinase receptor type 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 2159,
+  "rows": [
+   {
+    "disease": {
+     "name": "obesity, hyperphagia, and developmental delay"
+    },
+    "score": 0.7090554825234497
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.6541007809924707
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.6328516563063423
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.6294604711306562
+   },
+   {
+    "disease": {
+     "name": "genetic developmental and epileptic encephalopathy"
+    },
+    "score": 0.6055849766653202
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.4991153872626385
+   },
+   {
+    "disease": {
+     "name": "keratitis"
+    },
+    "score": 0.4619748183558772
+   },
+   {
+    "disease": {
+     "name": "undetermined early-onset epileptic encephalopathy"
+    },
+    "score": 0.3817158305018399
+   }
+  ]
+ }
+}

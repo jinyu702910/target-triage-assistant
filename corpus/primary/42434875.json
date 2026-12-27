@@ -1,0 +1,10 @@
+{
+ "pmid": "42434875",
+ "doi": "10.1080/14712598.2026.2703858",
+ "title": "Potential of new BCMA-targeting therapies in overcoming resistance in multiple myeloma.",
+ "abstract": "Introduction B-cell maturation antigen is an important therapeutic target in multiple myeloma. Several chimeric antigen receptor T-cell (CAR-T) products, bispecific T-cell engagers, and antibody-drug conjugates targeting BCMA are approved for relapsed/refractory disease. Areas covered This review summarizes the current landscape of BCMA-directed therapies, outlines mechanisms of resistance, and discusses strategies to overcome resistance. Expert opinion Resistance to BCMA-directed therapies is multifactorial and varies by modality. Antigen-related escape, including TNFRSF17 biallelic loss, non-truncating mutations in the BCMA extracellular domain, γ-secretase-mediated shedding, and transcriptional downregulation, is the dominant mechanism after prolonged exposure to bispecifics. T-cell-intrinsic dysfunction, characterized by exhaustion, trogocytosis, and impaired fitness, is a key driver of relapse after CAR-T therapy. Tumor-intrinsic genomic complexity and plasma cell identity escape, a recently described state of highly proliferative, lineage-divergent plasma cells with downregulation of BCMA, predict primary refractoriness across modalities. Development of multi-antigen targeting approaches and combination therapies is a promising strategy to improve outcomes.",
+ "retrieved_at": "2026-09-13T17:04:58",
+ "url": "https://europepmc.org/article/MED/42434875",
+ "corrections": [],
+ "sha256": "35892f52f1d56c6de36e5a8ddc2cef4ae6689e3932c4973f5f614cda634d3705"
+}

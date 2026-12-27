@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "Upload, index, original retrieval, compatible-API fixture answer and fabricated number blocking",
+    "Scenario selection changes fields; project report export retains citations and history",
+    "Custom skill install, update and UI rollback",
+    "Real STDIO MCP discovery, local document search and explicit save result",
+    "Streamable HTTP JSON transport initialize, notification, session header and tools calls against fixture",
+    "All platform views fit mobile viewport without document overflow"
+  ],
+  "javascript_errors": [],
+  "llm_provider_validation": "local OpenAI-compatible fixture only; no real model credentials supplied",
+  "mcp_http_validation": "local JSON transport fixture; OAuth and all third-party servers not certified"
+}

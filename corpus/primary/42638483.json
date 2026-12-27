@@ -1,0 +1,10 @@
+{
+ "pmid": "42638483",
+ "doi": "10.1242/dmm.052706",
+ "title": "Survivin drives renal cell carcinoma tumorigenesis via proliferative and metabolic adaptation.",
+ "abstract": "Renal cell carcinoma (RCC) is a heterogeneous malignancy for which clear cell RCC (ccRCC) represents the most common and clinically aggressive subtype. Survivin (encoded by BIRC5), an inhibitor of apoptosis and key regulator of mitosis, is frequently overexpressed in RCC and associated with poor prognosis, yet its broader role in kidney cancer biology remains poorly defined. By analyzing transcriptomic data from The Cancer Genome Atlas-kidney renal clear cell carcinoma (TCGA-KIRC) cohort, we found that advanced-stage ccRCC exhibits widespread dysregulation of cell-cycle pathways, with 15,160 genes upregulated and 479 genes downregulated in stage IV compared to stage I tumors. To define survivin's functional contribution, we performed loss-of-function and pharmacologic inhibition studies in murine RENCA and human 786-O RCC cell lines. Survivin knockdown or treatment with the small-molecule inhibitor YM155 reduced proliferation, S-phase entry and cyclin D1 expression, and impaired collective (wound-healing), single-cell and transwell migration. Unexpectedly, survivin depletion increased mitochondrial content while lowering oxygen consumption, indicating accumulation of dysfunctional mitochondria. Together, these findings identify survivin as a node between cell-cycle progression and mitochondria in RCC.",
+ "retrieved_at": "2026-09-13T16:11:46",
+ "url": "https://europepmc.org/article/MED/42638483",
+ "corrections": [],
+ "sha256": "4589b96f3372606e204c518fe18fd9b3005d0aafb75fa08b22d58de80a99cf52"
+}

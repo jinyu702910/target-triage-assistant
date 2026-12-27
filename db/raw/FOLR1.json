@@ -1,0 +1,531 @@
+{
+ "id": "ENSG00000110195",
+ "approvedSymbol": "FOLR1",
+ "approvedName": "folate receptor alpha",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Binds to folate and reduced folic acid derivatives and mediates delivery of 5-methyltetrahydrofolate and folate analogs into the interior of cells (PubMed:19074442, PubMed:23851396, PubMed:23934049, PubMed:2527252, PubMed:8033114, PubMed:8567728). Has high affinity for folate and folic acid analogs at neutral pH (PubMed:23851396, PubMed:23934049, PubMed:2527252, PubMed:8033114, PubMed:8567728). Exposure to slightly acidic pH after receptor endocytosis triggers a conformation change that strongly reduces its affinity for folates and mediates their release (PubMed:8567728). Required for normal embryonic development and normal cell proliferation (By similarity). {ECO:0000250|UniProtKB:P35846, ECO:0000269|PubMed:19074442, ECO:0000269|PubMed:23851396, ECO:0000269|PubMed:23934049, ECO:0000269|PubMed:2527252, ECO:0000269|PubMed:8033114, ECO:0000269|PubMed:8567728}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Lipid-anchor, GPI-anchor"
+  },
+  {
+   "location": "Apical cell membrane ; Lipid-anchor, GPI- anchor"
+  },
+  {
+   "location": "Basolateral cell membrane ; Lipid-anchor, GPI-like-anchor"
+  },
+  {
+   "location": "Secreted"
+  },
+  {
+   "location": "Cytoplasmic vesicle"
+  },
+  {
+   "location": "Cytoplasmic vesicle, clathrin-coated vesicle"
+  },
+  {
+   "location": "Endosome"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 4,
+  "rows": [
+   {
+    "id": "310117ef1b975dc8b5bcb2870d3abe2be36608eb386faa8ad6533a23efc2d584",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "VINTAFOLIDE",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Folate receptor alpha binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "779ec2ddacc3c89d78e04d78ddced837ddb1dedde043141012016b4c2070dad0",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "MIRVETUXIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Folate receptor alpha binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e2887b22a3bb68af628da23d25d7bfebbc6d34d91f4eb8f7d813679b3f0f947e",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MIRVETUXIMAB SORAVTANSINE",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Folate receptor alpha binding agent"
+       },
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneal neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneal neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fea7286a49a729fe9adc382812cb20c35da769c411c2d80ad24aeec9e709f945",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "FARLETUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Folate receptor alpha inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pituitary gland adenoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 461,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative syndrome due to cerebral folate transport deficiency"
+    },
+    "score": 0.8075857698193567
+   },
+   {
+    "disease": {
+     "name": "ovarian cancer"
+    },
+    "score": 0.5341155851809023
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.4955930104171081
+   },
+   {
+    "disease": {
+     "name": "peritoneal neoplasm"
+    },
+    "score": 0.4619748183558772
+   },
+   {
+    "disease": {
+     "name": "fallopian tube neoplasm"
+    },
+    "score": 0.4619748183558772
+   },
+   {
+    "disease": {
+     "name": "malignant epithelial tumor of ovary"
+    },
+    "score": 0.450045601935221
+   },
+   {
+    "disease": {
+     "name": "Seizure"
+    },
+    "score": 0.406299438333329
+   },
+   {
+    "disease": {
+     "name": "fallopian tube cancer"
+    },
+    "score": 0.39277880845289925
+   }
+  ]
+ }
+}

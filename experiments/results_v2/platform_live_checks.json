@@ -1,0 +1,27 @@
+{
+  "web": {
+    "passed": true,
+    "count": 10,
+    "commit": null,
+    "files": null,
+    "scripts_executed": false
+  },
+  "github": {
+    "passed": true,
+    "count": 0,
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "files": 7,
+    "scripts_executed": false
+  },
+  "initial_attempt": {
+    "web": {
+      "passed": false,
+      "error": "URLError"
+    },
+    "github": {
+      "passed": false,
+      "error": "HTTPError",
+      "detail": "HTTP Error 403: rate limit exceeded"
+    }
+  }
+}

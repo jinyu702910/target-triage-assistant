@@ -1,0 +1,10 @@
+{
+ "pmid": "42579797",
+ "doi": "10.1172/jci.insight.196484",
+ "title": "Druggable genome CRISPRi screen in hydrogels reveals regulators of cortactin-driven actin remodeling promoting glioblastoma invasion.",
+ "abstract": "To identify therapeutic targets limiting glioblastoma invasion, we applied druggable genome CRISPRi screens and multiomic analysis to patient-derived glioblastoma cells in micro-dissectible biomimetic 3D hydrogels that permitted separation and analysis of core versus invasive fractions. Of 2,550 genes screened, 12 encoded druggable targets whose suppression limited invasion, of which AURKB (encoding aurora kinase B) and ACP1 (encoding low molecular weight protein tyrosine phosphatase, LMW-PTP) were validated in neurosphere assays and in vivo. Proximity labeling identified cortactin as a link between LMW-PTP and aurora B, and we observed that cortactin underwent serine phosphorylation by aurora B and tyrosine dephosphorylation by LMW-PTP. Targeting ACP1 or AURKB via CRISPRi or inhibitors in culture and in vivo shifted the cortactin phosphorylation balance in glioblastoma, reducing levels of cortactin and the actin-related protein 2/3 (Arp2/3) complex that mediates cortactin-induced actin stabilization, thereby reducing actin-cortactin-Arp2/3 colocalization and subsequent actin polymerization. AURKB or ACP1 targeting shifted actin from cytoplasm to the nucleus, reducing mesenchymal gene expression. Biophysical analysis implicated AURKB in glioblastoma cell adhesion and stiffness needed for initial migration and ACP1 in mechanical stress resistance required for later migration. These findings revealed a targetable axis balancing kinase and phosphatase activities to regulate actin polymerization during glioblastoma invasion.",
+ "retrieved_at": "2026-09-13T16:10:43",
+ "url": "https://europepmc.org/article/MED/42579797",
+ "corrections": [],
+ "sha256": "d7affb6ed998d876c392365e771cdfb966853964dad0fedf5a582fd0759f655e"
+}

@@ -1,0 +1,357 @@
+{
+ "id": "ENSG00000167258",
+ "approvedSymbol": "CDK12",
+ "approvedName": "cyclin dependent kinase 12",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Cyclin-dependent kinase that phosphorylates the C-terminal domain (CTD) of the large subunit of RNA polymerase II (POLR2A), thereby acting as a key regulator of transcription elongation. Regulates the expression of genes involved in DNA repair and is required for the maintenance of genomic stability. Preferentially phosphorylates 'Ser-5' in CTD repeats that are already phosphorylated at 'Ser-7', but can also phosphorylate 'Ser-2'. Required for RNA splicing, possibly by phosphorylating SRSF1/SF2. Involved in regulation of MAP kinase activity, possibly leading to affect the response to estrogen inhibitors. {ECO:0000269|PubMed:11683387, ECO:0000269|PubMed:19651820, ECO:0000269|PubMed:20952539, ECO:0000269|PubMed:22012619, ECO:0000269|PubMed:24662513}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus speckle"
+  },
+  {
+   "location": "Nuclear speckles"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 4,
+  "rows": [
+   {
+    "id": "072e87b7e74e549567ac72b0d4fbdf5f5ebbcf7d78cc5f2d2f2add2a23a6b931",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AZD-5438",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "48e33b26e4c3ab591cf2092349fa34bbe48595a389601af6cb2be55dc71b98db",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PHA-793887",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "52914b2426c12dcd87bdfa05d6d089d3da567272f00dc2f1ac671e74ad0298c4",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "RONICICLIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "ae6a5579fa736bc8c51654e967f3cbb594201477f372e2d2c5ee158290422f2f",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "AT-7519",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 420,
+  "rows": [
+   {
+    "disease": {
+     "name": "prostate adenocarcinoma"
+    },
+    "score": 0.6377649243672702
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.5645556883516316
+   },
+   {
+    "disease": {
+     "name": "Alzheimer disease"
+    },
+    "score": 0.5016300431916646
+   },
+   {
+    "disease": {
+     "name": "Parkinson disease"
+    },
+    "score": 0.5012604633369799
+   },
+   {
+    "disease": {
+     "name": "lysosomal storage disease"
+    },
+    "score": 0.5012604633369799
+   },
+   {
+    "disease": {
+     "name": "multiple sclerosis"
+    },
+    "score": 0.5012604633369799
+   },
+   {
+    "disease": {
+     "name": "prostate carcinoma"
+    },
+    "score": 0.3936896358996042
+   },
+   {
+    "disease": {
+     "name": "urinary bladder carcinoma"
+    },
+    "score": 0.3724361423255254
+   }
+  ]
+ }
+}

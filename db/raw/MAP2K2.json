@@ -1,0 +1,2971 @@
+{
+ "id": "ENSG00000126934",
+ "approvedSymbol": "MAP2K2",
+ "approvedName": "mitogen-activated protein kinase kinase 2",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Catalyzes the concomitant phosphorylation of a threonine and a tyrosine residue in a Thr-Glu-Tyr sequence located in MAP kinases. Activates the ERK1 and ERK2 MAP kinases (By similarity). Activates BRAF in a KSR1 or KSR2-dependent manner; by binding to KSR1 or KSR2 releases the inhibitory intramolecular interaction between KSR1 or KSR2 protein kinase and N-terminal domains which promotes KSR1 or KSR2-BRAF dimerization and BRAF activation (PubMed:29433126). ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Membrane ; Peripheral membrane protein"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "End piece"
+  },
+  {
+   "location": "Mid piece"
+  },
+  {
+   "location": "Principal piece"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 18,
+  "rows": [
+   {
+    "id": "11a9b29b16b214d31aeebe10c11f5158f74ac7b0f52e30209e96986737d67590",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SELUMETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "optic pathway glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "optic pathway glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gallbladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "bile duct cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Vestibular schwannoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant peripheral nerve sheath tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pilocytic astrocytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Kaposi's sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rectum adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "212e9e84b8e89407f9186d98a0058e06cf2daa16264bd7e3a20af186098c2cf7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TRAMETINIB DIMETHYL SULFOXIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Erdheim-Chester disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2653be63f83c994f1b3520f6fe188d02ea1fe7056a4062b756f8e6b3e98c814f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SELUMETINIB SULFATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neurofibromatosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2880b0357b9ebeb64c42ccf8ebe3eab0739b4d2a55874b8679e0ee301816e853",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TRAMETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase; MEK1/2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "metastatic melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peritoneum cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ameloblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "oral cavity squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hairy cell leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nongerminomatous germ cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "nongerminomatous germ cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "small intestine adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gallbladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acral lentiginous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Erdheim-Chester disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "epithelioid hemangioendothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "juvenile myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anaplastic ganglioglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastatic malignant neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "arteriovenous hemangioma/malformation"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Histiocytosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Papillary Craniopharyngioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medullary thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland papillary carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland follicular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "poorly differentiated thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Noonan syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypertrophic cardiomyopathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Langerhans cell histiocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Langerhans cell histiocytosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vascular anomaly"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "amyotrophic lateral sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoblastic lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system embryonal neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ependymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "meningioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rosacea"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "2a975b2dfa6630eedca4af2782ab8de444522cd5b6c3f84b206de511602d0580",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RG-7167",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase; MEK1/2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "539a6a71955fec37cc1083bc744db1c739855a2eca47f70ee5c106bd49a39838",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "REFAMETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "57d493cebaf40372a92d3630c4da47a747aea3f11cbdeea5439464071b6d8c31",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "BINIMETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "susceptibility to familial cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cardiac hypertrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypertrophic cardiomyopathy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hairy cell leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Adamantinomatous Craniopharyngioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gallbladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "bile duct cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastrointestinal stromal tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "734fd3be9ea32aeb692d105cb3f4f1b692a7938d24862c920191e3f63e4e563b",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RO-4987655",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "743384fc182f2a4ca6b3bcfad29841f87711014327d8eb56bfd51dca2b0239e9",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "AVUTOMETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mucinous ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "female reproductive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian serous adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7e2efc94a266a0e09301ff1c05b1f5baf3fb197189d8b0e9b5c8046062568a3a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "TAK-733",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Familial adenomatous polyposis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7e7041016c124045077fb49f6dd4af0d39f3e55314db04d6816247efbaf90483",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AS-703988",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "94cf848ede0faec1d00f3cc50f3b63299083485f6f9c17bcb55b768d029bf96f",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AZD-8330",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "a717a4e437148605b68139afb1d5a87fdf7521d7eac172ff6e8c400aefeef9e0",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CI-1040",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ae312bc6ff998258536b3e48d053a74d82e995b7dfd21836b586e4c566b2a841",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "PIMASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "borderline ovarian serous tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "bcfc66d892af400125272c0472ac3a5cb786ee36decb8672bea4fb478864dae7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "COBIMETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "childhood malignant neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Histiocytosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid gland undifferentiated (anaplastic) carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "poorly differentiated thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gallbladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "craniopharyngioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneum cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Langerhans cell histiocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "juvenile xanthogranuloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Erdheim-Chester disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "sinus histiocytosis with massive lymphadenopathy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fallopian tube neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian epithelial tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "arteriovenous hemangioma/malformation"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "differentiated thyroid carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastatic melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c17eabe8b84acb7cceac868a1cf28d219ac72a40d60a449cc4c66527fa83a070",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MIRDAMETINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plexiform neurofibroma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "vascular malformation"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Langerhans cell histiocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liposarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant peripheral nerve sheath tumor"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c78cf1b89525babd5809d599eec5f5380f3fbb07d8eeba2a6df8c96d0b737067",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "WX-554",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c844a01ce16042b45d07a3b30d5e1eeaeaeb16e91c32506abdfe7d7a4cbadc08",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "COBIMETINIB FUMARATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Dual specificity mitogen-activated protein kinase kinase 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "metastatic melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 501,
+  "rows": [
+   {
+    "disease": {
+     "name": "cardiofaciocutaneous syndrome"
+    },
+    "score": 0.8567184139980457
+   },
+   {
+    "disease": {
+     "name": "melanoma"
+    },
+    "score": 0.6920509140380765
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.6572526117942948
+   },
+   {
+    "disease": {
+     "name": "Noonan syndrome"
+    },
+    "score": 0.650690174559906
+   },
+   {
+    "disease": {
+     "name": "RASopathy"
+    },
+    "score": 0.5752910013647096
+   },
+   {
+    "disease": {
+     "name": "neurofibromatosis type 1"
+    },
+    "score": 0.5628138834956438
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.5566797428524451
+   },
+   {
+    "disease": {
+     "name": "metastatic melanoma"
+    },
+    "score": 0.5297648670038584
+   }
+  ]
+ }
+}

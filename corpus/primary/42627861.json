@@ -1,0 +1,10 @@
+{
+ "pmid": "42627861",
+ "doi": "10.1080/14728222.2026.2723483",
+ "title": "Molecular targeting of CDK9 in oncology therapeutics: avenues for translational impact.",
+ "abstract": "Background Cyclin-dependent kinase 9 (CDK9) is a central regulator of RNA polymerase II elongation and has emerged as a therapeutic target in tumors characterized by transcriptional addiction. Growing interest in selective inhibitors and targeted degraders has renewed attention to the translational potential of CDK9-directed therapy. Areas covered This review summarizes the molecular functions of the CDK9/positive transcription elongation factor b (P-TEFb) axis, its role in super-enhancer-driven oncogenic programs, and the mechanisms by which CDK9 inhibition promotes apoptosis, epigenetic derepression, and tumor microenvironment remodeling. We also discuss representative small-molecule inhibitors and proteolysis-targeting chimera (PROTAC) degraders, emerging biomarkers for patient stratification, rational combination strategies, and the current landscape of resistance mechanisms. Expert opinion Selective targeting of CDK9 offers a promising route for treating refractory malignancies, particularly when guided by transcriptional dependency, biomarker-informed dosing, and rational combination design. Future progress will likely depend on improving therapeutic index, refining translational biomarkers, and anticipating adaptive resistance during clinical development.",
+ "retrieved_at": "2026-09-13T16:21:10",
+ "url": "https://europepmc.org/article/MED/42627861",
+ "corrections": [],
+ "sha256": "59c36c2d7b852adcf5df199069eee46dfda8d0d9175400ac6570c005338a22c3"
+}

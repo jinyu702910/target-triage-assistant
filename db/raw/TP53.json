@@ -1,0 +1,978 @@
+{
+ "id": "ENSG00000141510",
+ "approvedSymbol": "TP53",
+ "approvedName": "tumor protein p53",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Multifunctional transcription factor that induces cell cycle arrest, DNA repair or apoptosis upon binding to its target DNA sequence (PubMed:11025664, PubMed:12524540, PubMed:12810724, PubMed:15186775, PubMed:15340061, PubMed:17317671, PubMed:17349958, PubMed:19556538, PubMed:20673990, PubMed:20959462, PubMed:22726440, PubMed:24051492, PubMed:24652652, PubMed:35618207, PubMed:36634798, PubMed:38653238, PubMed:9840937). Acts as a tumor suppressor in many tumor types; induces growth arrest or apoptosis depending on the physiological circumstances and cell type (PubMed:11025664, PubMed:12524540, PubMed:12810724, PubMed:15186775, PubMed:15340061, PubMed:17189187, PubMed:17317671, PubMed:17349958, PubMed:19556538, PubMed:20673990, PubMed:20959462, PubMed:22726440, PubMed:24051492, PubMed:24652652, PubMed:38653238, PubMed:9840937). Negatively regulates cell division by controlling expression of a set of genes required for this process (PubMed:11025664, PubMed:12524540, PubMed:12810724, PubMed:15186775, PubMed:15340061, PubMed:17317671, PubMed:17349958, PubMed:19556538, PubMed:20673990, PubMed:20959462, PubMed:22726440, PubMed:24051492, PubMed:24652652, PubMed:9840937). One of the activated genes is an inhibitor of cyclin-dependent kinases. Apoptosis induction seems to be mediated either by stimulation of BAX and FAS antigen expression, or by repression of Bcl-2 expression (PubMed:12524540, PubMed:17189187). Its pro-apoptotic activity is activated via its interaction with PPP1R13B/ASPP1 or TP53BP2/ASPP2 (PubMed:12524540). However, this activity is inhibited when the interaction with PPP1R13B/ASPP1 or TP53BP2/ASPP2 is displaced by PPP1R13L/iASPP (PubMed:12524540). In cooperation with mitochondrial PPIF is involved in activating oxidative stress-induced necrosis; the function is largely independent of transcription. Induces the transcription of long intergenic non-coding RNA p21 (lincRNA-p21) and lincRNA-Mkln1. LincRNA-p21 participates in TP53-dependent transcriptional repression leading to apoptosis and seems to have an effect on cell-cycle regulation. Implicated in Notch signaling cross-over. Prevents CDK7 kinase activity when associated to CAK complex in response to DNA damage, thus stopping cell cycle progression. Isoform 2 enhances the transactivation activity of isoform 1 from some but not all TP53-inducible promoters. Isoform 4 suppresses transactivation activity and impairs growth suppression mediated by isoform 1. Isoform 7 inhibits isoform 1-mediated apoptosis. Regulates the circadian clock by repressing CLOCK-BMAL1-mediated transcriptional activation of PER2 (PubMed:24051492). {ECO:0000269|PubMed:11025664, ECO:0000269|PubMed:12524540, ECO:0000269|PubMed:12810724, ECO:0000269|PubMed:15186775, ECO:0000269|PubMed:15340061, ECO:0000269|PubMed:17189187, ECO:0000269|PubMed:17317671, ECO:0000269|PubMed:17349958, ECO:0000269|PubMed:19556538, ECO:0000269|PubMed:20673990, ECO:0000269|PubMed:20959462, ECO:0000269|PubMed:22726440, ECO:0000269|PubMed:24051492, ECO:0000269|PubMed:24652652, ECO:0000269|PubMed:35618207, ECO:0000269|PubMed:36634798, ECO:0000269|PubMed:38653238, ECO:0000269|PubMed:9840937}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus, PML body"
+  },
+  {
+   "location": "Endoplasmic reticulum"
+  },
+  {
+   "location": "Mitochondrion matrix"
+  },
+  {
+   "location": "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Vesicles"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 9,
+  "rows": [
+   {
+    "id": "0a31f524ca341f2bf76d003906ca589c78c708bad1c655f15b351261fae3e0f4",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "TEPRASIRAN",
+     "drugType": "Oligonucleotide",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "p53 mRNA RNAi inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal artery disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "0d98c03d8bd485af01b3007fa52017780a9959fa40b761dfb81ea4625ebf36e9",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SIREMADLIN",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tumour suppressor p53/oncoprotein Mdm2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastatic malignant neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "liposarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveal melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4d6012a4d0c7df752c87a60c736e563f31019c662eac934044c594669e23c1ba",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "IDASANUTLIN",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tumour suppressor p53/oncoprotein Mdm2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "atypical teratoid rhabdoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdoid tumor"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5da16907b0d662c39d974bc4c8b35e1670a68a298251965467c2e0396093c29f",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "NAVTEMADLIN",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tumour suppressor p53/oncoprotein Mdm2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Merkel cell skin cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "67f090f6d964dabeea5d46a125adcd559e143ee8e45b0e30b5e74201d48b45b5",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CENERSEN",
+     "drugType": "Oligonucleotide",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "p53 mRNA antisense inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ac435270386caf9812defd09657d1e64afae4d2e5e08dcf057f3a4ba195338e0",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "EPRENETAPOPT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cellular tumor antigen p53 stabiliser"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Richter syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "bf5e2238cad2c358ad658a473b12d8e836e4f374590f947dfda13b143471fcc6",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "CONTUSUGENE LADENOVEC",
+     "drugType": "Gene",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cellular tumor antigen p53 exogenous gene"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lip and oral cavity carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypopharynx squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "laryngeal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "oropharynx squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "oral cavity squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e17846698091587e5e15d28b61847ae81b1fdf0b235a2265160a790c1ba8e88c",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CENERSEN SODIUM",
+     "drugType": "Oligonucleotide",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "p53 mRNA antisense inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "eaf9ff82572e121709267a126be3da5c46fd73afa292e26b55355f59e0b88d79",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ALRIZOMADLIN",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tumour suppressor p53/oncoprotein Mdm2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "T-cell prolymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "liposarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant peripheral nerve sheath tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neurofibromatosis type 1"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 5638,
+  "rows": [
+   {
+    "disease": {
+     "name": "Li-Fraumeni syndrome"
+    },
+    "score": 0.8763216350824885
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.7969945948908966
+   },
+   {
+    "disease": {
+     "name": "head and neck squamous cell carcinoma"
+    },
+    "score": 0.7771072193728089
+   },
+   {
+    "disease": {
+     "name": "choroid plexus papilloma"
+    },
+    "score": 0.7664749612489613
+   },
+   {
+    "disease": {
+     "name": "colorectal cancer"
+    },
+    "score": 0.7500093310828934
+   },
+   {
+    "disease": {
+     "name": "basal cell carcinoma, susceptibility to, 7"
+    },
+    "score": 0.7399301084212958
+   },
+   {
+    "disease": {
+     "name": "hereditary breast carcinoma"
+    },
+    "score": 0.7397299728646042
+   },
+   {
+    "disease": {
+     "name": "Hereditary breast cancer"
+    },
+    "score": 0.7397103332801827
+   }
+  ]
+ }
+}

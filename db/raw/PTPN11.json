@@ -1,0 +1,277 @@
+{
+ "id": "ENSG00000179295",
+ "approvedSymbol": "PTPN11",
+ "approvedName": "protein tyrosine phosphatase non-receptor type 11",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Acts downstream of various receptor and cytoplasmic protein tyrosine kinases to participate in the signal transduction from the cell surface to the nucleus (PubMed:10655584, PubMed:14739280, PubMed:18559669, PubMed:18829466, PubMed:26742426, PubMed:28074573, PubMed:32184441). Positively regulates MAPK signal transduction pathway (PubMed:28074573). Dephosphorylates GAB1, ARHGAP35 and EGFR (PubMed:28074573). Dephosphorylates ROCK2 at 'Tyr-722' resulting in stimulation of its RhoA binding activity (PubMed:18559669). Dephosphorylates CDC73 (PubMed:26742426). Dephosphorylates SOX9 on tyrosine residues, leading to inactivate SOX9 and promote ossification (By similarity). Dephosphorylates tyrosine-phosphorylated NEDD9/CAS-L (PubMed:19275884). Acts as an effector of PDCD1-mediated inhibition of T-cell response: recruited by phosphorylated PDCD1, mediating dephosphorylation of key T-cell receptor (TCR) proximal signaling molecules, leading to TCR signaling inhibition (PubMed:32184441). {ECO:0000250|UniProtKB:P35235, ECO:0000269|PubMed:10655584, ECO:0000269|PubMed:14739280, ECO:0000269|PubMed:18559669, ECO:0000269|PubMed:18829466, ECO:0000269|PubMed:19275884, ECO:0000269|PubMed:26742426, ECO:0000269|PubMed:28074573, ECO:0000269|PubMed:32184441}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleoli rim"
+  },
+  {
+   "location": "Actin filaments"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "4af01be12217d1059d7baddfddb76d829d43b8573bc2fc9d2ff95c9a48a1c3e7",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "BATOPROTAFIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Protein-tyrosine phosphatase 2C inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 3804,
+  "rows": [
+   {
+    "disease": {
+     "name": "Noonan syndrome"
+    },
+    "score": 0.8751662897612843
+   },
+   {
+    "disease": {
+     "name": "Noonan syndrome with multiple lentigines"
+    },
+    "score": 0.8436743686637629
+   },
+   {
+    "disease": {
+     "name": "juvenile myelomonocytic leukemia"
+    },
+    "score": 0.8273213374167023
+   },
+   {
+    "disease": {
+     "name": "LEOPARD syndrome 1"
+    },
+    "score": 0.7697870117656248
+   },
+   {
+    "disease": {
+     "name": "metachondromatosis"
+    },
+    "score": 0.7656078992618007
+   },
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.6434226431750978
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.6056303391270295
+   },
+   {
+    "disease": {
+     "name": "RASopathy"
+    },
+    "score": 0.594981020785849
+   }
+  ]
+ }
+}

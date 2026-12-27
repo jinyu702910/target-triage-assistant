@@ -1,0 +1,10 @@
+{
+ "pmid": "42421753",
+ "doi": "10.1002/hem3.70430",
+ "title": "Efficacy of high-frequency low-dose rituximab and acalabrutinib in chronic lymphocytic leukemia.",
+ "abstract": "Anti-CD20 monoclonal antibodies (mAbs) are effective but not curative treatment for chronic lymphocytic leukemia (CLL). To study rituximab efficacy, we examined serial blood samples from CLL patients receiving initial monotherapy with high-frequency low-dose (HFLD) rituximab for 1 week followed by the addition of acalabrutinib. Low-dose rituximab (intravenous infusion of 25 mg over 1 h) decreased the circulating CLL cell count by 85% with no additional changes during infusion of the next 25 mg of rituximab. Limited clearance of CLL cells was not attributable to low concentrations of rituximab or complement and was most likely caused by exhaustion of innate immune cytotoxicity as previously described for larger rituximab doses. Circulating CLL counts and CD20 levels rebounded by 48 h when subcutaneous administration of 50 mg of rituximab caused a small but significant decrease in CLL cell counts. Administration of 100 mg of rituximab in the first week of therapy decreased palpable lymphadenopathy by 66%. Addition of acalabrutinib, a second-generation Bruton tyrosine kinase inhibitor (BTKi), on Day 8 of treatment was followed by decreases in CLL cell expression of  MS4A1  coding for CD20, CD20 levels, and CLL cell sensitivity to rituximab-induced antibody-dependent cellular phagocytosis. Based on these data and previous reports, we propose that rituximab therapy in CLL patients is optimized by HFLD regimens, which achieve maximum CLL cell clearance at dosing intervals sufficient for recovery of immune cytotoxicity. Our data also suggest that the efficacy of rituximab, and possibly other CD20-targeting mAbs, could be decreased by the addition of acalabrutinib or other BTKi.",
+ "retrieved_at": "2026-09-13T16:44:23",
+ "url": "https://europepmc.org/article/MED/42421753",
+ "corrections": [],
+ "sha256": "592731f9f2515c8e1b4c41dab327fd57b69138d204eae3a7359cea72f89ce264"
+}

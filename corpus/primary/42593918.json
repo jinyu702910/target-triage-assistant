@@ -1,0 +1,10 @@
+{
+ "pmid": "42593918",
+ "doi": "10.1021/acs.jmedchem.6c01115",
+ "title": "Discovery of a Potent, Selective, and Orally Bioavailable Achiral MAT2A Inhibitor for Treating MTAP-Deficient Cancers.",
+ "abstract": "Targeting methionine adenosyltransferase 2A (MAT2A) represents an attractive synthetic lethal approach for treating methylthioadenosine phosphorylase (MTAP)-deleted cancers. Despite promising progress in the development of MAT2A inhibitors, many reported compounds remain limited by insufficient selectivity, systemic toxicity, and the stereochemical complexities of atropisomerism. Through structure-guided optimization of our previously reported atropisomeric lead, we identified ZS97 (26), a potent MAT2A inhibitor that lacks axial chirality. The nonatropisomeric nature simplifies pharmacological development by avoiding the need for asymmetric synthesis or chiral resolution. ZS97 demonstrated potent enzymatic inhibition, effectively depleting intracellular SAM and suppressing downstream PRMT5-mediated methylation. This biochemical blockade selectively triggered the DNA damage response and cell growth inhibition in MTAP-deficient cancer cells. Furthermore, ZS97 exhibited favorable oral bioavailability and induced significant tumor inhibition in an NCI-H838 xenograft model without associated weight loss. These findings highlight ZS97 as a structurally optimized orally active candidate with therapeutic potential for MTAP-deficient cancers.",
+ "retrieved_at": "2026-09-13T16:42:35",
+ "url": "https://europepmc.org/article/MED/42593918",
+ "corrections": [],
+ "sha256": "ec2c7b6b81231509d91f2de293670dc9feeb70a2f72f7798366af05dffedb29d"
+}

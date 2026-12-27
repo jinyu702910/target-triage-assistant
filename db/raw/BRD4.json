@@ -1,0 +1,743 @@
+{
+ "id": "ENSG00000141867",
+ "approvedSymbol": "BRD4",
+ "approvedName": "bromodomain containing 4",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Chromatin reader protein that recognizes and binds acetylated histones and plays a key role in transmission of epigenetic memory across cell divisions and transcription regulation (PubMed:20871596, PubMed:23086925, PubMed:23317504, PubMed:29176719, PubMed:29379197). Remains associated with acetylated chromatin throughout the entire cell cycle and provides epigenetic memory for postmitotic G1 gene transcription by preserving acetylated chromatin status and maintaining high-order chromatin structure (PubMed:22334664, PubMed:23317504, PubMed:23589332). During interphase, plays a key role in regulating the transcription of signal-inducible genes by associating with the P-TEFb complex and recruiting it to promoters (PubMed:16109376, PubMed:16109377, PubMed:19596240, PubMed:23589332, PubMed:24360279). Also recruits P-TEFb complex to distal enhancers, so called anti-pause enhancers in collaboration with JMJD6 (PubMed:16109376, PubMed:16109377, PubMed:19596240, PubMed:23589332, PubMed:24360279). BRD4 and JMJD6 are required to form the transcriptionally active P-TEFb complex by displacing negative regulators such as HEXIM1 and 7SKsnRNA complex from P-TEFb, thereby transforming it into an active form that can then phosphorylate the C-terminal domain (CTD) of RNA polymerase II (PubMed:16109376, PubMed:16109377, PubMed:19596240, PubMed:23589332, PubMed:24360279). Regulates differentiation of naive CD4(+) T-cells into T-helper Th17 by promoting recruitment of P-TEFb to promoters (By similarity). Promotes phosphorylation of 'Ser-2' of the C-terminal domain (CTD) of RNA polymerase II (PubMed:23086925). According to a report, directly acts as an atypical protein kinase and mediates phosphorylation of 'Ser-2' of the C-terminal domain (CTD) of RNA polymerase II; these data however need additional evidences in vivo (PubMed:22509028). In addition to acetylated histones, also recognizes and binds acetylated RELA, leading to further recruitment of the P-TEFb complex and subsequent activation of NF-kappa-B (PubMed:19103749). Also acts as a regulator of p53/TP53-mediated transcription: following phosphorylation by CK2, recruited to p53/TP53 specific target promoters (PubMed:23317504). {ECO:0000250|UniProtKB:Q9ESU6, ECO:0000269|PubMed:16109376, ECO:0000269|PubMed:16109377, ECO:0000269|PubMed:19103749, ECO:0000269|PubMed:19596240, ECO:0000269|PubMed:22334664, ECO:0000269|PubMed:22509028, ECO:0000269|PubMed:23086925, ECO:0000269|PubMed:23317504, ECO:0000269|PubMed:23589332, ECO:0000269|PubMed:24360279, ECO:0000269|PubMed:29176719}.",
+  "[Isoform B]: Acts as a chromatin insulator in the DNA damage response pathway. Inhibits DNA damage response signaling by recruiting the condensin-2 complex to acetylated histones, leading to chromatin structure remodeling, insulating the region from DNA damage response by limiting spreading of histone H2AX/H2A.x phosphorylation. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Mitotic chromosome"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 6,
+  "rows": [
+   {
+    "id": "0074215bef2c03698f2aab358a15f6c35003a7a6591c09e0345d536fbd06a122",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "BIRABRESIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Bromodomain and extra-terminal motif (BET) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nut midline carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2f13930592daccaa573deb5bf7fe95ff6dd9ed9aada3288de81fb66df1487b6c",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RO-6870810",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Bromodomain and extra-terminal motif (BET) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "high grade B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "55812778560ed07156ddd9db55757609d8bc85e77dba2ad9a33ff2f255bb83a1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "PELABRESIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Bromodomain and extra-terminal motif (BET) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant peripheral nerve sheath tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "96d066faa62beede56638c29f9a21eadab46aad8e9d8328b760cbfb5743835d6",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "EZOBRESIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Bromodomain and extra-terminal motif (BET) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "brain neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b5d12505a1304a211b625e2b73a7f2a8387fe706eff2b36ab8cbde29f33ee76c",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "APABETALONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Bromodomain and extra-terminal motif (BET) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary atherosclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "inherited lipid metabolism disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Impaired glucose tolerance"
+      }
+     },
+     {
+      "disease": {
+       "name": "Disorder of lipid metabolism"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "stage 5 chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Fabry disease"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "e49f2d902e15f4e8ca564c0dcb69186eb56e47294b7a36974c3e2d8247673de7",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "MOLIBRESIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Bromodomain and extra-terminal motif (BET) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nut midline carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nut midline carcinoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 2449,
+  "rows": [
+   {
+    "disease": {
+     "name": "Cornelia de Lange syndrome 6"
+    },
+    "score": 0.6887792063059259
+   },
+   {
+    "disease": {
+     "name": "Cornelia de Lange syndrome"
+    },
+    "score": 0.504914098870027
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.4937225935399361
+   },
+   {
+    "disease": {
+     "name": "syndromic intellectual disability"
+    },
+    "score": 0.4528995797019528
+   },
+   {
+    "disease": {
+     "name": "3q26 microduplication syndrome"
+    },
+    "score": 0.4457899797660625
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.4148189588732019
+   },
+   {
+    "disease": {
+     "name": "esophageal squamous cell carcinoma"
+    },
+    "score": 0.39568431213335364
+   },
+   {
+    "disease": {
+     "name": "nut midline carcinoma"
+    },
+    "score": 0.3911437247215054
+   }
+  ]
+ }
+}

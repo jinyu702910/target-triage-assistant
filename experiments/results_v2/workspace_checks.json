@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "Project creation, escaped titles, evidence saving, screening and notes persist after reload",
+    "Local search finds and saves real corpus evidence",
+    "Fixture-based public-search UI: abstract reader, find text, paper saving and manual update comparison",
+    "Markdown export and JSON backup/import preserve original projects, papers, notes and saved searches",
+    "Invalid public-paper URL in imported backup is rejected without mutation",
+    "Offline public-search limitation is explicit; all five workspaces fit mobile width",
+    "Report fixed TOC, real source expansion, figure lightbox, Escape and mobile directory work"
+  ],
+  "javascript_errors": [],
+  "public_ui_uses_fixture": true
+}

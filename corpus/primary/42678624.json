@@ -1,0 +1,10 @@
+{
+ "pmid": "42678624",
+ "doi": "10.1007/s10822-026-00912-4",
+ "title": "Discovery of novel acridine based inhibitors of Bruton's tyrosine kinase (BTK) via pharmacophore modeling and machine learning-driven virtual screening followed by molecular dynamic studies.",
+ "abstract": "Bruton's Tyrosine Kinase (BTK) has been recently recognized as an important drug design target for treating B-cell malignancies. Unfortunately, drug resistance is making the treatment of B-cell malignancies challenging. In this study, we employed a dual machine learning drug design approach that involves two parallel branches: the QSAR-GFA modeling (Branch 1) which engages the development of an interpretable structure activity relationships, and the KNIME® based machine learning modeling (Branch 2) which aimed at achieving high predictive accuracy. Subsequently, six machine learning modules, encompassing; the Random Forest model, the XGBoost Model (XGBoost), the Naive Bayes model, the k-Nearest Neighbors model, and the Support Vector Machines model were applied. Later, experimental validation through cytotoxicity assays against Raji lymphoma and K562 leukemia cell lines revealed several compounds that are exhibiting notable biological activity. For instance, compounds 166 and 168 which are acridine based displayed IC 50  values of 0.087 and 4.92 µM in Raji cells, respectively. Also, hits 166 and 168 were subjected to enzymatic evaluation by using a radiometric HotSpot™ kinase assay against BTK and yielded an IC 50  values of 12.2 µM and 23.8 µM, respectively. Finally, a key outcome of this study is the identification of a chemically distinct and novel, acridine-based antiproliferative hit candidates with measurable BTK inhibitory activity.",
+ "retrieved_at": "2026-09-13T16:17:46",
+ "url": "https://europepmc.org/article/MED/42678624",
+ "corrections": [],
+ "sha256": "973d63fa26b9e0cc653bec588461ef35e1f87ff1df9f49028bcba0457b4b3e3a"
+}

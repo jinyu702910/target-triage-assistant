@@ -1,0 +1,10 @@
+{
+ "pmid": "42696088",
+ "doi": "10.1186/s43556-026-00561-x",
+ "title": "The type I FLT3 inhibitor XL999 overrides secondary FLT3-ITD mutations that arise under gilteritinib and quizartinib treatment in acute myeloid leukemia.",
+ "abstract": "FMS-like tyrosine kinase 3 (FLT3) internal tandem duplication (FLT3-ITD) is a well-characterized genetic alteration associated with poor prognosis in acute myeloid leukemia (AML). Although FLT3 inhibitors, such as gilteritinib and quizartinib, initially show clinical efficacy, resistance frequently emerges because of secondary mutations. Through a kinase inhibitor library screen, we identified XL999, which exhibits potent antileukemic activity across diverse FLT3-mutant AML cell lines and primary patient samples. Mechanistically, biochemical and molecular docking analyses revealed that XL999 directly binds to FLT3-ITD, potentially independent of the common F691 resistance site, thereby suppressing downstream signaling pathways to induce cell cycle arrest and apoptosis. In preclinical mouse models harboring refractory FLT3-ITD-D835Y or ITD-F691L mutations, oral administration of XL999 effectively reduced the leukemic burden across the peripheral blood, spleen, and bone marrow, significantly prolonging survival compared with gilteritinib and quizartinib, with no overt systemic toxicity observed in short-term mouse tolerability studies. Furthermore, XL999 demonstrated robust efficacy in patient-derived xenograft models, complemented by a favorable oral bioavailability profile. Together, these findings suggest that XL999 may represent an orally bioavailable FLT3 inhibitor with the potential to overcome clinically relevant secondary resistance mutations in FLT3-ITD-positive AML, supporting its further investigation as a therapeutic candidate.",
+ "retrieved_at": "2026-09-13T16:33:22",
+ "url": "https://europepmc.org/article/MED/42696088",
+ "corrections": [],
+ "sha256": "62417a0e9ffe668ddc717243fd978d27eea39925413b39d77086dcb9e88eb2d2"
+}

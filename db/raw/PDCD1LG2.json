@@ -1,0 +1,247 @@
+{
+ "id": "ENSG00000197646",
+ "approvedSymbol": "PDCD1LG2",
+ "approvedName": "programmed cell death 1 ligand 2",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Plays a critical role in induction and maintenance of immune tolerance to self (PubMed:11224527, PubMed:12538684). Acts as a ligand for the inhibitory receptor PDCD1/PD-1, inhibiting T-cell proliferation by blocking cell cycle progression and cytokine production (PubMed:11224527). {ECO:0000269|PubMed:11224527, ECO:0000269|PubMed:12538684}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Secreted"
+  },
+  {
+   "location": "Endomembrane system ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Predicted to be secreted"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "a9553051365446379521d2bb6e045d12a9e8878592c86795e2f25fa4efda0714",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RHIGM12B7",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Programmed cell death 1 ligand 2 cross-linking agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 603,
+  "rows": [
+   {
+    "disease": {
+     "name": "melanoma"
+    },
+    "score": 0.4274917801604279
+   },
+   {
+    "disease": {
+     "name": "gastrointestinal stromal tumor"
+    },
+    "score": 0.3732756532315488
+   },
+   {
+    "disease": {
+     "name": "prostate adenocarcinoma"
+    },
+    "score": 0.3719006286585333
+   },
+   {
+    "disease": {
+     "name": "lymphoid neoplasm"
+    },
+    "score": 0.37181822534070674
+   },
+   {
+    "disease": {
+     "name": "kidney neoplasm"
+    },
+    "score": 0.37022661943040003
+   },
+   {
+    "disease": {
+     "name": "carcinoma of liver and intrahepatic biliary tract"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "bile duct carcinoma"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "hepatobiliary neoplasm"
+    },
+    "score": 0.3695798546847018
+   }
+  ]
+ }
+}

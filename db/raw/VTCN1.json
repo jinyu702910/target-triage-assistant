@@ -1,0 +1,222 @@
+{
+ "id": "ENSG00000134258",
+ "approvedSymbol": "VTCN1",
+ "approvedName": "V-set domain containing T cell activation inhibitor 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Negatively regulates T-cell-mediated immune response by inhibiting T-cell activation, proliferation, cytokine production and development of cytotoxicity. When expressed on the cell surface of tumor macrophages, plays an important role, together with regulatory T- cells (Treg), in the suppression of tumor-associated antigen-specific T-cell immunity. Involved in promoting epithelial cell transformation. {ECO:0000250|UniProtKB:Q7TSP5, ECO:0000269|PubMed:15878339, ECO:0000269|PubMed:16606666, ECO:0000269|PubMed:17509674, ECO:0000269|PubMed:17875732}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Cell Junctions"
+  },
+  {
+   "location": "Focal adhesion sites"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 328,
+  "rows": [
+   {
+    "disease": {
+     "name": "alcohol drinking"
+    },
+    "score": 0.3464719828807247
+   },
+   {
+    "disease": {
+     "name": "peripheral vascular disease"
+    },
+    "score": 0.27338556121428076
+   },
+   {
+    "disease": {
+     "name": "kidney disorder"
+    },
+    "score": 0.23486533958397257
+   },
+   {
+    "disease": {
+     "name": "Anxiety"
+    },
+    "score": 0.19742883611396345
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.11994053898032812
+   },
+   {
+    "disease": {
+     "name": "breast carcinoma"
+    },
+    "score": 0.1145435032972658
+   },
+   {
+    "disease": {
+     "name": "colorectal carcinoma"
+    },
+    "score": 0.11207603912942177
+   },
+   {
+    "disease": {
+     "name": "breast cancer"
+    },
+    "score": 0.1099225183760481
+   }
+  ]
+ }
+}

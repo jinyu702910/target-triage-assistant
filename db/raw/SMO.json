@@ -1,0 +1,1132 @@
+{
+ "id": "ENSG00000128602",
+ "approvedSymbol": "SMO",
+ "approvedName": "smoothened, frizzled class receptor",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "G protein-coupled receptor, which transduces the smoothened signaling pathway (PubMed:19592253, PubMed:27437577, PubMed:28344083, PubMed:31168089, PubMed:32929279, PubMed:36202993). Activated by cholesterol in response to hedgehog (DHH, IHH or SHH) morphogens (PubMed:27437577, PubMed:28344083, PubMed:32929279). In absence of hedgehog, SMO is inactivated by patched protein (PTCH1 or PTCH2), which prevents SMO access to cholesterol (PubMed:28344083). In response to hedgehog-binding to pathched, inhibition is relieved, promoting SMO translocation to primary cilium and activation by cholesterol: cholesterol causes a conformation change that triggers signaling via G protein G(i), mediating inhibition of adenylate cyclase activity and decreassed production of cAMP (PubMed:28344083, PubMed:31168089). Decreased cAMP levels then inhibit protein kinase A (PKA) and promote release of GLI (GLI1, GLI2 and GLI3) transcription factors, which activate expression of target genes (PubMed:31168089). Active SMO also directly inhibits PKA by sequestering its catalytic subunit, PRKACA, at the cell membrane, preventing PRKACA-mediated phosphorylation and subsequent processing of GLI transcription factors (PubMed:36202993, PubMed:39138140). Active SMO also promotes the removal of GPR161, a key inhibitor of the smoothened signaling pathway, from primary cilia (By similarity). {ECO:0000250|UniProtKB:P56726, ECO:0000269|PubMed:19592253, ECO:0000269|PubMed:27437577, ECO:0000269|PubMed:28344083, ECO:0000269|PubMed:31168089, ECO:0000269|PubMed:32929279, ECO:0000269|PubMed:36202993, ECO:0000269|PubMed:39138140}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Cell projection, cilium membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Golgi apparatus"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Primary cilium"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 10,
+  "rows": [
+   {
+    "id": "0a76ecac4bd2f96c82b244b0856ea1103882f414ef3e7bd3d1aa33c2bbed6fd7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SONIDEGIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "skin cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cirrhosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system embryonal neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ependymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2521eb39cc3d26d63586203ca88e37ce6f4de1a30909612ac1de3a07dcf112b9",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "TALADEGIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "idiopathic pulmonary fibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "2a1afd28917d85b762fc95c396d06712c3ba693461de696ebe237fe9a634a601",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SONIDEGIB PHOSPHATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "2aabd22f536ca590ba456f221c8e2b1089fd3341ee8a5b0bea911913f10e2e29",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "BMS-833923",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "336740963fdf4d1763adfc68650eadfecf1f1bc48b74f99be42864f421b67a37",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "GLASDEGIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       },
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "juvenile myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myeloid sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "77a0d7ecb238de8a8b8b37fbffc9672e6f6acdb1e35b79c48e9d4e24396988dc",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "TAK-441",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "851fd3aeed3b47886e800e1399b50c95e973d7f51e71893f346429562b379b53",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "VISMODEGIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chondrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary central nervous system lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "idiopathic pulmonary fibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Keratocystic odontogenic tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "meningioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "98ca99dd3fdde57c918c97507ae862c3128125cc32bb06341d0e789604326313",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "GLASDEGIB MALEATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "b6520a6a832c10045aeace0305a7cbb1890d244ccf1ce3f8cc7695e10bebf378",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "LEQ506",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "ca2794efc94005488c84e2aac5c52af0e879124d27d5d78d79544472a89145a4",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "PATIDEGIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Smoothened homolog antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chondrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glycogen storage disease VI"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 691,
+  "rows": [
+   {
+    "disease": {
+     "name": "Curry-Jones syndrome"
+    },
+    "score": 0.7443003542389293
+   },
+   {
+    "disease": {
+     "name": "basal cell carcinoma"
+    },
+    "score": 0.7438909638277323
+   },
+   {
+    "disease": {
+     "name": "congenital hypothalamic hamartoma syndrome"
+    },
+    "score": 0.6366575864148835
+   },
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.6194165338574978
+   },
+   {
+    "disease": {
+     "name": "medulloblastoma"
+    },
+    "score": 0.552678534457701
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.5247263264275714
+   },
+   {
+    "disease": {
+     "name": "Hirschsprung disease"
+    },
+    "score": 0.46197481835587717
+   },
+   {
+    "disease": {
+     "name": "osteoarthritis, hip"
+    },
+    "score": 0.46001965077777046
+   }
+  ]
+ }
+}

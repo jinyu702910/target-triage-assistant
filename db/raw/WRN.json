@@ -1,0 +1,225 @@
+{
+ "id": "ENSG00000165392",
+ "approvedSymbol": "WRN",
+ "approvedName": "WRN RecQ like helicase",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Multifunctional enzyme that has magnesium and ATP-dependent 3'-5' DNA-helicase activity on partially duplex substrates (PubMed:9224595, PubMed:9288107, PubMed:9611231). Also has 3'->5' exonuclease activity towards double-stranded (ds)DNA with a 5'-overhang (PubMed:11863428). Has no nuclease activity towards single-stranded (ss)DNA or blunt-ended dsDNA (PubMed:11863428). Helicase activity is most efficient with (d)ATP, but (d)CTP will substitute with reduced efficiency; strand displacement is enhanced by single-strand binding- protein (heterotrimeric replication protein A complex, RPA1, RPA2, RPA3) (PubMed:9611231). Binds preferentially to DNA substrates containing alternate secondary structures, such as replication forks and Holliday junctions. May play an important role in the dissociation of joint DNA molecules that can arise as products of homologous recombination, at stalled replication forks or during DNA repair. Alleviates stalling of DNA polymerases at the site of DNA lesions. Plays a role in the formation of DNA replication focal centers; stably associates with foci elements generating binding sites for RP-A (By similarity). Plays a role in double-strand break repair after gamma- irradiation (PubMed:9224595, PubMed:9288107, PubMed:9611231). Unwinds some G-quadruplex DNA (d(CGG)n tracts); unwinding seems to occur in both 5'-3' and 3'-5' direction and requires a short single-stranded tail (PubMed:10212265). d(CGG)n tracts have a propensity to assemble into tetraplex structures; other G-rich substrates from a telomeric or IgG switch sequence are not unwound (PubMed:10212265). Depletion leads to chromosomal breaks and genome instability (PubMed:33199508). {ECO:0000250|UniProtKB:O09053, ECO:0000269|PubMed:10212265, ECO:0000269|PubMed:11863428, ECO:0000269|PubMed:17563354, ECO:0000269|PubMed:18596042, ECO:0000269|PubMed:19283071, ECO:0000269|PubMed:19652551, ECO:0000269|PubMed:21639834, ECO:0000269|PubMed:27063109, ECO:0000269|PubMed:33199508, ECO:0000269|PubMed:9224595, ECO:0000269|PubMed:9288107, ECO:0000269|PubMed:9611231}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus, nucleolus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus, nucleoplasm"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Nuclear speckles"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 1002,
+  "rows": [
+   {
+    "disease": {
+     "name": "Werner syndrome"
+    },
+    "score": 0.828645145754454
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.555097197352966
+   },
+   {
+    "disease": {
+     "name": "melanoma"
+    },
+    "score": 0.4443803687733186
+   },
+   {
+    "disease": {
+     "name": "thyroid gland carcinoma"
+    },
+    "score": 0.4399716407679758
+   },
+   {
+    "disease": {
+     "name": "gastric carcinoma"
+    },
+    "score": 0.43842437154647257
+   },
+   {
+    "disease": {
+     "name": "intelligence"
+    },
+    "score": 0.42517575415935743
+   },
+   {
+    "disease": {
+     "name": "ovarian cancer"
+    },
+    "score": 0.3835710157035081
+   },
+   {
+    "disease": {
+     "name": "prostate carcinoma"
+    },
+    "score": 0.37522705738686585
+   }
+  ]
+ }
+}

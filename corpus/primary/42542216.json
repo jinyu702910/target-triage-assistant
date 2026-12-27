@@ -1,0 +1,10 @@
+{
+ "pmid": "42542216",
+ "doi": "10.1016/j.bmcl.2026.130747",
+ "title": "Design and synthesis of dual-target CDK9-EZH2 inhibitors using a pharmacophore fusion strategy.",
+ "abstract": "Cyclin-dependent kinase 9 (CDK9), a key member of the CDK family, plays a crucial role in transcriptional regulation. As its expression is dysregulated in various cancers, CDK9 is regarded as a promising therapeutic target. However, the clinical efficacy of traditional CDK9 inhibitors is limited by potential on-target toxicity, and degradation-based strategies face similar challenges. In recent years, dual-target inhibitors against CDK9 have gradually become a research focus. Our group previously reported a CDK9/EZH2 dual inhibitor, D16, though its activity still required further improvement. Furthermore, to validate the general applicability of this design strategy, we designed a series of new CDK9/EZH2 dual-target inhibitors by conjugating a self-designed CDK9-targeting fragment with a selective EZH2 inhibitor. Among them, compound A9 demonstrated excellent inhibitory activity, with IC 50  values of 19.3 nM in U2932 cells and 9.1 nM in KARPAS-422 cells. Compared to single-target inhibitors, its dual inhibitory action significantly increased the apoptosis rate and induced substantial DNA damage in DLBCL cells.",
+ "retrieved_at": "2026-09-13T16:21:25",
+ "url": "https://europepmc.org/article/MED/42542216",
+ "corrections": [],
+ "sha256": "a27014f068ca864916c8783421e8d6e7e8f88c0dc19dc575549a3ade4197ae85"
+}

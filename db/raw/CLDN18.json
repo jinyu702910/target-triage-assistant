@@ -1,0 +1,324 @@
+{
+ "id": "ENSG00000066405",
+ "approvedSymbol": "CLDN18",
+ "approvedName": "claudin 18",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Involved in alveolar fluid homeostasis via regulation of alveolar epithelial tight junction composition and therefore ion transport and solute permeability, potentially via downstream regulation of the actin cytoskeleton organization and beta-2-adrenergic signaling (By similarity). Required for lung alveolarization and maintenance of the paracellular alveolar epithelial barrier (By similarity). Acts to maintain epithelial progenitor cell proliferation and organ size, via regulation of YAP1 localization away from the nucleus and thereby restriction of YAP1 target gene transcription (By similarity). Acts as a negative regulator of RANKL-induced osteoclast differentiation, potentially via relocation of TJP2/ZO-2 away from the nucleus, subsequently involved in bone resorption in response to calcium deficiency (By similarity). Mediates the osteoprotective effects of estrogen, potentially via acting downstream of estrogen signaling independently of RANKL signaling pathways (By similarity). .",
+  "[Isoform A1]: Involved in the maintenance of homeostasis of the alveolar microenvironment via regulation of pH and subsequent T- cell activation in the alveolar space, is therefore indirectly involved in limiting C.neoformans infection. .",
+  "[Isoform A2]: Required for the formation of the gastric paracellular barrier via its role in tight junction formation, thereby involved in the response to gastric acidification. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell junction, tight junction"
+  },
+  {
+   "location": "Cell membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Cell junction, tight junction"
+  },
+  {
+   "location": "Cell junction, tight junction"
+  },
+  {
+   "location": "Lateral cell membrane"
+  },
+  {
+   "location": "Cell Junctions"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "899250003cbc68371e33530f89b2c0fcfb72e7ba0b88c87b94267d6667c66c53",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ZOLBETUXIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Claudin-18 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm of esophagus"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 484,
+  "rows": [
+   {
+    "disease": {
+     "name": "gastric adenocarcinoma"
+    },
+    "score": 0.5030845885879466
+   },
+   {
+    "disease": {
+     "name": "gastroesophageal junction adenocarcinoma"
+    },
+    "score": 0.4918149002605691
+   },
+   {
+    "disease": {
+     "name": "gastric cancer"
+    },
+    "score": 0.48938966953817153
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.39879853458254527
+   },
+   {
+    "disease": {
+     "name": "gastric neoplasm"
+    },
+    "score": 0.3746300199451185
+   },
+   {
+    "disease": {
+     "name": "neoplasm of esophagus"
+    },
+    "score": 0.37068859424875583
+   },
+   {
+    "disease": {
+     "name": "retinal disorder"
+    },
+    "score": 0.25465550325445563
+   },
+   {
+    "disease": {
+     "name": "type 2 diabetes mellitus"
+    },
+    "score": 0.24481897249441037
+   }
+  ]
+ }
+}

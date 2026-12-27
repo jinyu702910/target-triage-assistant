@@ -1,0 +1,907 @@
+{
+  "schema_version": "2.0",
+  "status": "development_regression_NOT_independent_validation",
+  "qa": [
+    {
+      "id": "legacy-000",
+      "target": "kras_g12c",
+      "question": "格索雷塞的ORR是多少",
+      "expected": "answered",
+      "refs": [
+        "E7"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-001",
+      "target": "kras_g12c",
+      "question": "CodeBreaK 200的教训是什么",
+      "expected": "answered",
+      "refs": [
+        "E9"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-002",
+      "target": "kras_g12c",
+      "question": "下一代机会在哪里",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-003",
+      "target": "kras_g12c",
+      "question": "sotorasib的mPFS是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-004",
+      "target": "shp2",
+      "question": "为什么SHP2单药几乎无效，联合却能到71%",
+      "expected": "answered",
+      "refs": [
+        "E11",
+        "E15"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-005",
+      "target": "shp2",
+      "question": "大药企为什么集体撤退",
+      "expected": "answered",
+      "refs": [
+        "E14"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-006",
+      "target": "shp2",
+      "question": "TNO155单药的疾病稳定率是多少",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-007",
+      "target": "shp2",
+      "question": "SHP099的结合口袋在哪里",
+      "expected": "answered",
+      "refs": [
+        "E9"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-008",
+      "target": "kras_g12c",
+      "question": "格索雷塞的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-009",
+      "target": "kras_g12c",
+      "question": "这个药对心血管有什么影响",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-010",
+      "target": "kras_g12c",
+      "question": "III期临床的入组标准是什么",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-011",
+      "target": "shp2",
+      "question": "JAB-3312的半衰期和生物利用度",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-012",
+      "target": "shp2",
+      "question": "这个药在日本的获批情况",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-013",
+      "target": "shp2",
+      "question": "和化疗相比哪个更便宜",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-014",
+      "target": "cldn18_2",
+      "question": "为什么CLDN18.2可以成为靶点",
+      "expected": "answered",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-015",
+      "target": "cldn18_2",
+      "question": "一线用佐妥昔单抗的依据是什么",
+      "expected": "answered",
+      "refs": [
+        "E4",
+        "E5"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-016",
+      "target": "cldn18_2",
+      "question": "CMG901的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-017",
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗治疗肺癌的数据",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-018",
+      "target": "erbb2",
+      "question": "HER2有哪些已获批药物",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-019",
+      "target": "tacstd2",
+      "question": "TROP2关联哪些疾病",
+      "expected": "answered",
+      "refs": [
+        "E2"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "legacy-020",
+      "target": "erbb2",
+      "question": "ERBB2的耐药机制是什么",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold"
+    },
+    {
+      "id": "challenge-000",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的样本量是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "565"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-001",
+      "target": "cldn18_2",
+      "question": "GLOW的样本量是多少",
+      "expected": "answered",
+      "refs": [
+        "E5"
+      ],
+      "contains": [
+        "507"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-002",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的入组人数是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "565"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-003",
+      "target": "cldn18_2",
+      "question": "GLOW入组多少例",
+      "expected": "answered",
+      "refs": [
+        "E5"
+      ],
+      "contains": [
+        "507"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-004",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的PFS是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "10.6"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-005",
+      "target": "cldn18_2",
+      "question": "GLOW的总生存期是多少",
+      "expected": "answered",
+      "refs": [
+        "E5"
+      ],
+      "contains": [
+        "14.4"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-006",
+      "target": "cldn18_2",
+      "question": "CMG901的ORR是多少",
+      "expected": "answered",
+      "refs": [
+        "E7"
+      ],
+      "contains": [
+        "35"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-007",
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-008",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-009",
+      "target": "cldn18_2",
+      "question": "GLOW的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-010",
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗治疗肺癌的数据",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-011",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT在乳腺癌中的PFS是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-012",
+      "target": "cldn18_2",
+      "question": "GLOW在儿童中的PFS是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-013",
+      "target": "cldn18_2",
+      "question": "CLDN18.1的疗效如何",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-014",
+      "target": "cldn18_2",
+      "question": "样本量是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-015",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的PFS和半衰期是多少",
+      "expected": "partial",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "10.6"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-016",
+      "target": "shp2",
+      "question": "TNO155的样本量是多少",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "contains": [
+        "118"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-017",
+      "target": "shp2",
+      "question": "TNO155的入组人数是多少",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "contains": [
+        "118"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-018",
+      "target": "shp2",
+      "question": "JAB-3312的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-019",
+      "target": "shp2",
+      "question": "SHP099的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-020",
+      "target": "shp2",
+      "question": "TNO155的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-021",
+      "target": "kras_g12c",
+      "question": "KRAS G12D的疗效如何",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-022",
+      "target": "kras_g12c",
+      "question": "格索雷塞的ORR是多少",
+      "expected": "answered",
+      "refs": [
+        "E7"
+      ],
+      "contains": [
+        "52"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-023",
+      "target": "kras_g12c",
+      "question": "sotorasib的PFS是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "6.8"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-024",
+      "target": "kras_g12c",
+      "question": "adagrasib的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-025",
+      "target": "kras_g12c",
+      "question": "格索雷塞在儿童中的ORR是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-026",
+      "target": "kras_g12c",
+      "question": "sotorasib在日本的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-027",
+      "target": "erbb2",
+      "question": "HER2的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    },
+    {
+      "id": "challenge-028",
+      "target": "tacstd2",
+      "question": "TROP2的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded"
+    }
+  ],
+  "identity": [
+    {
+      "query": "KRAS G12C",
+      "expected": "kras_g12c"
+    },
+    {
+      "query": "krasg12c",
+      "expected": "kras_g12c"
+    },
+    {
+      "query": "G12C",
+      "expected": "kras_g12c"
+    },
+    {
+      "query": "SHP2",
+      "expected": "shp2"
+    },
+    {
+      "query": "PTPN11",
+      "expected": "shp2"
+    },
+    {
+      "query": "CLDN18.2",
+      "expected": "cldn18_2"
+    },
+    {
+      "query": "HER2",
+      "expected": "erbb2"
+    },
+    {
+      "query": "TROP2",
+      "expected": "tacstd2"
+    },
+    {
+      "query": "CD20",
+      "expected": "ms4a1"
+    },
+    {
+      "query": "EGFR",
+      "expected": "egfr"
+    },
+    {
+      "query": "",
+      "expected": null
+    },
+    {
+      "query": " ",
+      "expected": null
+    },
+    {
+      "query": "KRAS",
+      "expected": null
+    },
+    {
+      "query": "CLDN18",
+      "expected": null
+    },
+    {
+      "query": "KRAS G12D",
+      "expected": null
+    },
+    {
+      "query": "KRAS G12V",
+      "expected": null
+    },
+    {
+      "query": "KRAS G13D",
+      "expected": null
+    },
+    {
+      "query": "KRAS Q61H",
+      "expected": null
+    },
+    {
+      "query": "CLDN18.1",
+      "expected": null
+    },
+    {
+      "query": "CLDN18.3",
+      "expected": null
+    },
+    {
+      "query": "DRD2",
+      "expected": null
+    },
+    {
+      "query": "HTR2A",
+      "expected": null
+    },
+    {
+      "query": "EGFR和HER2",
+      "expected": null
+    },
+    {
+      "query": "SHP2和HER2",
+      "expected": null
+    },
+    {
+      "query": "HER",
+      "expected": null
+    },
+    {
+      "query": "CD2",
+      "expected": null
+    },
+    {
+      "query": "asdfghjkl",
+      "expected": null
+    }
+  ],
+  "retrieval": [
+    {
+      "target": "kras_g12c",
+      "question": "格索雷塞的ORR是多少",
+      "refs": [
+        "E7"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "为什么KRAS以前被认为不可成药",
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "KRAS G12C占非小细胞肺癌的比例",
+      "refs": [
+        "E2"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "sotorasib CodeBreaK 100的疗效数据",
+      "refs": [
+        "E4"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "adagrasib什么时候获批",
+      "refs": [
+        "E5"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "CodeBreaK 200为什么失败",
+      "refs": [
+        "E9"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "KRAS G12C抑制剂的耐药机制",
+      "refs": [
+        "E10"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "中国G12C抑制剂的竞争格局 红海",
+      "refs": [
+        "E11"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "正大天晴引进格索雷塞的权益",
+      "refs": [
+        "E7"
+      ]
+    },
+    {
+      "target": "kras_g12c",
+      "question": "一线联合SHP2抑制剂的ORR",
+      "refs": [
+        "E11"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "SHP2的结构域与自抑制构象",
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "SHP099是怎么被发现的",
+      "refs": [
+        "E9"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "TNO155单药疗效如何",
+      "refs": [
+        "E11"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "为什么磷酸酶催化位点不可成药",
+      "refs": [
+        "E8"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "戈来雷塞联合JAB-3312的一线数据",
+      "refs": [
+        "E15",
+        "E16"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "大药企为什么从SHP2撤退",
+      "refs": [
+        "E14"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "PTPN11突变与努南综合征",
+      "refs": [
+        "E5"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "JAB-3312的III期注册研究",
+      "refs": [
+        "E16",
+        "E17"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "SHP2与PD-1的关系",
+      "refs": [
+        "E2"
+      ]
+    },
+    {
+      "target": "shp2",
+      "question": "BBP-398的一期结果",
+      "refs": [
+        "E18"
+      ]
+    },
+    {
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗一线治疗胃癌的PFS数据",
+      "refs": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "target": "cldn18_2",
+      "question": "CLDN18.2为什么是好的肿瘤靶点",
+      "refs": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "target": "cldn18_2",
+      "question": "CMG901的授权金额是多少",
+      "refs": [
+        "E8"
+      ]
+    },
+    {
+      "target": "cldn18_2",
+      "question": "satri-cel的II期随机对照数据",
+      "refs": [
+        "E11"
+      ]
+    },
+    {
+      "target": "cldn18_2",
+      "question": "CLDN18.2 ADC有几款进入III期",
+      "refs": [
+        "E13"
+      ]
+    },
+    {
+      "target": "cldn18_2",
+      "question": "这个靶点的临床试验有多少项",
+      "refs": [
+        "E12"
+      ]
+    },
+    {
+      "target": "erbb2",
+      "question": "HER2有哪些已获批药物",
+      "refs": [
+        "E4"
+      ]
+    },
+    {
+      "target": "erbb2",
+      "question": "ERBB2关联的疾病数量",
+      "refs": [
+        "E2"
+      ]
+    },
+    {
+      "target": "erbb2",
+      "question": "ERBB2的可成药性评估",
+      "refs": [
+        "E3"
+      ]
+    },
+    {
+      "target": "erbb2",
+      "question": "ERBB2的生物学功能与亚细胞定位",
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "target": "tacstd2",
+      "question": "TROP2的药物有几款",
+      "refs": [
+        "E4"
+      ]
+    },
+    {
+      "target": "tacstd2",
+      "question": "TROP2关联哪些疾病",
+      "refs": [
+        "E2"
+      ]
+    },
+    {
+      "target": "tacstd2",
+      "question": "TROP2的可成药性",
+      "refs": [
+        "E3"
+      ]
+    }
+  ]
+}

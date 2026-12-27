@@ -1,0 +1,228 @@
+{
+ "id": "ENSG00000136997",
+ "approvedSymbol": "MYC",
+ "approvedName": "MYC proto-oncogene, bHLH transcription factor",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Transcription factor that binds DNA in a non-specific manner, yet also specifically recognizes the core sequence 5'-CAC[GA]TG-3' (PubMed:24940000, PubMed:25956029). Activates the transcription of growth-related genes (PubMed:24940000, PubMed:25956029). Binds to the VEGFA promoter, promoting VEGFA production and subsequent sprouting angiogenesis (PubMed:24940000, PubMed:25956029). Regulator of somatic reprogramming, controls self-renewal of embryonic stem cells (By similarity). Functions with TAF6L to activate target gene expression through RNA polymerase II pause release (By similarity). Positively regulates transcription of HNRNPA1, HNRNPA2 and PTBP1 which in turn regulate splicing of pyruvate kinase PKM by binding repressively to sequences flanking PKM exon 9, inhibiting exon 9 inclusion and resulting in exon 10 inclusion and production of the PKM M2 isoform (PubMed:20010808). {ECO:0000250|UniProtKB:P01108, ECO:0000269|PubMed:20010808, ECO:0000269|PubMed:24940000, ECO:0000269|PubMed:25956029}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus, nucleoplasm"
+  },
+  {
+   "location": "Nucleus, nucleolus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 2146,
+  "rows": [
+   {
+    "disease": {
+     "name": "Burkitt lymphoma"
+    },
+    "score": 0.6301794577424522
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.5435846793301929
+   },
+   {
+    "disease": {
+     "name": "urinary bladder carcinoma"
+    },
+    "score": 0.5350439753843915
+   },
+   {
+    "disease": {
+     "name": "urinary bladder cancer"
+    },
+    "score": 0.49701800558735026
+   },
+   {
+    "disease": {
+     "name": "asthma"
+    },
+    "score": 0.48379244820061196
+   },
+   {
+    "disease": {
+     "name": "prostate carcinoma"
+    },
+    "score": 0.4680493783096866
+   },
+   {
+    "disease": {
+     "name": "type 2 diabetes mellitus"
+    },
+    "score": 0.46700697138966996
+   },
+   {
+    "disease": {
+     "name": "diffuse large B-cell lymphoma"
+    },
+    "score": 0.45449800878845426
+   }
+  ]
+ }
+}

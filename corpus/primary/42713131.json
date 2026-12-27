@@ -1,0 +1,10 @@
+{
+ "pmid": "42713131",
+ "doi": "10.3389/fphar.2026.1903253",
+ "title": "Tanshinone IIA restores CD8<sup>+</sup> T-cell immunity in TNBC by suppressing the IDO1-kynurenine axis.",
+ "abstract": "Introduction Immune checkpoint blockade (ICB) benefits only a minority of patients with triple-negative breast cancer (TNBC), partly because tryptophan catabolism through indoleamine 2,3-dioxygenase 1 (IDO1) and tryptophan 2,3-dioxygenase 2 (TDO2) generates kynurenine, activates aryl hydrocarbon receptor (AhR) signaling, and suppresses CD8 +  T-cell function. We investigated whether tanshinone IIA (Tan-IIA) modulates this pathway. Methods We integrated network pharmacology with TCGA Breast Invasive Carcinoma transcriptomic analyses and evaluated Tan-IIA in 4T1 and MDA-MB-231 cells, tumor-conditioned-medium CD8 +  T-cell assays, kynurenine add-back and IDO1-overexpression rescue experiments, and syngeneic 4T1 and EMT6 tumor models. Results IDO1 and TDO2 were identified as upregulated Tan-IIA-associated candidates linked to an inflamed-yet-dysfunctional immune phenotype. Tan-IIA dose-dependently suppressed basal and IFN-γ-induced IDO1 and TDO2 expression, reduced the Kyn/Trp ratio and IDO activity, downregulated AhR target genes in CD8 +  T cells, and restored CD8 +  T-cell proliferation and effector-marker expression. Exogenous kynurenine and Ido1 overexpression substantially reversed these effects. In vivo, Tan-IIA reduced tumor growth, lowered tumor IDO1 and TDO2 expression, enhanced T-cell infiltration, and showed CD8-dependent antitumor activity. In checkpoint-resistant 4T1 tumors, Tan-IIA combined with anti-PD-1 produced the strongest tumor control and longest survival. Discussion Tan-IIA relieves IDO1/TDO2-kynurenine-AhR metabolic immunosuppression and sensitizes TNBC to checkpoint blockade, supporting its further evaluation as a microenvironment-remodeling partner for ICB-resistant TNBC.",
+ "retrieved_at": "2026-09-13T16:37:46",
+ "url": "https://europepmc.org/article/MED/42713131",
+ "corrections": [],
+ "sha256": "938d62b37d0f0c1b664d6c182851643a255c7519f8464500d2766a0d0d70ed11"
+}

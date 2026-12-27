@@ -1,0 +1,10 @@
+{
+ "pmid": "42701943",
+ "doi": "10.1007/s10495-026-02435-7",
+ "title": "Lactate-associated H3K18la upregulates RNF166 to promote immune evasion in hepatocellular carcinoma by remodeling c-Jun ubiquitination.",
+ "abstract": "Hepatocellular carcinoma (HCC) is a leading cause of cancer-related mortality, and PD-L1-mediated immune evasion is a major mechanism of tumor immune suppression and an important target of immune checkpoint blockade. Here, we identified RNF166 as an E3 ubiquitin ligase that promotes immune evasion in HCC. RNF166 expression was upregulated in HCC tissues and correlated with PD-L1 levels, whereas RNF166 did not directly affect the proliferation or apoptosis of HCC cells. In immunocompetent mouse models, RNF166 overexpression accelerated tumor growth and suppressed CD8 + T-cell infiltration and cytotoxic function, while these effects were dependent on PD-L1 signaling and were attenuated in immunodeficient settings. Mechanistically, RNF166 physically interacted with c-Jun and promoted K63-linked ubiquitination of c-Jun at K50/K56, which was associated with reduced K48-linked ubiquitination and enhanced c-Jun stability. Stabilized c-Jun bound to the PD-L1 promoter and promoted PD-L1 transcription, thereby linking RNF166-mediated c-Jun stabilization to tumor immune suppression. Upstream, lactate accumulation increased H3K18la enrichment at the RNF166 promoter and contributed to RNF166 transcriptional upregulation. Therapeutically, pharmacological inhibition of c-Jun with T-5224 enhanced the antitumor effect of anti-PD-L1 blockade. Collectively, our findings delineate a lactate-H3K18la-RNF166-c-Jun-PD-L1 axis that promotes immune evasion in HCC and suggest that targeting RNF166 or the RNF166-c-Jun axis may improve PD-1/PD-L1-based immunotherapy.",
+ "retrieved_at": "2026-09-13T16:18:28",
+ "url": "https://europepmc.org/article/MED/42701943",
+ "corrections": [],
+ "sha256": "6d6b2db39e6bcd341f8e4529c106e3d24f629c35e7265fe9d1a01b2225bd8de9"
+}

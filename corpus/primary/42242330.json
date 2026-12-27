@@ -1,0 +1,10 @@
+{
+ "pmid": "42242330",
+ "doi": "10.1016/j.gene.2026.150256",
+ "title": "A systematic evaluation of the efficacy and safety of entrectinib in anaplastic thyroid carcinoma.",
+ "abstract": "Anaplastic thyroid carcinoma (ATC) is a highly aggressive malignancy with limited treatment options and poor responsiveness to conventional chemotherapy. In this study, we found that TrkA expression was markedly elevated in clinical ATC tissues compared with adjacent normal thyroid tissue. Knockdown of NTRK1, which encodes TrkA, reduced cell viability and sensitized ATC cells to paclitaxel. Consistently, the Trk inhibitor entrectinib decreased viability of genetically diverse ATC cell lines with nanomolar IC 50  values, and demonstrated synergy with paclitaxel across all tested lines. In vivo, entrectinib significantly delayed tumour progression in two independent xenograft studies, while combination therapy produced the most sustained suppression of tumour growth and the greatest extension of survival. Entrectinib was well tolerated at the administered dose, with no significant changes in body weight and serum biochemical markers. Collectively, these findings identify TrkA as a potential therapeutic target in ATC and support further investigation of entrectinib-based combination strategies to improve ATC treatment outcomes.",
+ "retrieved_at": "2026-09-13T16:48:04",
+ "url": "https://europepmc.org/article/MED/42242330",
+ "corrections": [],
+ "sha256": "0b531e70c20b39a2abd5e3e79e5f29a58b4a51fc060f2176add2b873006ebbea"
+}

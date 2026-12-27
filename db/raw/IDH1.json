@@ -1,0 +1,739 @@
+{
+ "id": "ENSG00000138413",
+ "approvedSymbol": "IDH1",
+ "approvedName": "isocitrate dehydrogenase (NADP(+)) 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Catalyzes the NADP(+)-dependent oxidative decarboxylation of isocitrate (D-threo-isocitrate) to 2-ketoglutarate (2-oxoglutarate), which is required by other enzymes such as the phytanoyl-CoA dioxygenase (PubMed:10521434, PubMed:19935646). Plays a critical role in the generation of NADPH, an important cofactor in many biosynthesis pathways (PubMed:10521434). May act as a corneal epithelial crystallin and may be involved in maintaining corneal epithelial transparency (By similarity). {ECO:0000250|UniProtKB:Q9XSG3, ECO:0000269|PubMed:10521434, ECO:0000269|PubMed:19935646, ECO:0000303|PubMed:10521434}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm, cytosol"
+  },
+  {
+   "location": "Peroxisome"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Nuclear bodies"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 8,
+  "rows": [
+   {
+    "id": "26fbdbddb47a9f3c7ec27cff4e02d5cd78e7227ef86c35b12e78e5648fbd836a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "DS-1001B",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4ed65d18b8fee4855e39435e6e6f06b3759801154a28af6318ea508e4ded7554",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "BAY1436032",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "68409dd0850413472e24db7827e178ec4f7a8302732ac94867fadff833dd39a4",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "OLUTASIDENIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hepatobiliary neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "intrahepatic cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chondrosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6a18c89e6adaa871a9955481ebb8846d7e3c136605a767585aa8f5e460cb8365",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "SAFUSIDENIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "astrocytoma (excluding glioblastoma)"
+      }
+     },
+     {
+      "disease": {
+       "name": "oligodendroglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ab0c99c90e15a16806acdd457a634ee482cac855a948d500192a096d58b244d1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "IVOSIDENIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "chondrosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "intrahepatic cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c07b47684433f56d64e7c04a05a90a11b5241616465a57139d9c4994fc90d701",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "VORASIDENIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       },
+       {
+        "mechanismOfAction": "IDH1/IDH2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP], mitochondrial inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "astrocytoma (excluding glioblastoma)"
+      }
+     },
+     {
+      "disease": {
+       "name": "oligodendroglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e7085972ea4811f243ed6a6eb869fb2b770688af52b061e034cb0f38ead5f649",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "IDH305",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "low grade glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fc7db1d66ebd14f47f824213e9e9310ec129e09401276f60d50b41bb67bfabe4",
+    "maxClinicalStage": "UNKNOWN",
+    "drug": {
+     "name": "VORASIDENIB CITRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "UNKNOWN",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP] cytoplasmic inhibitor"
+       },
+       {
+        "mechanismOfAction": "Isocitrate dehydrogenase [NADP], mitochondrial inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 827,
+  "rows": [
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.778844478011541
+   },
+   {
+    "disease": {
+     "name": "glioblastoma"
+    },
+    "score": 0.6573878658264094
+   },
+   {
+    "disease": {
+     "name": "cholangiocarcinoma"
+    },
+    "score": 0.6518854862308433
+   },
+   {
+    "disease": {
+     "name": "glioma"
+    },
+    "score": 0.6368115640282987
+   },
+   {
+    "disease": {
+     "name": "Maffucci syndrome"
+    },
+    "score": 0.6309131753999007
+   },
+   {
+    "disease": {
+     "name": "Enchondromatosis"
+    },
+    "score": 0.6285047089932715
+   },
+   {
+    "disease": {
+     "name": "astrocytoma (excluding glioblastoma)"
+    },
+    "score": 0.5886725886007972
+   },
+   {
+    "disease": {
+     "name": "oligodendroglioma"
+    },
+    "score": 0.5786651055937991
+   }
+  ]
+ }
+}

@@ -1,0 +1,533 @@
+{
+ "id": "ENSG00000105383",
+ "approvedSymbol": "CD33",
+ "approvedName": "CD33 molecule",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Sialic-acid-binding immunoglobulin-like lectin (Siglec) that plays a role in mediating cell-cell interactions and in maintaining immune cells in a resting state (PubMed:10611343, PubMed:11320212, PubMed:15597323). Preferentially recognizes and binds alpha-2,3- and more avidly alpha-2,6-linked sialic acid-bearing glycans (PubMed:7718872). Upon engagement of ligands such as C1q or syalylated glycoproteins, two immunoreceptor tyrosine-based inhibitory motifs (ITIMs) located in CD33 cytoplasmic tail are phosphorylated by Src-like kinases such as LCK (PubMed:10887109, PubMed:28325905). These phosphorylations provide docking sites for the recruitment and activation of protein-tyrosine phosphatases PTPN6/SHP-1 and PTPN11/SHP- 2 (PubMed:10206955, PubMed:10556798, PubMed:10887109). In turn, these phosphatases regulate downstream pathways through dephosphorylation of signaling molecules (PubMed:10206955, PubMed:10887109). One of the repressive effect of CD33 on monocyte activation requires phosphoinositide 3-kinase/PI3K (PubMed:15597323). {ECO:0000269|PubMed:10206955, ECO:0000269|PubMed:10556798, ECO:0000269|PubMed:10611343, ECO:0000269|PubMed:10887109, ECO:0000269|PubMed:11320212, ECO:0000269|PubMed:15597323, ECO:0000269|PubMed:28325905, ECO:0000269|PubMed:7718872}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Peroxisome"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 5,
+  "rows": [
+   {
+    "id": "02d7b5edd511ec955a1b850537f4860487a2040300a13ebd4ca2fad52125efd3",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "LINTUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Myeloid cell surface antigen CD33 other"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "childhood leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute promyelocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "638c2fda06ae84a516fb22ac080f24e80882fdc56e597c3d4cad4ce69bb5c9b3",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "GEMTUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Myeloid cell surface antigen CD33 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myeloid sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "76875da90c5f885d7b1c2d46253fe7efa9dcaf2c6d819b470c07a1e8c3c20cfc",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "ONCOLYSIN M",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Myeloid cell surface antigen CD33 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "childhood leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "91b6cdb729d88fd8417eb41e2c6740af9c5a8158697ea5e7e8f73168b3295106",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "GEMTUZUMAB OZOGAMICIN",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Myeloid cell surface antigen CD33 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute promyelocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome with excess blasts"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Myelodysplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "juvenile myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mixed phenotype acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ddca28e1ecea0c53151871f593cd2999906ff96ab0a1ee820987ad03751d7375",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AVE-9633",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Myeloid cell surface antigen CD33 binding agent"
+       },
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 633,
+  "rows": [
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.6050319014810533
+   },
+   {
+    "disease": {
+     "name": "Alzheimer disease"
+    },
+    "score": 0.5391633110882151
+   },
+   {
+    "disease": {
+     "name": "acute promyelocytic leukemia"
+    },
+    "score": 0.4686317078566507
+   },
+   {
+    "disease": {
+     "name": "myeloid leukemia"
+    },
+    "score": 0.40172179857611195
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.3984210205060624
+   },
+   {
+    "disease": {
+     "name": "acute myeloid leukemia by FAB classification"
+    },
+    "score": 0.3895987634801231
+   },
+   {
+    "disease": {
+     "name": "dengue disease"
+    },
+    "score": 0.37013422446672883
+   },
+   {
+    "disease": {
+     "name": "myelodysplastic syndrome"
+    },
+    "score": 0.3700096618118033
+   }
+  ]
+ }
+}

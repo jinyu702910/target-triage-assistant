@@ -1,0 +1,782 @@
+{
+ "id": "ENSG00000012124",
+ "approvedSymbol": "CD22",
+ "approvedName": "CD22 molecule",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Most highly expressed siglec (sialic acid-binding immunoglobulin-like lectin) on B-cells that plays a role in various aspects of B-cell biology including differentiation, antigen presentation, and trafficking to bone marrow (PubMed:34330755, PubMed:8627166). Binds to alpha 2,6-linked sialic acid residues of surface molecules such as CD22 itself, CD45 and IgM in a cis configuration. Can also bind to ligands on other cells as an adhesion molecule in a trans configuration (PubMed:20172905). Acts as an inhibitory coreceptor on the surface of B-cells and inhibits B-cell receptor induced signaling, characterized by inhibition of the calcium mobilization and cellular activation. Mechanistically, the immunoreceptor tyrosine-based inhibitory motif domain is phosphorylated by the Src kinase LYN, which in turn leads to the recruitment of the protein tyrosine phosphatase 1/PTPN6, leading to the negative regulation of BCR signaling (PubMed:8627166). If this negative signaling from is of sufficient strength, apoptosis of the B-cell can be induced (PubMed:20516366). {ECO:0000269|PubMed:20172905, ECO:0000269|PubMed:20516366, ECO:0000269|PubMed:34330755, ECO:0000269|PubMed:8627166}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 11,
+  "rows": [
+   {
+    "id": "07698a7575efca115fb9fdedde59b6a920014cfa2cd83c5e7223b4e26b5ccff5",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "INOTUZUMAB OZOGAMICIN",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mixed phenotype acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "precursor B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoblastic lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "precursor B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell acute lymphoblastic leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "23cb7ab96b1178d194f3c3993b6b90a79cbf5ad8eb266e63dd9d149556dd934e",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MOXETUMOMAB PASUDOTOX",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Elongation factor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "CD22 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hairy cell leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoblastic lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prolymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "3b1e390782911d9ef4a95d19f83fde425cf4b855f26428322244706cf2be36c5",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "YTTRIUM Y 90 EPRATUZUMAB TETRAXETAN",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3e786b71574a6a553f43be1437daee93f4f550c1f91e15314b069487db12cae3",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "BL22",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hairy cell leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prolymphocytic leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "466d66ae445623a3533bf69dffacedfb07b3e3abbeda486574eadeda8ccb4f7f",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "YTTRIUM Y 90 EPRATUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5526ef9e4fa27df467d4fd2dc8f1b56eb63e7d9f9715b650d7c5a7ab1ab93717",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "MONO-DGA-RFB4",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "a1323f2a5152b3ededb0d55b5f798f4b9f9a9876f484ef998a04aefb743dfa08",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "EPRATUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sjogren syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Waldenstrom macroglobulinemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lupus nephritis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ba383388cf97a2679ad9204b1e183581e73de4a157b5b44eab70622fc72de3a9",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "EPRATUZUMAB-CYS-TESIRINE",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "B-cell receptor CD22 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e23597e7092b84d085be2e09d79ca75406fc08dce2a373d3ab999931e92f4346",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "BECTUMOMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 other"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "efd489a6a219130647cd5890ad3fa71827f8606ce5b7c7ad6596cdce3460359c",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "INOTUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fb608e001d921c3300f9510d6ab6676f9a453771be50f685b80657ec90dd5b4d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "PINATUZUMAB VEDOTIN",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "CD22 binding agent"
+       },
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 421,
+  "rows": [
+   {
+    "disease": {
+     "name": "acute lymphoblastic leukemia"
+    },
+    "score": 0.5985466462144153
+   },
+   {
+    "disease": {
+     "name": "hairy cell leukemia"
+    },
+    "score": 0.531555566071433
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.4889923339952832
+   },
+   {
+    "disease": {
+     "name": "B-cell acute lymphoblastic leukemia"
+    },
+    "score": 0.44812439441177615
+   },
+   {
+    "disease": {
+     "name": "systemic lupus erythematosus"
+    },
+    "score": 0.4083051735645868
+   },
+   {
+    "disease": {
+     "name": "non-Hodgkin lymphoma"
+    },
+    "score": 0.32332181709680585
+   },
+   {
+    "disease": {
+     "name": "precursor B-cell acute lymphoblastic leukemia"
+    },
+    "score": 0.2985922341395771
+   },
+   {
+    "disease": {
+     "name": "lymphoma"
+    },
+    "score": 0.2985474351596135
+   }
+  ]
+ }
+}

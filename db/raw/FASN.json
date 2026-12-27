@@ -1,0 +1,223 @@
+{
+ "id": "ENSG00000169710",
+ "approvedSymbol": "FASN",
+ "approvedName": "fatty acid synthase",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Fatty acid synthetase is a multifunctional enzyme that catalyzes the de novo biosynthesis of long-chain saturated fatty acids starting from acetyl-CoA and malonyl-CoA in the presence of NADPH. This multifunctional protein contains 7 catalytic activities and a site for the binding of the prosthetic group 4'-phosphopantetheine of the acyl carrier protein ([ACP]) domain. {ECO:0000269|PubMed:16215233, ECO:0000269|PubMed:16969344, ECO:0000269|PubMed:26851298, ECO:0000269|PubMed:7567999, ECO:0000269|PubMed:8962082, ECO:0000269|PubMed:9356448}.",
+  "(Microbial infection) Fatty acid synthetase activity is required for SARS coronavirus-2/SARS-CoV-2 replication. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Melanosome"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Plasma membrane"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 645,
+  "rows": [
+   {
+    "disease": {
+     "name": "dengue disease"
+    },
+    "score": 0.4655904386064718
+   },
+   {
+    "disease": {
+     "name": "autism spectrum disorder"
+    },
+    "score": 0.3326218692162316
+   },
+   {
+    "disease": {
+     "name": "Epileptic encephalopathy"
+    },
+    "score": 0.2110294957318338
+   },
+   {
+    "disease": {
+     "name": "Parkinson disease"
+    },
+    "score": 0.21047361910148635
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.20506676044615754
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the skeletal system"
+    },
+    "score": 0.18023572944199037
+   },
+   {
+    "disease": {
+     "name": "placental abruption"
+    },
+    "score": 0.1276758377503248
+   },
+   {
+    "disease": {
+     "name": "Subdural hemorrhage"
+    },
+    "score": 0.1276758377503248
+   }
+  ]
+ }
+}

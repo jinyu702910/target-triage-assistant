@@ -1,0 +1,287 @@
+{
+ "id": "ENSG00000184584",
+ "approvedSymbol": "STING1",
+ "approvedName": "stimulator of interferon response cGAMP interactor 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Facilitator of innate immune signaling that acts as a sensor of cytosolic DNA from bacteria and viruses and promotes the production of type I interferon (IFN-alpha and IFN-beta) (PubMed:18724357, PubMed:18818105, PubMed:19433799, PubMed:19776740, PubMed:23027953, PubMed:23747010, PubMed:23910378, PubMed:27801882, PubMed:29973723, PubMed:30842659, PubMed:35045565, PubMed:35388221, PubMed:36808561, PubMed:37832545, PubMed:25704810, PubMed:39255680). Innate immune response is triggered in response to non-CpG double-stranded DNA from viruses and bacteria delivered to the cytoplasm (PubMed:26300263). Acts by binding cyclic dinucleotides: recognizes and binds cyclic di-GMP (c- di-GMP), a second messenger produced by bacteria, cyclic UMP-AMP (2',3'-cUAMP), and cyclic GMP-AMP (cGAMP), a messenger produced by CGAS in response to DNA virus in the cytosol (PubMed:21947006, PubMed:23258412, PubMed:23707065, PubMed:23722158, PubMed:23747010, PubMed:23910378, PubMed:26229117, PubMed:30842659, PubMed:35388221, PubMed:37379839). Upon binding to c-di-GMP, cUAMP or cGAMP, STING1 oligomerizes, translocates from the endoplasmic reticulum and is phosphorylated by TBK1 on the pLxIS motif, leading to recruitment and subsequent activation of the transcription factor IRF3 to induce expression of type I interferon and exert a potent anti-viral state (PubMed:22394562, PubMed:25636800, PubMed:29973723, PubMed:30842653, PubMed:35045565, PubMed:35388221, PubMed:30643259). Exhibits 2',3' phosphodiester linkage-specific ligand recognition: can bind both 2'-3' linked cGAMP (2'-3'-cGAMP) and 3'-3' linked cGAMP but is preferentially activated by 2'-3' linked cGAMP (PubMed:23747010, PubMed:23910378, PubMed:26300263). The preference for 2'-3'-cGAMP, compared to other linkage isomers is probably due to the ligand itself, which adopts an organized free-ligand conformation that resembles the STING1-bound conformation and pays low energy costs in changing into the active conformation (PubMed:26150511). In addition to promote the production of type I interferons, plays a direct role in autophagy (PubMed:30568238, PubMed:30842662). Following cGAMP-binding, STING1 buds from the endoplasmic reticulum into COPII vesicles, which then form the endoplasmic reticulum-Golgi intermediate compartment (ERGIC) (PubMed:30842662, PubMed:41639454, PubMed:41639452). The ERGIC serves as the membrane source for WIPI2 recruitment and LC3 lipidation, leading to formation of autophagosomes that target cytosolic DNA or DNA viruses for degradation by the lysosome (PubMed:30842662). Promotes autophagy by acting as a proton channel that directs proton efflux from the Golgi to facilitate MAP1LC3B/LC3B lipidation (PubMed:37535724). The autophagy- and interferon-inducing activities can be uncoupled and autophagy induction is independent of TBK1 phosphorylation (PubMed:30568238, PubMed:30842662). Autophagy is also triggered upon infection by bacteria: following c-di-GMP-binding, which is produced by live Gram-positive bacteria, promotes reticulophagy (By similarity). May be involved in translocon function, the translocon possibly being able to influence the induction of type I interferons (PubMed:18724357). May be involved in transduction of apoptotic signals via its association with the major histocompatibility complex class II (MHC-II) (By similarity). Involved in intercellular immune signaling. Cross-activated by 2',3'-cGAMP previously generated in virus-infected cells, triggers type I interferon signaling in macrophages and uninfected neighboring cells to propagate and amplify the antiviral immune response. {ECO:0000250|UniProtKB:Q3TBT3, ECO:0000269|PubMed:18724357, ECO:0000269|PubMed:18818105, ECO:0000269|PubMed:19433799, ECO:0000269|PubMed:19776740, ECO:0000269|PubMed:21947006, ECO:0000269|PubMed:22394562, ECO:0000269|PubMed:23027953, ECO:0000269|PubMed:23258412, ECO:0000269|PubMed:23707065, ECO:0000269|PubMed:23722158, ECO:0000269|PubMed:23747010, ECO:0000269|PubMed:23910378, ECO:0000269|PubMed:25636800, ECO:0000269|PubMed:25704810, ECO:0000269|PubMed:26150511, ECO:0000269|PubMed:26229117, ECO:0000269|PubMed:26300263, ECO:0000269|PubMed:27801882, ECO:0000269|PubMed:29973723, ECO:0000269|PubMed:30568238, ECO:0000269|PubMed:30643259, ECO:0000269|PubMed:30842653, ECO:0000269|PubMed:30842659, ECO:0000269|PubMed:30842662, ECO:0000269|PubMed:31992625, ECO:0000269|PubMed:35045565, ECO:0000269|PubMed:35388221, ECO:0000269|PubMed:36808561, ECO:0000269|PubMed:37379839, ECO:0000269|PubMed:37535724, ECO:0000269|PubMed:37832545, ECO:0000269|PubMed:39255680, ECO:0000269|PubMed:41639452, ECO:0000269|PubMed:41639454}.",
+  "(Microbial infection) Antiviral activity is antagonized by oncoproteins, such as papillomavirus (HPV) protein E7 and adenovirus early E1A protein (PubMed:26405230). Such oncoproteins prevent the ability to sense cytosolic DNA (PubMed:26405230). ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Endoplasmic reticulum membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Cytoplasm, perinuclear region"
+  },
+  {
+   "location": "Endoplasmic reticulum-Golgi intermediate compartment membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Golgi apparatus membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Cytoplasmic vesicle, autophagosome membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Mitochondrion outer membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Cell membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Basal body"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Primary cilium"
+  },
+  {
+   "location": "Vesicles"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "1ec364a5396338729f9fafee446fe273e77fee2db5849af1d68afb99921572d6",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ADU-S100",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Stimulator of interferon genes protein agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1301,
+  "rows": [
+   {
+    "disease": {
+     "name": "STING-associated vasculopathy with onset in infancy"
+    },
+    "score": 0.7418144299877018
+   },
+   {
+    "disease": {
+     "name": "COVID-19"
+    },
+    "score": 0.48464792473397716
+   },
+   {
+    "disease": {
+     "name": "dengue disease"
+    },
+    "score": 0.4757886818232641
+   },
+   {
+    "disease": {
+     "name": "hypothyroidism"
+    },
+    "score": 0.4416818323698977
+   },
+   {
+    "disease": {
+     "name": "severe acute respiratory syndrome"
+    },
+    "score": 0.3790670836223145
+   },
+   {
+    "disease": {
+     "name": "familial chilblain lupus"
+    },
+    "score": 0.37159445188330886
+   },
+   {
+    "disease": {
+     "name": "mucositis"
+    },
+    "score": 0.3218942150712351
+   },
+   {
+    "disease": {
+     "name": "response to radiation"
+    },
+    "score": 0.3214322402528792
+   }
+  ]
+ }
+}

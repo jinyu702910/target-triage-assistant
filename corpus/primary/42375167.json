@@ -1,0 +1,10 @@
+{
+ "pmid": "42375167",
+ "doi": "10.3892/ol.2026.15712",
+ "title": "Anti-CD20 and -PD-1 antibody effects on proliferation, apoptosis and cell cycle of endometrial cancer cells.",
+ "abstract": "The present study aimed to systematically evaluate the functional effects of the anti-CD20 antibody Rituximab and the programmed cell death 1 (PD-1/PDCD1) antibody Pembrolizumab on endometrial cancer (EC) cells. The expression levels of membrane spanning 4-domains A1 (MS4A1) and PDCD1 in EC tissues and cells were analyzed using the The Cancer Genome Atlas database with R programming language. The impacts of Rituximab and Pembrolizumab treatment on proliferation, apoptosis and cell cycle progression were assessed in Ishikawa and HEC-1A EC cell lines by means of CCK-8 assays and flow cytometry. Both MS4A1 and PDCD1 were significantly upregulated in EC tissues and cells compared with normal controls. Rituximab and Pembrolizumab demonstrated concentration-dependent inhibitory effects on the proliferation of EC cells, induced cell apoptosis and arrested cell cycle progression. Furthermore, the combination of Rituximab and Pembrolizumab resulted in enhanced and more potent suppression of cancer cell growth than either monotherapy alone. In conclusion, the combination of anti-CD20 antibody and PD-1 antibody exerts synergistic antiproliferative effects on EC cells  in vitro .",
+ "retrieved_at": "2026-09-13T16:44:12",
+ "url": "https://europepmc.org/article/MED/42375167",
+ "corrections": [],
+ "sha256": "c79cd9dfb1926be8498c5c09a867761eb5a5d294f2fb6023257e9ab3d6981506"
+}

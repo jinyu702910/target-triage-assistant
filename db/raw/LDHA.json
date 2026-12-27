@@ -1,0 +1,248 @@
+{
+ "id": "ENSG00000134333",
+ "approvedSymbol": "LDHA",
+ "approvedName": "lactate dehydrogenase A",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Interconverts simultaneously and stereospecifically pyruvate and lactate with concomitant interconversion of NADH and NAD(+). ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "a8e03612ec2c68abdd11a5f4b4d70eb9fc68b4355b9af7293e5c90ab7bd6e51a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "NEDOSIRAN SODIUM",
+     "drugType": "Oligonucleotide",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "L-lactate dehydrogenase A chain mRNA RNAi inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "primary hyperoxaluria"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary hyperoxaluria"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 916,
+  "rows": [
+   {
+    "disease": {
+     "name": "glycogen storage disease due to lactate dehydrogenase M-subunit deficiency"
+    },
+    "score": 0.7527313499469124
+   },
+   {
+    "disease": {
+     "name": "disorder of glycogen metabolism"
+    },
+    "score": 0.5050437040604883
+   },
+   {
+    "disease": {
+     "name": "Glycogen storage disease due to glycogenin deficiency"
+    },
+    "score": 0.5049795408912721
+   },
+   {
+    "disease": {
+     "name": "primary hyperoxaluria"
+    },
+    "score": 0.4465594910405845
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.18985199824708257
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.12003290447928505
+   },
+   {
+    "disease": {
+     "name": "breast cancer"
+    },
+    "score": 0.11805197951442893
+   },
+   {
+    "disease": {
+     "name": "breast carcinoma"
+    },
+    "score": 0.11672121479627465
+   }
+  ]
+ }
+}

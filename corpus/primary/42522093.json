@@ -1,0 +1,10 @@
+{
+ "pmid": "42522093",
+ "doi": "10.1080/15384047.2026.2703892",
+ "title": "DNA polymerase theta (Polθ): a novel candidate for targeted cancer therapy.",
+ "abstract": "DNA double-strand breaks (DSBs) are the most severe DNA damage, and defective repair can lead to apoptosis or malignant transformation. DSBs are mainly repaired by nonhomologous end joining (NHEJ) and homologous recombination (HR), while microhomology-mediated end joining (MMEJ) serves as a backup pathway. Since DNA polymerase theta (Polθ) is essential for MMEJ, this pathway is also named Polθ-mediated end joining. Polθ is barely expressed in normal tissues but overexpressed in many cancers, making it a promising therapeutic target. In recent years, Polθ inhibitors and related therapeutic strategies have emerged rapidly, with clinical trials underway. This review summarizes the structure, function and expression of Polθ in tumorigenesis, highlights synthetic lethal strategies, drug development and clinical translation, and discusses current limitations and future directions for cancer research.",
+ "retrieved_at": "2026-09-13T16:53:45",
+ "url": "https://europepmc.org/article/MED/42522093",
+ "corrections": [],
+ "sha256": "dc6d7fbcf558bec4d95eaa5edcac42fec0033e01d9a0fb534ab70724c4e73bda"
+}

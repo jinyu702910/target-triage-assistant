@@ -1,0 +1,2 @@
+# Only PDF upload needs this dependency; DOCX uses the Python standard library.
+pypdf==6.16.1

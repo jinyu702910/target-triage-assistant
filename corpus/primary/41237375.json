@@ -1,0 +1,10 @@
+{
+ "pmid": "41237375",
+ "doi": "10.1158/2159-8290.cd-25-1126",
+ "title": "PTEN Loss Promotes PI3Kβ Phosphorylation and EPHA2/SRC/p-PI3KβY962 Complex Assembly to Drive Tumorigenesis.",
+ "abstract": "Loss of the tumor-suppressor PTEN drives cancer progression and therapeutic resistance, yet no targeted therapies exist for PTEN-deficient tumors. In this study, we identify a critical druggable mechanism in which PTEN loss induces PI3Kβ phosphorylation for tumorigenesis. Using the BioID interactome, we uncovered a phosphorylation-dependent PI3Kβ-EPHA2 interaction in PTEN-null cells, driven by p-PI3KβY962. PTEN functions as a tyrosine phosphatase that normally dephosphorylates p-PI3KβY962. In PTEN-deficient contexts, enhanced p-PI3KβY962 forms a complex with EPHA2 and SRC, in which both kinases contribute to PI3Kβ phosphorylation, activating oncogenic pERK/c-MYC and pAKT pathways. We developed a selective p-PI3KβY962 antibody detecting p-PI3KβY962 in PTEN-deficient tumors across preclinical models and clinical tumor specimens. Disrupting p-PI3KβY962 suppressed tumor growth in multiple PTEN-null models. Dasatinib, an FDA-approved SRC/EPHA2 inhibitor, effectively reduced p-PI3KβY962 and inhibited tumor progression in PTEN-null but not PTEN wild-type tumors. These findings establish p-PI3KβY962 as a druggable target and biomarker for developing targeted therapy in PTEN-deficient cancers beyond conventional PI3K kinase inhibition. Significance We revealed a critical new mechanism that PTEN loss induces PI3Kβ phosphorylation and EPHA2/SRC/p-PI3KβY962 complex signaling to drive tumorigenesis. This work directs pharmaceutical development of p-PI3KβY962 inhibitors and biomarker-driven clinical trials repurposing dasatinib for PTEN-deficient solid tumor treatment, with potential to significantly improve outcomes of broad patients with PTEN-deficient tumors.",
+ "retrieved_at": "2026-09-13T16:51:59",
+ "url": "https://europepmc.org/article/MED/41237375",
+ "corrections": [],
+ "sha256": "e57749e357eafa402f44b406d97f0ddd1fe8132fc4b4f9f47e1d06996c53e895"
+}

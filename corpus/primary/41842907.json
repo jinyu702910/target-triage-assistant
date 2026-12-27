@@ -1,0 +1,10 @@
+{
+ "pmid": "41842907",
+ "doi": "10.1093/jmcb/mjag011",
+ "title": "Zbtb38 transcriptionally activates XIAP to regulate apoptosis in development and cancer.",
+ "abstract": "The X-linked inhibitor of apoptosis protein (XIAP) is a key suppressor of apoptosis, crucial for cellular differentiation, embryogenesis, and cancer progression. However, its upstream regulatory mechanisms remain poorly understood. Here, we demonstrate that the zinc finger transcription factor Zbtb38, a negative regulator of apoptosis, modulates XIAP expression in both loss- and gain-of-function experiments, irrespective of p53 expression. Notably, XIAP overexpression rescues the apoptosis induced by Zbtb38 knockdown, indicating that Zbtb38-associated apoptosis is at least partially XIAP-dependent. Mechanistically, Zbtb38 binds to E-box motifs within upstream regulatory regions of XIAP and activates its transcription. During embryonic stem cell differentiation and embryogenesis, Zbtb38 depletion increases apoptosis and reduces XIAP and Bcl-2 expression, underscoring their functional relevance in these processes. Analysis of human tumor datasets reveals a strong positive correlation between ZBTB38 and XIAP expression, with elevated ZBTB38 levels associated with high-grade malignancies. Furthermore, Zbtb38 knockdown induces apoptosis in cancer cells with reduced XIAP expression, regardless of p53 expression. Collectively, these findings uncover a novel Zbtb38-XIAP axis that regulates apoptosis during cellular differentiation, development, and oncogenesis and highlight its therapeutic potential in XIAP-driven and p53-deficient tumors.",
+ "retrieved_at": "2026-09-13T17:07:40",
+ "url": "https://europepmc.org/article/MED/41842907",
+ "corrections": [],
+ "sha256": "57cb927b8f4a25a623a78cf715254beb2ee64ebdf42c8ac73dc01d49c0c2e964"
+}

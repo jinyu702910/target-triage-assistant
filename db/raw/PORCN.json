@@ -1,0 +1,251 @@
+{
+ "id": "ENSG00000102312",
+ "approvedSymbol": "PORCN",
+ "approvedName": "porcupine O-acyltransferase",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Protein-serine O-palmitoleoyltransferase that acts as a key regulator of the Wnt signaling pathway by mediating the attachment of palmitoleate, a 16-carbon monounsaturated fatty acid (C16:1(9Z)), to Wnt proteins. Serine palmitoleoylation of WNT proteins is required for efficient binding to frizzled receptors. {ECO:0000250|UniProtKB:Q9JJJ7, ECO:0000269|PubMed:12034504, ECO:0000269|PubMed:20826466, ECO:0000269|PubMed:24292069}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Endoplasmic reticulum membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Vesicles"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "b42f9b79866bb1f387154de024cda05b81539b7aa450a5272e47de83c4f789eb",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "WNT-974",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Probable protein-cysteine N-palmitoyltransferase porcupine inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1688,
+  "rows": [
+   {
+    "disease": {
+     "name": "focal dermal hypoplasia"
+    },
+    "score": 0.8501792058142935
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.515570873703672
+   },
+   {
+    "disease": {
+     "name": "microphthalmia, isolated, with coloboma"
+    },
+    "score": 0.3860993170637112
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.3827876191188232
+   },
+   {
+    "disease": {
+     "name": "polydactyly"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "Global developmental delay"
+    },
+    "score": 0.3405678360919527
+   },
+   {
+    "disease": {
+     "name": "syndromic microphthalmia"
+    },
+    "score": 0.11826555349910459
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.08059372478449146
+   }
+  ]
+ }
+}

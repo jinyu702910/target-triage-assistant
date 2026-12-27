@@ -1,0 +1,213 @@
+{
+ "id": "ENSG00000198053",
+ "approvedSymbol": "SIRPA",
+ "approvedName": "signal regulatory protein alpha",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Immunoglobulin-like cell surface receptor for CD47. Acts as docking protein and induces translocation of PTPN6, PTPN11 and other binding partners from the cytosol to the plasma membrane. Supports adhesion of cerebellar neurons, neurite outgrowth and glial cell attachment. May play a key role in intracellular signaling during synaptogenesis and in synaptic function (By similarity). Involved in the negative regulation of receptor tyrosine kinase-coupled cellular responses induced by cell adhesion, growth factors or insulin. Mediates negative regulation of phagocytosis, mast cell activation and dendritic cell activation. CD47 binding prevents maturation of immature dendritic cells and inhibits cytokine production by mature dendritic cells. Plays a role in antiviral immunity and limits new world arenavirus infection by decreasing virus internalization (By similarity). Receptor for THBS1 (PubMed:24511121). Interaction with THBS1 stimulates phosphorylation of SIRPA (By similarity). In response to THBS1, involved in ROS signaling in non-phagocytic cells, stimulating NADPH oxidase-derived ROS production (PubMed:24511121). {ECO:0000250, ECO:0000250|UniProtKB:P97710, ECO:0000269|PubMed:10469599, ECO:0000269|PubMed:11509594, ECO:0000269|PubMed:24511121}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Membrane; Single-pass type I membrane protein"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 731,
+  "rows": [
+   {
+    "disease": {
+     "name": "type 2 diabetes mellitus"
+    },
+    "score": 0.424454216416874
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.3598540392601909
+   },
+   {
+    "disease": {
+     "name": "diabetes mellitus"
+    },
+    "score": 0.3544298565323798
+   },
+   {
+    "disease": {
+     "name": "thrombocytopenia 4"
+    },
+    "score": 0.3447136438204998
+   },
+   {
+    "disease": {
+     "name": "hemorrhagic disease"
+    },
+    "score": 0.33984819132226735
+   },
+   {
+    "disease": {
+     "name": "tooth disorder"
+    },
+    "score": 0.3311776328733313
+   },
+   {
+    "disease": {
+     "name": "alcohol drinking"
+    },
+    "score": 0.24532912083292097
+   },
+   {
+    "disease": {
+     "name": "cervical squamous cell carcinoma"
+    },
+    "score": 0.24468620139784883
+   }
+  ]
+ }
+}

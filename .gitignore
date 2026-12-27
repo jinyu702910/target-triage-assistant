@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+API_KEY_LIST.txt
+platform-settings.json

@@ -1,0 +1,10 @@
+{
+ "pmid": "41735640",
+ "doi": "10.1038/s43018-026-01130-5",
+ "title": "The GENEVA platform models tumor mosaicism to reveal variations of responses to KRAS inhibitors and identify improved drug combinations.",
+ "abstract": "The clinical success of cancer drug candidates depends on efficacy across many different individuals. Because xenografts are challenging to scale, we currently rely on a limited set of in vivo preclinical models. Here, to address this limitation, we introduce GENEVA, a scalable single-cell-resolution platform for measuring responses to drug perturbations. GENEVA models cancer genetic diversity by combining multiple patient-derived cell lines and cancer cell lines into pooled three-dimensional cultures and xenograft models, allowing us to study drug responses across a wide range of genetic backgrounds within a single experiment. We apply GENEVA to investigate KRAS-G12C inhibitors and demonstrate that mitochondrial activation is a key driver of cell death following KRAS inhibition, while epithelial-to-mesenchymal transition is a prominent resistance mechanism. These findings highlight the utility of GENEVA to identify therapeutic targets and optimize combination therapies with the potential to bridge the gap between preclinical cancer models and patient outcomes.",
+ "retrieved_at": "2026-09-13T16:05:35",
+ "url": "https://europepmc.org/article/MED/41735640",
+ "corrections": [],
+ "sha256": "f541e23bd84c06b7a78da4b7843aba2447e207b1f11b8f20cc59aef5ec0588db"
+}

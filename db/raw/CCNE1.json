@@ -1,0 +1,219 @@
+{
+ "id": "ENSG00000105173",
+ "approvedSymbol": "CCNE1",
+ "approvedName": "cyclin E1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Essential for the control of the cell cycle at the G1/S (start) transition. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 762,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.5007989516913564
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the skeletal system"
+    },
+    "score": 0.42392120064125544
+   },
+   {
+    "disease": {
+     "name": "urinary bladder cancer"
+    },
+    "score": 0.4233391238204316
+   },
+   {
+    "disease": {
+     "name": "gastric carcinoma"
+    },
+    "score": 0.4114358286529882
+   },
+   {
+    "disease": {
+     "name": "urinary bladder carcinoma"
+    },
+    "score": 0.40948038423505484
+   },
+   {
+    "disease": {
+     "name": "esophageal adenocarcinoma"
+    },
+    "score": 0.38558652030130736
+   },
+   {
+    "disease": {
+     "name": "obesity disorder"
+    },
+    "score": 0.3809706381941569
+   },
+   {
+    "disease": {
+     "name": "colorectal adenocarcinoma"
+    },
+    "score": 0.37992439481732654
+   }
+  ]
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "id": "ENSG00000168906",
+ "approvedSymbol": "MAT2A",
+ "approvedName": "methionine adenosyltransferase 2A",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Catalyzes the formation of S-adenosylmethionine from methionine and ATP. The reaction comprises two steps that are both catalyzed by the same enzyme: formation of S-adenosylmethionine (AdoMet) and triphosphate, and subsequent hydrolysis of the triphosphate. {ECO:0000269|PubMed:10644686, ECO:0000269|PubMed:23189196, ECO:0000269|PubMed:25075345}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 242,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.5446145210591903
+   },
+   {
+    "disease": {
+     "name": "familial thoracic aortic aneurysm and aortic dissection"
+    },
+    "score": 0.41569997702464406
+   },
+   {
+    "disease": {
+     "name": "autoimmune disorder of central nervous system"
+    },
+    "score": 0.3402637990300213
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the cardiovascular system"
+    },
+    "score": 0.19214872593506246
+   },
+   {
+    "disease": {
+     "name": "prostate carcinoma"
+    },
+    "score": 0.18118445000089312
+   },
+   {
+    "disease": {
+     "name": "vitamin K-dependent clotting factors, combined deficiency of, type 1"
+    },
+    "score": 0.17664627505172745
+   },
+   {
+    "disease": {
+     "name": "thoracic aortic aneurysm"
+    },
+    "score": 0.1515412403515308
+   },
+   {
+    "disease": {
+     "name": "malunion fracture"
+    },
+    "score": 0.10880626117134108
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "editable plan approval and history",
+    "local HTTP model decisions create and invoke workflow plugin",
+    "registered retrieval and cited answer execute",
+    "stage routing UI, writer model, reviewer model and per-stage token audit",
+    "result-linked manual review",
+    "offline network blocking",
+    "no-model original excerpt flow",
+    "agent/audit/template/routing mobile layout"
+  ],
+  "llm_validation": "deterministic local compatibility fixture; not a live model capability benchmark",
+  "javascript_errors": []
+}

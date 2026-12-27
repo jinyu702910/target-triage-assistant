@@ -1,0 +1,1884 @@
+{
+  "variant": "no_synonyms",
+  "qa": [
+    {
+      "id": "legacy-000",
+      "target": "kras_g12c",
+      "question": "格索雷塞的ORR是多少",
+      "expected": "answered",
+      "refs": [
+        "E7"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "II期（NCT05383898，WCLC 2024更新，数据截止2024-05-17）：ORR 52.0%（123例），DCR 88.6%，mPFS 9.1个月，mOS 14.1个月 [E7]。",
+      "actual_refs": [
+        "E7"
+      ],
+      "latency_ms": 8.598300046287477
+    },
+    {
+      "id": "legacy-001",
+      "target": "kras_g12c",
+      "question": "CodeBreaK 200的教训是什么",
+      "expected": "answered",
+      "refs": [
+        "E9"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "bank",
+      "answer": "确证性III期CodeBreaK 200中，sotorasib对比多西他赛mPFS仅5.6对4.3个月，OS无显著差异 [E9]；FDA咨询委员会认定该PFS获益无法被可靠解释，完全批准受阻——单臂II期的漂亮ORR不等于确定性临床获益 [E9]。",
+      "actual_refs": [
+        "E9"
+      ],
+      "latency_ms": 0.48040004912763834
+    },
+    {
+      "id": "legacy-002",
+      "target": "kras_g12c",
+      "question": "下一代机会在哪里",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "bank",
+      "answer": "G12C与SHP2抑制剂的全口服联合方案一线ORR约71%，路径已被验证 [E11]；中国已有4款G12C抑制剂获批、14款处于II期及以上临床，单药二线赛道已成红海 [E11]；下一代机会包括pan-KRAS（如RMC-6236）、上游SHP2/SOS1联合阻断、耐药突变专属抑制剂与新模态（分子胶、PROTAC） [E11]。",
+      "actual_refs": [
+        "E11"
+      ],
+      "latency_ms": 0.24389999452978373
+    },
+    {
+      "id": "legacy-003",
+      "target": "kras_g12c",
+      "question": "sotorasib的mPFS是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "CodeBreaK 100：ORR 37.1%，mPFS 6.8个月 [E4]。",
+      "actual_refs": [
+        "E4"
+      ],
+      "latency_ms": 0.36369997542351484
+    },
+    {
+      "id": "legacy-004",
+      "target": "shp2",
+      "question": "为什么SHP2单药几乎无效，联合却能到71%",
+      "expected": "answered",
+      "refs": [
+        "E11",
+        "E15"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "bank",
+      "answer": "TNO155（诺华）单药I期118例晚期实体瘤中最佳疗效仅为疾病稳定20%（24例），中位持续时间4.9个月，80%因疾病进展停药 [E11]；TNO155是全球首个进入临床的变构SHP2抑制剂 [E11]；戈来雷塞联合sitneprotafib（JAB-3312）的I/IIa期研究纳入171例KRAS G12C突变NSCLC，其中102例为初治一线患者 [E15]；该全口服联合方案在一线人群ORR 71%、mPFS 12.2个月，为全球首个公开发表的KRAS G12C+SHP2全口服联合完整数据 [E15]。",
+      "actual_refs": [
+        "E11",
+        "E15"
+      ],
+      "latency_ms": 2.2495000157505274
+    },
+    {
+      "id": "legacy-005",
+      "target": "shp2",
+      "question": "大药企为什么集体撤退",
+      "expected": "answered",
+      "refs": [
+        "E14"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "bank",
+      "answer": "TNO155（诺华）单药I期118例晚期实体瘤中最佳疗效仅为疾病稳定20%（24例），中位持续时间4.9个月，80%因疾病进展停药 [E11]；TNO155是全球首个进入临床的变构SHP2抑制剂 [E11]；基因泰克2024年7月终止与Relay合作退回RLY-1971权益，累计投入超1.2亿美元 [E14]；赛诺菲2022年退回RMC-4630、AbbVie 2023年退回加科思权益、BMS 2024年终止BridgeBio协议、Erasca叫停SHP2项目——撤退共同背景是单药弱、联合毒性窗口窄、RAS(ON)新模态竞争挤压 [E14]；一线全剂量组cORR 64.7%（66/102）、DCR 93.1%；最优剂量组（戈来雷塞800mg QD+JAB-3312 2mg用一周停一周）cORR 77.4%（24/31），54.8%患者肿瘤缩小超50% [E16]；联合方案≥3级TRAE 43.8%（全剂量组），最优间歇给药组降至36.7%，无5级TRAE——间歇给药是当前主要减毒工程手段 [E16]；JAB-3312是全球首个进入III期注册研究的SHP2抑制剂（NCT06416410，一线对照PD-1+化疗，2024年8月7日首例入组） [E16]。",
+      "actual_refs": [
+        "E11",
+        "E14",
+        "E16"
+      ],
+      "latency_ms": 0.3633000887930393
+    },
+    {
+      "id": "legacy-006",
+      "target": "shp2",
+      "question": "TNO155单药的疾病稳定率是多少",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "bank",
+      "answer": "TNO155（诺华）单药I期118例晚期实体瘤中最佳疗效仅为疾病稳定20%（24例），中位持续时间4.9个月，80%因疾病进展停药 [E11]；TNO155是全球首个进入临床的变构SHP2抑制剂 [E11]。",
+      "actual_refs": [
+        "E11"
+      ],
+      "latency_ms": 0.5359000060707331
+    },
+    {
+      "id": "legacy-007",
+      "target": "shp2",
+      "question": "SHP099的结合口袋在哪里",
+      "expected": "answered",
+      "refs": [
+        "E9"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "rag",
+      "answer": "2016年诺华团队报道SHP099：不与催化位点结合，而是插在N-SH2、C-SH2与PTP三域交界处的隧道样变构口袋中，像分子胶一样把SHP2锁死在自抑制构象，同时阻断催化与支架功能 [E9]。",
+      "actual_refs": [
+        "E9"
+      ],
+      "latency_ms": 0.7831000257283449
+    },
+    {
+      "id": "legacy-008",
+      "target": "kras_g12c",
+      "question": "格索雷塞的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.29710005037486553
+    },
+    {
+      "id": "legacy-009",
+      "target": "kras_g12c",
+      "question": "这个药对心血管有什么影响",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。问题涉及知识库未收录的概念（这个药对心血管、影响），按 SOP 规范不做推测补全；可补充该方向证据后再次提问。",
+      "actual_refs": [],
+      "latency_ms": 0.14949997421354055
+    },
+    {
+      "id": "legacy-010",
+      "target": "kras_g12c",
+      "question": "III期临床的入组标准是什么",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。问题涉及知识库未收录的概念（入组标准），按 SOP 规范不做推测补全；可补充该方向证据后再次提问。",
+      "actual_refs": [],
+      "latency_ms": 0.1401000190526247
+    },
+    {
+      "id": "legacy-011",
+      "target": "shp2",
+      "question": "JAB-3312的半衰期和生物利用度",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.4018999170511961
+    },
+    {
+      "id": "legacy-012",
+      "target": "shp2",
+      "question": "这个药在日本的获批情况",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "actual_refs": [],
+      "latency_ms": 0.24610001128166914
+    },
+    {
+      "id": "legacy-013",
+      "target": "shp2",
+      "question": "和化疗相比哪个更便宜",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。问题涉及知识库未收录的概念（化疗相比、更便宜），按 SOP 规范不做推测补全；可补充该方向证据后再次提问。",
+      "actual_refs": [],
+      "latency_ms": 0.1498999772593379
+    },
+    {
+      "id": "legacy-014",
+      "target": "cldn18_2",
+      "question": "为什么CLDN18.2可以成为靶点",
+      "expected": "answered",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "bank",
+      "answer": "CLDN18.2是紧密连接蛋白claudin 18的亚型，由261个氨基酸组成，含四个跨膜结构域，维持上皮紧密连接功能 [E1]；正常胃黏膜中CLDN18.2埋藏于紧密连接内部、免疫细胞与抗体不可及；恶变后细胞极性丧失，CLDN18.2暴露于肿瘤细胞表面成为可及靶点 [E1]；CLDN18.2在正常组织中表达高度受限，在胃癌/胃食管结合部癌、胰腺癌等多种实体瘤中异常表达，是高度选择性的肿瘤生物标志物 [E2]；zolbetuximab为嵌合IgG1单抗，结合CLDN18.2后通过ADCC与CDC杀伤肿瘤细胞，属不带载荷的裸抗，需与化疗联用 [E6]；CLDN18.2在正常胃黏膜亦有表达，输注相关恶心呕吐是其特征性毒性，需预防性止吐与控制输注速度 [E6]。",
+      "actual_refs": [
+        "E1",
+        "E2",
+        "E6"
+      ],
+      "latency_ms": 1.9367000786587596
+    },
+    {
+      "id": "legacy-015",
+      "target": "cldn18_2",
+      "question": "一线用佐妥昔单抗的依据是什么",
+      "expected": "answered",
+      "refs": [
+        "E4",
+        "E5"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": false,
+      "mode": "bank",
+      "answer": "2024年10月18日FDA批准zolbetuximab-clzb（Vyloy，安斯泰来）联合含氟尿嘧啶与铂类化疗，一线治疗CLDN18.2阳性、HER2阴性的局部晚期不可切除或转移性胃/胃食管结合部腺癌，为全球首个CLDN18.2靶向药物 [E3]；CLDN18.2阳性定义为≥75%存活肿瘤细胞呈中-强膜染色（VENTANA CLDN18 (43-14A) RxDx伴随诊断试剂同日获批） [E3]；中国晚期胃/胃食管结合部癌患者中约35%为CLDN18.2阳性（安斯泰来NMPA获批公告口径） [E3]。",
+      "actual_refs": [
+        "E3"
+      ],
+      "latency_ms": 0.4430999979376793
+    },
+    {
+      "id": "legacy-016",
+      "target": "cldn18_2",
+      "question": "CMG901的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.3192999865859747
+    },
+    {
+      "id": "legacy-017",
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗治疗肺癌的数据",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "actual_refs": [],
+      "latency_ms": 0.39569998625665903
+    },
+    {
+      "id": "legacy-018",
+      "target": "erbb2",
+      "question": "HER2有哪些已获批药物",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "rag",
+      "answer": "Open Targets 收录靶向 ERBB2 的药物/临床候选共 48 款 [E4]。",
+      "actual_refs": [
+        "E4"
+      ],
+      "latency_ms": 2.535399980843067
+    },
+    {
+      "id": "legacy-019",
+      "target": "tacstd2",
+      "question": "TROP2关联哪些疾病",
+      "expected": "answered",
+      "refs": [
+        "E2"
+      ],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "rag",
+      "answer": "Open Targets 收录 TACSTD2 相关疾病/表型 527 项（证据加权关联） [E2]。",
+      "actual_refs": [
+        "E2"
+      ],
+      "latency_ms": 1.2412999058142304
+    },
+    {
+      "id": "legacy-020",
+      "target": "erbb2",
+      "question": "ERBB2的耐药机制是什么",
+      "expected": "refused",
+      "refs": [],
+      "stratum": "legacy_regression",
+      "label_origin": "original_developer_gold",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。问题涉及知识库未收录的概念（耐药机制），按 SOP 规范不做推测补全；可补充该方向证据后再次提问。",
+      "actual_refs": [],
+      "latency_ms": 0.15630002599209547
+    },
+    {
+      "id": "challenge-000",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的样本量是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "565"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750） [E4]。",
+      "actual_refs": [
+        "E4"
+      ],
+      "latency_ms": 0.3749999450519681
+    },
+    {
+      "id": "challenge-001",
+      "target": "cldn18_2",
+      "question": "GLOW的样本量是多少",
+      "expected": "answered",
+      "refs": [
+        "E5"
+      ],
+      "contains": [
+        "507"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "III期GLOW（507例）：zolbetuximab+CAPOX对比安慰剂+CAPOX，mPFS 8.2对6.8个月（HR 0.687），mOS 14.4对12.2个月（HR 0.771） [E5]。",
+      "actual_refs": [
+        "E5"
+      ],
+      "latency_ms": 0.3602999495342374
+    },
+    {
+      "id": "challenge-002",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的入组人数是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "565"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750） [E4]。",
+      "actual_refs": [
+        "E4"
+      ],
+      "latency_ms": 0.3507999936118722
+    },
+    {
+      "id": "challenge-003",
+      "target": "cldn18_2",
+      "question": "GLOW入组多少例",
+      "expected": "answered",
+      "refs": [
+        "E5"
+      ],
+      "contains": [
+        "507"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "III期GLOW（507例）：zolbetuximab+CAPOX对比安慰剂+CAPOX，mPFS 8.2对6.8个月（HR 0.687），mOS 14.4对12.2个月（HR 0.771） [E5]。",
+      "actual_refs": [
+        "E5"
+      ],
+      "latency_ms": 0.3301999531686306
+    },
+    {
+      "id": "challenge-004",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的PFS是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "10.6"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750） [E4]。",
+      "actual_refs": [
+        "E4"
+      ],
+      "latency_ms": 0.3429000498726964
+    },
+    {
+      "id": "challenge-005",
+      "target": "cldn18_2",
+      "question": "GLOW的总生存期是多少",
+      "expected": "answered",
+      "refs": [
+        "E5"
+      ],
+      "contains": [
+        "14.4"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "III期GLOW（507例）：zolbetuximab+CAPOX对比安慰剂+CAPOX，mPFS 8.2对6.8个月（HR 0.687），mOS 14.4对12.2个月（HR 0.771） [E5]。",
+      "actual_refs": [
+        "E5"
+      ],
+      "latency_ms": 0.3310000756755471
+    },
+    {
+      "id": "challenge-006",
+      "target": "cldn18_2",
+      "question": "CMG901的ORR是多少",
+      "expected": "answered",
+      "refs": [
+        "E7"
+      ],
+      "contains": [
+        "35"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "CMG901（AZD0901）I期剂量扩展：89例CLDN18.2高表达胃/胃食管结合部癌确认ORR 35%、确认DCR 70%，2.2mg/kg剂量组确认ORR 48%，mPFS 4.8个月、mOS 11.8个月 [E7]；IBI343高表达亚组数据：6mg/kg确认ORR约29%、8mg/kg确认ORR 47.1%（信达披露口径） [E13]。",
+      "actual_refs": [
+        "E7",
+        "E13"
+      ],
+      "latency_ms": 0.47669990453869104
+    },
+    {
+      "id": "challenge-007",
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.28739997651427984
+    },
+    {
+      "id": "challenge-008",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.19990000873804092
+    },
+    {
+      "id": "challenge-009",
+      "target": "cldn18_2",
+      "question": "GLOW的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.18900004215538502
+    },
+    {
+      "id": "challenge-010",
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗治疗肺癌的数据",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "actual_refs": [],
+      "latency_ms": 0.38629991468042135
+    },
+    {
+      "id": "challenge-011",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT在乳腺癌中的PFS是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "actual_refs": [],
+      "latency_ms": 0.2843000693246722
+    },
+    {
+      "id": "challenge-012",
+      "target": "cldn18_2",
+      "question": "GLOW在儿童中的PFS是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "actual_refs": [],
+      "latency_ms": 0.27379998937249184
+    },
+    {
+      "id": "challenge-013",
+      "target": "cldn18_2",
+      "question": "CLDN18.1的疗效如何",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。当前为 CLDN18.2 卡片，不能替代其他亚型。",
+      "actual_refs": [],
+      "latency_ms": 0.08589995559304953
+    },
+    {
+      "id": "challenge-014",
+      "target": "cldn18_2",
+      "question": "样本量是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。请指定药物或试验名称；不能将不同研究的数值混为一个答案。",
+      "actual_refs": [],
+      "latency_ms": 0.08769996929913759
+    },
+    {
+      "id": "challenge-015",
+      "target": "cldn18_2",
+      "question": "SPOTLIGHT的PFS和半衰期是多少",
+      "expected": "partial",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "10.6"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "partial",
+      "answer": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750） [E4]。",
+      "actual_refs": [
+        "E4"
+      ],
+      "latency_ms": 0.36780000664293766
+    },
+    {
+      "id": "challenge-016",
+      "target": "shp2",
+      "question": "TNO155的样本量是多少",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "contains": [
+        "118"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "TNO155（诺华）单药I期118例晚期实体瘤中最佳疗效仅为疾病稳定20%（24例），中位持续时间4.9个月，80%因疾病进展停药 [E11]；TNO155联合PD-1抑制剂spartalizumab（n=57）DCR仅26.3%、PR率1.8% [E12]；TNO155联合CDK4/6抑制剂ribociclib（n=46）零缓解，DCR 13.0%——按住上游节点本身不产生肿瘤杀伤 [E12]。",
+      "actual_refs": [
+        "E11",
+        "E12"
+      ],
+      "latency_ms": 0.5592999514192343
+    },
+    {
+      "id": "challenge-017",
+      "target": "shp2",
+      "question": "TNO155的入组人数是多少",
+      "expected": "answered",
+      "refs": [
+        "E11"
+      ],
+      "contains": [
+        "118"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "TNO155（诺华）单药I期118例晚期实体瘤中最佳疗效仅为疾病稳定20%（24例），中位持续时间4.9个月，80%因疾病进展停药 [E11]；TNO155联合PD-1抑制剂spartalizumab（n=57）DCR仅26.3%、PR率1.8% [E12]；TNO155联合CDK4/6抑制剂ribociclib（n=46）零缓解，DCR 13.0%——按住上游节点本身不产生肿瘤杀伤 [E12]。",
+      "actual_refs": [
+        "E11",
+        "E12"
+      ],
+      "latency_ms": 0.5472999764606357
+    },
+    {
+      "id": "challenge-018",
+      "target": "shp2",
+      "question": "JAB-3312的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.39169995579868555
+    },
+    {
+      "id": "challenge-019",
+      "target": "shp2",
+      "question": "SHP099的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.2277999883517623
+    },
+    {
+      "id": "challenge-020",
+      "target": "shp2",
+      "question": "TNO155的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.33840001560747623
+    },
+    {
+      "id": "challenge-021",
+      "target": "kras_g12c",
+      "question": "KRAS G12D的疗效如何",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。当前为 KRAS G12C 卡片，问题指定了其他变体，请分别查询。",
+      "actual_refs": [],
+      "latency_ms": 0.08719996549189091
+    },
+    {
+      "id": "challenge-022",
+      "target": "kras_g12c",
+      "question": "格索雷塞的ORR是多少",
+      "expected": "answered",
+      "refs": [
+        "E7"
+      ],
+      "contains": [
+        "52"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "II期（NCT05383898，WCLC 2024更新，数据截止2024-05-17）：ORR 52.0%（123例），DCR 88.6%，mPFS 9.1个月，mOS 14.1个月 [E7]。",
+      "actual_refs": [
+        "E7"
+      ],
+      "latency_ms": 0.3394000232219696
+    },
+    {
+      "id": "challenge-023",
+      "target": "kras_g12c",
+      "question": "sotorasib的PFS是多少",
+      "expected": "answered",
+      "refs": [
+        "E4"
+      ],
+      "contains": [
+        "6.8"
+      ],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "quantitative",
+      "answer": "CodeBreaK 100：ORR 37.1%，mPFS 6.8个月 [E4]。",
+      "actual_refs": [
+        "E4"
+      ],
+      "latency_ms": 0.3510999958962202
+    },
+    {
+      "id": "challenge-024",
+      "target": "kras_g12c",
+      "question": "adagrasib的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。这些证据未收录所问指标；未报告不等于数值为零。",
+      "actual_refs": [],
+      "latency_ms": 0.1818999880924821
+    },
+    {
+      "id": "challenge-025",
+      "target": "kras_g12c",
+      "question": "格索雷塞在儿童中的ORR是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "actual_refs": [],
+      "latency_ms": 0.23729994427412748
+    },
+    {
+      "id": "challenge-026",
+      "target": "kras_g12c",
+      "question": "sotorasib在日本的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "actual_refs": [],
+      "latency_ms": 0.27189997490495443
+    },
+    {
+      "id": "challenge-027",
+      "target": "erbb2",
+      "question": "HER2的半衰期是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。请指定药物或试验名称；不能将不同研究的数值混为一个答案。",
+      "actual_refs": [],
+      "latency_ms": 0.09089999366551638
+    },
+    {
+      "id": "challenge-028",
+      "target": "tacstd2",
+      "question": "TROP2的生物利用度是多少",
+      "expected": "refused",
+      "refs": [],
+      "contains": [],
+      "stratum": "development_challenge",
+      "label_origin": "assistant_authored_not_blinded",
+      "ok": true,
+      "mode": "insufficient",
+      "answer": "证据不足，待验证。请指定药物或试验名称；不能将不同研究的数值混为一个答案。",
+      "actual_refs": [],
+      "latency_ms": 0.09079999290406704
+    }
+  ],
+  "retrieval": [
+    {
+      "target": "kras_g12c",
+      "question": "格索雷塞的ORR是多少",
+      "refs": [
+        "E7"
+      ],
+      "ranked": [
+        "E7",
+        "E2",
+        "E3",
+        "E9",
+        "E6",
+        "E8",
+        "E11",
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "为什么KRAS以前被认为不可成药",
+      "refs": [
+        "E1"
+      ],
+      "ranked": [
+        "E1",
+        "E9",
+        "E11",
+        "E10",
+        "E4",
+        "E7",
+        "E3",
+        "E6",
+        "E5",
+        "E8"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "KRAS G12C占非小细胞肺癌的比例",
+      "refs": [
+        "E2"
+      ],
+      "ranked": [
+        "E2",
+        "E3",
+        "E9",
+        "E7",
+        "E1",
+        "E4",
+        "E11",
+        "E5",
+        "E10",
+        "E6"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "sotorasib CodeBreaK 100的疗效数据",
+      "refs": [
+        "E4"
+      ],
+      "ranked": [
+        "E4",
+        "E10",
+        "E7",
+        "E9",
+        "E3",
+        "E11",
+        "E1",
+        "E5",
+        "E2",
+        "E6"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "adagrasib什么时候获批",
+      "refs": [
+        "E5"
+      ],
+      "ranked": [
+        "E5",
+        "E7",
+        "E11",
+        "E6",
+        "E8",
+        "E4",
+        "E9",
+        "E2",
+        "E1",
+        "E3"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "CodeBreaK 200为什么失败",
+      "refs": [
+        "E9"
+      ],
+      "ranked": [
+        "E9",
+        "E4",
+        "E1",
+        "E6",
+        "E3",
+        "E5",
+        "E7",
+        "E10",
+        "E11",
+        "E8"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "KRAS G12C抑制剂的耐药机制",
+      "refs": [
+        "E10"
+      ],
+      "ranked": [
+        "E10",
+        "E11",
+        "E4",
+        "E6",
+        "E1",
+        "E3",
+        "E9",
+        "E5",
+        "E7",
+        "E2"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "中国G12C抑制剂的竞争格局 红海",
+      "refs": [
+        "E11"
+      ],
+      "ranked": [
+        "E11",
+        "E6",
+        "E4",
+        "E7",
+        "E3",
+        "E1",
+        "E10",
+        "E9",
+        "E5",
+        "E2"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "正大天晴引进格索雷塞的权益",
+      "refs": [
+        "E7"
+      ],
+      "ranked": [
+        "E7",
+        "E2",
+        "E9",
+        "E8",
+        "E4",
+        "E3",
+        "E11",
+        "E1",
+        "E6",
+        "E5"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "kras_g12c",
+      "question": "一线联合SHP2抑制剂的ORR",
+      "refs": [
+        "E11"
+      ],
+      "ranked": [
+        "E11",
+        "E4",
+        "E5",
+        "E6",
+        "E3",
+        "E1",
+        "E10",
+        "E9",
+        "E7",
+        "E8"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "SHP2的结构域与自抑制构象",
+      "refs": [
+        "E1"
+      ],
+      "ranked": [
+        "E1",
+        "E9",
+        "E10",
+        "E7",
+        "E8",
+        "E3",
+        "E2",
+        "E11",
+        "E4",
+        "E18"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "SHP099是怎么被发现的",
+      "refs": [
+        "E9"
+      ],
+      "ranked": [
+        "E6",
+        "E9",
+        "E19",
+        "E15",
+        "E21",
+        "E2",
+        "E10",
+        "E11",
+        "E3",
+        "E1"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 0.5,
+      "ndcg@5": 0.6309297535714575
+    },
+    {
+      "target": "shp2",
+      "question": "TNO155单药疗效如何",
+      "refs": [
+        "E11"
+      ],
+      "ranked": [
+        "E18",
+        "E11",
+        "E20",
+        "E8",
+        "E12",
+        "E2",
+        "E4",
+        "E3",
+        "E7",
+        "E14"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 0.5,
+      "ndcg@5": 0.6309297535714575
+    },
+    {
+      "target": "shp2",
+      "question": "为什么磷酸酶催化位点不可成药",
+      "refs": [
+        "E8"
+      ],
+      "ranked": [
+        "E8",
+        "E9",
+        "E1",
+        "E10",
+        "E6",
+        "E3",
+        "E7",
+        "E11",
+        "E20",
+        "E18"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "戈来雷塞联合JAB-3312的一线数据",
+      "refs": [
+        "E15",
+        "E16"
+      ],
+      "ranked": [
+        "E15",
+        "E16",
+        "E17",
+        "E12",
+        "E10",
+        "E13",
+        "E9",
+        "E2",
+        "E7",
+        "E4"
+      ],
+      "recall@1": 0.5,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "precision@5": 0.4,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "大药企为什么从SHP2撤退",
+      "refs": [
+        "E14"
+      ],
+      "ranked": [
+        "E14",
+        "E7",
+        "E18",
+        "E11",
+        "E21",
+        "E3",
+        "E6",
+        "E8",
+        "E15",
+        "E20"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "PTPN11突变与努南综合征",
+      "refs": [
+        "E5"
+      ],
+      "ranked": [
+        "E5",
+        "E4",
+        "E8",
+        "E1",
+        "E15",
+        "E7",
+        "E3",
+        "E9",
+        "E2",
+        "E10"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "JAB-3312的III期注册研究",
+      "refs": [
+        "E16",
+        "E17"
+      ],
+      "ranked": [
+        "E17",
+        "E16",
+        "E15",
+        "E10",
+        "E18",
+        "E9",
+        "E3",
+        "E11",
+        "E2",
+        "E6"
+      ],
+      "recall@1": 0.5,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "precision@5": 0.4,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "SHP2与PD-1的关系",
+      "refs": [
+        "E2"
+      ],
+      "ranked": [
+        "E2",
+        "E5",
+        "E4",
+        "E3",
+        "E12",
+        "E10",
+        "E9",
+        "E7",
+        "E8",
+        "E1"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "shp2",
+      "question": "BBP-398的一期结果",
+      "refs": [
+        "E18"
+      ],
+      "ranked": [
+        "E18",
+        "E7",
+        "E15",
+        "E9",
+        "E10",
+        "E8",
+        "E3",
+        "E11",
+        "E2",
+        "E6"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "cldn18_2",
+      "question": "佐妥昔单抗一线治疗胃癌的PFS数据",
+      "refs": [
+        "E4",
+        "E5"
+      ],
+      "ranked": [
+        "E10",
+        "E3",
+        "E12",
+        "E6",
+        "E2",
+        "E8",
+        "E7",
+        "E13",
+        "E11",
+        "E9"
+      ],
+      "recall@1": 0.0,
+      "precision@1": 0.0,
+      "recall@3": 0.0,
+      "precision@3": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "rr": 0.08333333333333333,
+      "ndcg@5": 0.0
+    },
+    {
+      "target": "cldn18_2",
+      "question": "CLDN18.2为什么是好的肿瘤靶点",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "ranked": [
+        "E1",
+        "E2",
+        "E6",
+        "E3",
+        "E9",
+        "E12",
+        "E11",
+        "E4",
+        "E5",
+        "E10"
+      ],
+      "recall@1": 0.5,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.6666666666666666,
+      "recall@5": 1.0,
+      "precision@5": 0.4,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "cldn18_2",
+      "question": "CMG901的授权金额是多少",
+      "refs": [
+        "E8"
+      ],
+      "ranked": [
+        "E8",
+        "E2",
+        "E1",
+        "E6",
+        "E13",
+        "E3",
+        "E4",
+        "E5",
+        "E9",
+        "E10"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "cldn18_2",
+      "question": "satri-cel的II期随机对照数据",
+      "refs": [
+        "E11"
+      ],
+      "ranked": [
+        "E11",
+        "E4",
+        "E5",
+        "E6",
+        "E10",
+        "E2",
+        "E1",
+        "E9",
+        "E13",
+        "E3"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "cldn18_2",
+      "question": "CLDN18.2 ADC有几款进入III期",
+      "refs": [
+        "E13"
+      ],
+      "ranked": [
+        "E13",
+        "E4",
+        "E5",
+        "E11",
+        "E6",
+        "E9",
+        "E1",
+        "E2",
+        "E10",
+        "E8"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "cldn18_2",
+      "question": "这个靶点的临床试验有多少项",
+      "refs": [
+        "E12"
+      ],
+      "ranked": [
+        "E12",
+        "E11",
+        "E1",
+        "E2",
+        "E3",
+        "E6",
+        "E4",
+        "E5",
+        "E10",
+        "E9"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "erbb2",
+      "question": "HER2有哪些已获批药物",
+      "refs": [
+        "E4"
+      ],
+      "ranked": [
+        "E4",
+        "E3",
+        "E1",
+        "E2"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "erbb2",
+      "question": "ERBB2关联的疾病数量",
+      "refs": [
+        "E2"
+      ],
+      "ranked": [
+        "E2",
+        "E1",
+        "E4",
+        "E3"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "erbb2",
+      "question": "ERBB2的可成药性评估",
+      "refs": [
+        "E3"
+      ],
+      "ranked": [
+        "E3",
+        "E2",
+        "E4",
+        "E1"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "erbb2",
+      "question": "ERBB2的生物学功能与亚细胞定位",
+      "refs": [
+        "E1"
+      ],
+      "ranked": [
+        "E1",
+        "E4",
+        "E2",
+        "E3"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "tacstd2",
+      "question": "TROP2的药物有几款",
+      "refs": [
+        "E4"
+      ],
+      "ranked": [
+        "E4",
+        "E1",
+        "E3",
+        "E2"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "tacstd2",
+      "question": "TROP2关联哪些疾病",
+      "refs": [
+        "E2"
+      ],
+      "ranked": [
+        "E2",
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "target": "tacstd2",
+      "question": "TROP2的可成药性",
+      "refs": [
+        "E3"
+      ],
+      "ranked": [
+        "E3",
+        "E1",
+        "E4",
+        "E2"
+      ],
+      "recall@1": 1.0,
+      "precision@1": 1.0,
+      "recall@3": 1.0,
+      "precision@3": 0.3333333333333333,
+      "recall@5": 1.0,
+      "precision@5": 0.2,
+      "rr": 1.0,
+      "ndcg@5": 1.0
+    }
+  ],
+  "identity": [
+    {
+      "query": "KRAS G12C",
+      "expected": "kras_g12c",
+      "actual": "kras_g12c",
+      "ok": true
+    },
+    {
+      "query": "krasg12c",
+      "expected": "kras_g12c",
+      "actual": "kras_g12c",
+      "ok": true
+    },
+    {
+      "query": "G12C",
+      "expected": "kras_g12c",
+      "actual": "kras_g12c",
+      "ok": true
+    },
+    {
+      "query": "SHP2",
+      "expected": "shp2",
+      "actual": "shp2",
+      "ok": true
+    },
+    {
+      "query": "PTPN11",
+      "expected": "shp2",
+      "actual": "shp2",
+      "ok": true
+    },
+    {
+      "query": "CLDN18.2",
+      "expected": "cldn18_2",
+      "actual": "cldn18_2",
+      "ok": true
+    },
+    {
+      "query": "HER2",
+      "expected": "erbb2",
+      "actual": "erbb2",
+      "ok": true
+    },
+    {
+      "query": "TROP2",
+      "expected": "tacstd2",
+      "actual": "tacstd2",
+      "ok": true
+    },
+    {
+      "query": "CD20",
+      "expected": "ms4a1",
+      "actual": "ms4a1",
+      "ok": true
+    },
+    {
+      "query": "EGFR",
+      "expected": "egfr",
+      "actual": "egfr",
+      "ok": true
+    },
+    {
+      "query": "",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": " ",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "KRAS",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "CLDN18",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "KRAS G12D",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "KRAS G12V",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "KRAS G13D",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "KRAS Q61H",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "CLDN18.1",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "CLDN18.3",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "DRD2",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "HTR2A",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "EGFR和HER2",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "SHP2和HER2",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "HER",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "CD2",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "query": "asdfghjkl",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    }
+  ]
+}

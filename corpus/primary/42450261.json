@@ -1,0 +1,10 @@
+{
+ "pmid": "42450261",
+ "doi": "10.3390/ijms27135992",
+ "title": "Structural and Biophysical Analyses of Human MEK2 in Complex with Two Inhibitors Reveal the Determinants of Isoform-Dependent Inhibitor Binding.",
+ "abstract": "Selective inhibition of MEK isoforms remains a central challenge in MAPK-targeted drug discovery, largely due to the structural similarity between MEK1 and MEK2. While MEK1 has been extensively characterized, the structural basis of MEK2-specific ligand recognition is not fully understood. Here, we present crystal structures of human MEK2 in complex with the noncompetitive inhibitor U0126 and the allosteric inhibitor refametinib at resolutions of 3.15 Å and 3.30 Å, respectively. Despite a conserved kinase fold, MEK2 exhibits isoform-specific features within the N-lobe β-sheet. Additional differences are observed in the relative orientation of the helix C and activation segment, and the helix F-supported regulatory spine. Structural differences are reflected in micromolar binding affinities for U0126 ( K d  = 9.8 μM) and refametinib ( K d  = 7.4 μM). Notably, a single N-lobe substitution (Thr87 in MEK2 versus Phe83 in MEK1) selectively enhanced U0126 binding. The MEK2 T87F mutant exhibited an approximately twofold increase in affinity, while refametinib binding remained largely unchanged. SEC-MALS analysis demonstrated that MEK2 predominantly exists as a monomer in solution, contrasting with the reported homodimeric behavior of MEK1. Molecular dynamics simulations supported these findings by revealing isoform-specific differences in oligomeric state-dependent flexibility and inhibitor-induced dynamics. Collectively, our findings define the structural basis underlying the differential inhibitor recognition of MEK2 and MEK1, providing mechanistic insight into isoform-selective MEK-targeted drug design.",
+ "retrieved_at": "2026-09-13T16:42:09",
+ "url": "https://europepmc.org/article/MED/42450261",
+ "corrections": [],
+ "sha256": "d781528d6c2886a369dde186cf436cbd38252feadd6bfdd7e9a6d149619662b4"
+}

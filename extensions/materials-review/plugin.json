@@ -1,0 +1,8 @@
+{
+  "schema": "research-workspace.plugin.v1",
+  "id": "materials-review",
+  "name": "材料性能文献",
+  "description": "跨领域示例场景包：整理材料身份、测试工况和性能数据。",
+  "version": "1.0.0",
+  "fields": ["材料身份", "制备条件", "测试温度与工况", "性能指标与单位", "测试次数", "对照条件", "缺失与不可比较事项"]
+}

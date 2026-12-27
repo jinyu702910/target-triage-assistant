@@ -1,0 +1,1005 @@
+{
+ "id": "ENSG00000136807",
+ "approvedSymbol": "CDK9",
+ "approvedName": "cyclin dependent kinase 9",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Protein kinase involved in the regulation of transcription (PubMed:10574912, PubMed:10757782, PubMed:11145967, PubMed:11575923, PubMed:11809800, PubMed:11884399, PubMed:14701750, PubMed:16109376, PubMed:16109377, PubMed:20930849, PubMed:28426094, PubMed:29335245). Member of the cyclin-dependent kinase pair (CDK9/cyclin-T) complex, also called positive transcription elongation factor b (P-TEFb), which facilitates the transition from abortive to productive elongation by phosphorylating the CTD (C-terminal domain) of the large subunit of RNA polymerase II (RNAP II) POLR2A, SUPT5H and RDBP (PubMed:10574912, PubMed:10757782, PubMed:11145967, PubMed:11575923, PubMed:11809800, PubMed:11884399, PubMed:14701750, PubMed:16109376, PubMed:16109377, PubMed:16427012, PubMed:20930849, PubMed:28426094, PubMed:30134174). This complex is inactive when in the 7SK snRNP complex form (PubMed:10574912, PubMed:10757782, PubMed:11145967, PubMed:11575923, PubMed:11809800, PubMed:11884399, PubMed:14701750, PubMed:16109376, PubMed:16109377, PubMed:20930849, PubMed:28426094). Phosphorylates EP300, MYOD1, RPB1/POLR2A and AR and the negative elongation factors DSIF and NELFE (PubMed:10912001, PubMed:11112772, PubMed:12037670, PubMed:16427012, PubMed:20081228, PubMed:20980437, PubMed:21127351, PubMed:9857195). Regulates cytokine inducible transcription networks by facilitating promoter recognition of target transcription factors (e.g. TNF-inducible RELA/p65 activation and IL-6-inducible STAT3 signaling) (PubMed:17956865, PubMed:18362169). Promotes RNA synthesis in genetic programs for cell growth, differentiation and viral pathogenesis (PubMed:10393184, PubMed:11112772). P-TEFb is also involved in cotranscriptional histone modification, mRNA processing and mRNA export (PubMed:15564463, PubMed:19575011, PubMed:19844166, PubMed:28539972). Modulates a complex network of chromatin modifications including histone H2B monoubiquitination (H2Bub1), H3 lysine 4 trimethylation (H3K4me3) and H3K36me3; integrates phosphorylation during transcription with chromatin modifications to control co-transcriptional histone mRNA processing (PubMed:15564463, PubMed:19575011, PubMed:19844166). Also catalyzes phosphorylation of histone H1.4 (H1-4) at Ser-187' (H1.4S187Ph), a modification associated with transcription activation (PubMed:28539972). The CDK9/cyclin-K complex has also a kinase activity towards CTD of RNAP II and can substitute for CDK9/cyclin-T P-TEFb in vitro (PubMed:21127351). Replication stress response protein; the CDK9/cyclin-K complex is required for genome integrity maintenance, by promoting cell cycle recovery from replication arrest and limiting single-stranded DNA amount in response to replication stress, thus reducing the breakdown of stalled replication forks and avoiding DNA damage (PubMed:20493174). In addition, probable function in DNA repair of isoform 2 via interaction with KU70/XRCC6 (PubMed:20493174). Promotes cardiac myocyte enlargement (PubMed:20081228). RPB1/POLR2A phosphorylation on 'Ser-2' in CTD activates transcription (PubMed:21127351). AR phosphorylation modulates AR transcription factor promoter selectivity and cell growth. DSIF and NELF phosphorylation promotes transcription by inhibiting their negative effect (PubMed:10912001, PubMed:11112772, PubMed:9857195). The phosphorylation of MYOD1 enhances its transcriptional activity and thus promotes muscle differentiation (PubMed:12037670). Catalyzes phosphorylation of KAT5, promoting KAT5 recruitment to chromatin and histone acetyltransferase activity (PubMed:29335245). {ECO:0000269|PubMed:10393184, ECO:0000269|PubMed:10574912, ECO:0000269|PubMed:10757782, ECO:0000269|PubMed:10912001, ECO:0000269|PubMed:11112772, ECO:0000269|PubMed:11145967, ECO:0000269|PubMed:11575923, ECO:0000269|PubMed:11809800, ECO:0000269|PubMed:11884399, ECO:0000269|PubMed:12037670, ECO:0000269|PubMed:14701750, ECO:0000269|PubMed:15564463, ECO:0000269|PubMed:16109376, ECO:0000269|PubMed:16109377, ECO:0000269|PubMed:16427012, ECO:0000269|PubMed:17956865, ECO:0000269|PubMed:18362169, ECO:0000269|PubMed:19575011, ECO:0000269|PubMed:19844166, ECO:0000269|PubMed:20081228, ECO:0000269|PubMed:20493174, ECO:0000269|PubMed:20930849, ECO:0000269|PubMed:20980437, ECO:0000269|PubMed:21127351, ECO:0000269|PubMed:28426094, ECO:0000269|PubMed:28539972, ECO:0000269|PubMed:29335245, ECO:0000269|PubMed:30134174, ECO:0000269|PubMed:9857195}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus, PML body"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Cytoplasmic bodies"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 10,
+  "rows": [
+   {
+    "id": "0069e638eaed4ba06cb77067258ec483c1a06883d8c817fd6537ce88c1ed1dfa",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RGB-286638",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 5 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 7 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 9 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoid neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "34dd7b800c157c9452c48e335bb2bef8fd84ce5bdb5229378e9ace557ecf52a6",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "ZOTIRACICLIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 7 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 9 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "anaplastic astrocytoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gliosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "35bfd2befffb560aa49524530bbb1806bc126fa8e5b4dd7fd03799fcba89a2ed",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PHA-793887",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7062a78b5e459ee563156121a7b2f865faef5a70220b0a9f1e96d9d3095ac0a6",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "ALVOCIDIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 4 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 7 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 9 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 6 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prolymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "germ cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Myelodysplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pleural cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome with excess blasts"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "therapy related acute myeloid leukemia and myelodysplastic syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "714330bb5ab85856357c83dc084393695d4ef4ef70784a4595837dd85bbc7388",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "BMS-387032",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 7 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 9 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7a93e7dbc22827da72d663868c26977566e0773dbc361d3e195f494099c1acc1",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "AT-7519",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7cc04bf7368152d6ba3fb2cc1d8334c82bcb157a2530f95a50128043cc00a7eb",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "RONICICLIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "87e948e31488065427c53fb4158a7111867be9b838f75238d0754b708238ce3a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SELICICLIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 5 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 7 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 9 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ocular hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "open-angle glaucoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cystic fibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ACTH-dependent Cushing syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "nasopharyngeal carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b1e9832264669eb1c8c2138563f466c52928169128743085ba0051d5ad0820d8",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AZD-5438",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "d8d69e15de3f725fd84ef3a30e733434b965d72ab9522bc2551b35989ca3686c",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "DINACICLIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 9 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 5 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell prolymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 414,
+  "rows": [
+   {
+    "disease": {
+     "name": "HIV infectious disease"
+    },
+    "score": 0.5948649854167769
+   },
+   {
+    "disease": {
+     "name": "Global developmental delay"
+    },
+    "score": 0.4629911629562602
+   },
+   {
+    "disease": {
+     "name": "Intellectual disability"
+    },
+    "score": 0.37013422446672883
+   },
+   {
+    "disease": {
+     "name": "choanal atresia"
+    },
+    "score": 0.36994943453938645
+   },
+   {
+    "disease": {
+     "name": "hearing loss disorder"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "coloboma of iris"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "disease of genitourinary system"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "Hearing impairment"
+    },
+    "score": 0.3695798546847018
+   }
+  ]
+ }
+}

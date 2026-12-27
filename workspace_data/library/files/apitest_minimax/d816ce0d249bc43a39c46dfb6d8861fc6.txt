@@ -1,0 +1,4 @@
+NECTIN4（nectin cell adhesion molecule 4）是一种细胞黏附分子。
+Open Targets 收录 NECTIN4 相关疾病/表型 292 项（证据加权关联）。
+ENFORTUMAB VEDOTIN 是靶向 NECTIN4 的抗体偶联药物（ADC），最高阶段已获批，适应症包括尿路上皮癌。
+Open Targets 可成药性评估显示 NECTIN4 在抗体模态下具有支持性证据。

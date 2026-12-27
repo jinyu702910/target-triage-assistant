@@ -1,0 +1,228 @@
+{
+ "id": "ENSG00000196712",
+ "approvedSymbol": "NF1",
+ "approvedName": "neurofibromin 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Stimulates the GTPase activity of Ras. NF1 shows greater affinity for Ras GAP, but lower specific activity. May be a regulator of Ras activity. {ECO:0000269|PubMed:2121371, ECO:0000269|PubMed:8417346}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus, nucleolus"
+  },
+  {
+   "location": "Cell membrane"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Microtubules"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 3320,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurofibromatosis type 1"
+    },
+    "score": 0.8863783303150499
+   },
+   {
+    "disease": {
+     "name": "neurofibromatosis-Noonan syndrome"
+    },
+    "score": 0.8407160571711905
+   },
+   {
+    "disease": {
+     "name": "neurofibromatosis"
+    },
+    "score": 0.8186275707390613
+   },
+   {
+    "disease": {
+     "name": "juvenile myelomonocytic leukemia"
+    },
+    "score": 0.7693241093211638
+   },
+   {
+    "disease": {
+     "name": "Watson syndrome"
+    },
+    "score": 0.7563057474180206
+   },
+   {
+    "disease": {
+     "name": "neurofibromatosis, familial spinal"
+    },
+    "score": 0.7285420640977242
+   },
+   {
+    "disease": {
+     "name": "malignant peripheral nerve sheath tumor"
+    },
+    "score": 0.6914884604609228
+   },
+   {
+    "disease": {
+     "name": "Neurofibromatosis type 1 due to NF1mutation or intragenic deletion"
+    },
+    "score": 0.6830904050953494
+   }
+  ]
+ }
+}

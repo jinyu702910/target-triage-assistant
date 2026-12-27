@@ -1,0 +1,10 @@
+{
+ "pmid": "42687432",
+ "doi": "10.1002/jcb.70120",
+ "title": "H3K18 Lactylation Promotes Cell Proliferation in T-Cell Acute Lymphoblastic Leukemia.",
+ "abstract": "The Warburg effect-induced lactate production in T-cell acute lymphoblastic leukemia (T-ALL) cell proliferation is well established, however, the role of lactate-mediated protein lactylation in this process remains poorly understood. In this study, we demonstrated that inhibiting lactate levels through the lactate dehydrogenase A (LDHA) inhibitor significantly reduced both cell proliferation and protein lactylation levels in T-ALL cells. Lactate deficiency led to a marked decrease in protein lactylation, accompanied by impaired cell proliferation. Meanwhile, lactate deficiency also induced the S‑phase cell cycle arrest and reduced DNA synthesis, which collectively impaired cell proliferation. Mechanistically, we observed that the decreased expression of lactylation in histone H3 at lysine 18 (H3K18lac) reduced the enrichment of this mark on the promoter region of neurotrophic receptor tyrosine kinase 3 (NTRK3), which supported the cell proliferation of T-ALL cells. Moreover, the overexpression of NTRK3 rescued the lactate deficiency-induced proliferation inhibition of T-ALL cells. Furthermore, exogenous lactate supplementation dramatically restored the decreased cell proliferation in T-ALL cells and restored H3K18lac levels. Our findings reveal a novel role of lactate-mediated protein lactylation in regulating T-ALL cell proliferation.",
+ "retrieved_at": "2026-09-13T16:41:20",
+ "url": "https://europepmc.org/article/MED/42687432",
+ "corrections": [],
+ "sha256": "0baaa17f3926443f55f93d93b16d513bf747ca57f959fcc51abb31f26ac9122c"
+}

@@ -1,0 +1,1076 @@
+{
+ "id": "ENSG00000178999",
+ "approvedSymbol": "AURKB",
+ "approvedName": "aurora kinase B",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Serine/threonine-protein kinase component of the chromosomal passenger complex (CPC), a complex that acts as a key regulator of mitosis (PubMed:11516652, PubMed:12925766, PubMed:14610074, PubMed:14722118, PubMed:29449677). The CPC complex has essential functions at the centromere in ensuring correct chromosome alignment and segregation and is required for chromatin-induced microtubule stabilization and spindle assembly (PubMed:11516652, PubMed:12925766, PubMed:14610074, PubMed:14722118, PubMed:26829474). Involved in the bipolar attachment of spindle microtubules to kinetochores and is a key regulator for the onset of cytokinesis during mitosis (PubMed:15249581). Required for central/midzone spindle assembly and cleavage furrow formation (PubMed:12458200, PubMed:12686604). Key component of the cytokinesis checkpoint, a process required to delay abscission to prevent both premature resolution of intercellular chromosome bridges and accumulation of DNA damage: phosphorylates CHMP4C, leading to retain abscission-competent VPS4 (VPS4A and/or VPS4B) at the midbody ring until abscission checkpoint signaling is terminated at late cytokinesis (PubMed:22422861, PubMed:24814515). AURKB phosphorylates the CPC complex subunits BIRC5/survivin, CDCA8/borealin and INCENP (PubMed:11516652, PubMed:12925766, PubMed:14610074). Phosphorylation of INCENP leads to increased AURKB activity (PubMed:11516652, PubMed:12925766, PubMed:14610074). Other known AURKB substrates involved in centromeric functions and mitosis are CENPA, DES/desmin, GPAF, KIF2C, NSUN2, RACGAP1, SEPTIN1, VIM/vimentin, HASPIN, and histones H1.4 and H3 (PubMed:11756469, PubMed:11784863, PubMed:11856369, PubMed:12689593, PubMed:14602875, PubMed:16103226, PubMed:21511733, PubMed:21658950). A positive feedback loop involving HASPIN and AURKB contributes to localization of CPC to centromeres (PubMed:21658950). Phosphorylation of VIM controls vimentin filament segregation in cytokinetic process, whereas histone H3 is phosphorylated at 'Ser-10' and 'Ser-28' during mitosis (H3S10ph and H3S28ph, respectively) (PubMed:11784863, PubMed:11856369). AURKB is also required for kinetochore localization of BUB1 and SGO1 (PubMed:15020684, PubMed:17617734). Phosphorylation of p53/TP53 negatively regulates its transcriptional activity (PubMed:20959462). Key regulator of active promoters in resting B- and T-lymphocytes: acts by mediating phosphorylation of H3S28ph at active promoters in resting B-cells, inhibiting RNF2/RING1B-mediated ubiquitination of histone H2A and enhancing binding and activity of the USP16 deubiquitinase at transcribed genes (By similarity). Acts as an inhibitor of CGAS during mitosis: catalyzes phosphorylation of the N-terminus of CGAS during the G2-M transition, blocking CGAS liquid phase separation and activation, and thereby preventing CGAS-induced autoimmunity (PubMed:33542149). Phosphorylates KRT5 during anaphase and telophase (By similarity). Phosphorylates ATXN10 which promotes phosphorylation of ATXN10 by PLK1 and may play a role in the regulation of cytokinesis and stimulating the proteasomal degradation of ATXN10 (PubMed:25666058). {ECO:0000250|UniProtKB:O70126, ECO:0000269|PubMed:11516652, ECO:0000269|PubMed:11756469, ECO:0000269|PubMed:11784863, ECO:0000269|PubMed:11856369, ECO:0000269|PubMed:12458200, ECO:0000269|PubMed:12686604, ECO:0000269|PubMed:12689593, ECO:0000269|PubMed:12925766, ECO:0000269|PubMed:14602875, ECO:0000269|PubMed:14610074, ECO:0000269|PubMed:14722118, ECO:0000269|PubMed:15020684, ECO:0000269|PubMed:15249581, ECO:0000269|PubMed:16103226, ECO:0000269|PubMed:17617734, ECO:0000269|PubMed:20959462, ECO:0000269|PubMed:21658950, ECO:0000269|PubMed:22422861, ECO:0000269|PubMed:24814515, ECO:0000269|PubMed:25666058, ECO:0000269|PubMed:26829474, ECO:0000269|PubMed:29449677, ECO:0000269|PubMed:33542149}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Chromosome, centromere"
+  },
+  {
+   "location": "Chromosome, centromere, kinetochore"
+  },
+  {
+   "location": "Cytoplasm, cytoskeleton, spindle"
+  },
+  {
+   "location": "Midbody"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Kinetochore"
+  },
+  {
+   "location": "Midbody"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 18,
+  "rows": [
+   {
+    "id": "2ff1559ff9b29a47ff9accc9489a3f98fb0299b78b2d309ee46cc19c19674402",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "IBCASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "44a7494dba177f970f7a913bc50ff3e147225c1020ecfabfbfc41e1257447f28",
+    "maxClinicalStage": "PHASE_2_3",
+    "drug": {
+     "name": "BARASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "4b694719cd48c349fdb3b8266ccad40127c9e60cf113737c456a44d04a25be77",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "CYC-116",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "548dc4d0bb33feb4a944d80b1ddbcf2c54125382e1ea2e1c18ba9291f8241296",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "TTP-607",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5861d7d8b750f00aaa97d0b9905613c2acec14e211322fa328c8762e68b4226a",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "SNS-314",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "72ebcf63d221bd2eb5ced3f2bdd9aec679a077acd60740fc8c80b10d6d5e7e7d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "BI-811283",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7b060b754a68eddbced719cfa7188747f1425526e3186bbba26f2e2dddf13ba1",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ENMD-2076",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Fibroblast growth factor receptor 3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Macrophage colony stimulating factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Stem cell growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "clear cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fibrolamellar hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8d7bb0570049707f477e5e1703aa8e74a4bb4bc1f3b2b00510b7774f1183f294",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "TAK-901",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8e526560e84ea1dbd94ffcdfd4001d3c6658c5304dec8717bbc9d242110a2e6c",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "KW-2449",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase ABL inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9eac4c4b6b0dba9e6eb1a4b1ac7fd1f309cecfbe47bc29899b8fd4242aa54e09",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AMG-900",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ac72d5ed3b925845426a89fcecac817d44d167efe99feb32658a0b16114e9ab1",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "MK-6592",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "b79830c34b11e3b2106e460795517f650f8f8d322be1f1498c5c2c18c4e499f7",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "GSK-1070916",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-C inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "b9b096721ba628c3a325b1af74ba049625a4980f82f60c9fcc7d02ccab4f956a",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PF-03814735",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "ca5d91ca22511e857d35569753b90c42502f46958338d7ab7a106406feae7806",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ILORASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor"
+       },
+       {
+        "mechanismOfAction": "SRC inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       },
+       {
+        "mechanismOfAction": "Vascular endothelial growth factor receptor inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "juvenile myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "cd042234db0aec4471f1c19440f0956375cf4d41c193264c540fa5f5a2adb9d1",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "CENISERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "d41ef2a6b665279c42a98cf20a7d929b5656305e1c2d50ecab27415b1a4227ae",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "TOZASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "f575d3af8fb8355bb67ccbd181be8d8e50df461982417ebb7a7d6d0a96d67f3d",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "AT-9283",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora-B inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase ABL inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis with myeloid metaplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fa56cfc96247764d237d1ad633f183e15424df20c1f6536baf421cb6e737ce2a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "DANUSERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Aurora inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 448,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.5622600062161097
+   },
+   {
+    "disease": {
+     "name": "Alzheimer disease"
+    },
+    "score": 0.5287357041881162
+   },
+   {
+    "disease": {
+     "name": "Parkinson disease"
+    },
+    "score": 0.5270619372086831
+   },
+   {
+    "disease": {
+     "name": "lysosomal storage disease"
+    },
+    "score": 0.5261379875719714
+   },
+   {
+    "disease": {
+     "name": "multiple sclerosis"
+    },
+    "score": 0.5261379875719714
+   },
+   {
+    "disease": {
+     "name": "autoimmune disorder of central nervous system"
+    },
+    "score": 0.4448526961721848
+   },
+   {
+    "disease": {
+     "name": "small cell lung carcinoma"
+    },
+    "score": 0.3171673537180246
+   },
+   {
+    "disease": {
+     "name": "ovarian cancer"
+    },
+    "score": 0.2951780683590892
+   }
+  ]
+ }
+}

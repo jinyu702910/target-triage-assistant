@@ -1,0 +1,10 @@
+{
+ "pmid": "42592083",
+ "doi": "10.1016/j.isci.2026.117008",
+ "title": "Tunable universal OR-gated CAR T cells for AML.",
+ "abstract": "Acute myeloid leukemia (AML) is characterized by antigen heterogeneity and poor prognosis. Here, to tackle the heterogeneity of AML, we combined FLT3 with CD33 in a combinatorial OR-gate approach using our split, universal, programmable (SUPRA) chimeric antigen receptor (CAR) platform. The split platform affords tunability over activation levels and multiplexed targeting. We characterized the specificity and sensitivity of different SUPRA CAR adapters for each target across a panel of target cell lines. Our results demonstrate that this CAR system can effectively target two antigens with equivalent efficacy to conventional CARs while reducing the engineering burden of designing CAR T cells against multiple antigens. Furthermore, we can characterize an effective dose range where off-target cytotoxicity against hematopoietic stem and progenitor cells is minimized. Our SUPRA OR gate has the potential to provide an effective and safer solution to treating AML.",
+ "retrieved_at": "2026-09-13T16:23:48",
+ "url": "https://europepmc.org/article/MED/42592083",
+ "corrections": [],
+ "sha256": "ee373b3b22b852db0e655333ea9d2426ae245cb0c73b1989ea5c7219f648a798"
+}

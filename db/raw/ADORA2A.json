@@ -1,0 +1,2744 @@
+{
+ "id": "ENSG00000128271",
+ "approvedSymbol": "ADORA2A",
+ "approvedName": "adenosine A2a receptor",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Receptor for adenosine (By similarity). The activity of this receptor is mediated by G proteins which activate adenylyl cyclase (By similarity). ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Primary cilium"
+  },
+  {
+   "location": "Vesicles"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 27,
+  "rows": [
+   {
+    "id": "07939f0094083e938b1d3a50b33cfd206350ae1242d97961bbea2867d4483d3c",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "REGADENOSON",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sickle cell disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "ischemia reperfusion injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung transplantation"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     }
+    ]
+   },
+   {
+    "id": "0d9afec9d01963fbc80ab87d398d0c2cff23b5aa3a9a3edbd343fc5966710769",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "UK432097",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "chronic obstructive pulmonary disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "1d943bb63c9d8260a73741e5d76cef9c52802efaa1f981492369d2399a86f888",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SONEDENOSON",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "diabetic foot"
+      }
+     }
+    ]
+   },
+   {
+    "id": "1fad443469635409d9dbdf44b8bd6b3462f7cd51e4709edaed0a7555d99e2075",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "THEOPHYLLINE",
+     "drugType": "Protein",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Phosphodiesterase 4 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Adenosine receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Phosphodiesterase 3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "asthma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic bronchitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic obstructive pulmonary disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Airway obstruction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "smoking behavior"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal reflux disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "shortness of breath"
+      }
+     },
+     {
+      "disease": {
+       "name": "allergic rhinitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "asthma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pseudohypoparathyroidism type 1A"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Cachexia"
+      }
+     },
+     {
+      "disease": {
+       "name": "malnutrition"
+      }
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": {
+       "name": "pseudohypoparathyroidism"
+      }
+     },
+     {
+      "disease": {
+       "name": "Glucose intolerance"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Short stature"
+      }
+     },
+     {
+      "disease": {
+       "name": "Anosmia"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammation"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Syncope"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "2be2a6760fdf5fdaba057eac6599749db1eca47f95acfc296b5acee2b1711e61",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "REGADENOSON ANHYDROUS",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute chest syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "sickle cell disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "36d2aa6deb1317d6128547d84b4e42b015299a19f46adef5aa9013de3334a96e",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "PENTOXIFYLLINE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2 receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "3',5'-cyclic phosphodiesterase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "intermittent vascular claudication"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "cirrhosis of liver"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "rapidly progressive glomerulonephritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Proteinuria"
+      }
+     },
+     {
+      "disease": {
+       "name": "glomerulonephritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "nephrotic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "alcoholic hepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "brachial plexus neuropathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "tropical spastic paraparesis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Neurogenic bladder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Sepsis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute pancreatitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteoradionecrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteonecrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "erectile dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "Neonatal sepsis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Abdominal pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "irritable bowel syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatohepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "necrotizing enterocolitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "stage 5 chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous leishmaniasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatorenal syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "alcoholic hepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute kidney injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute coronary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "long COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pulmonary sarcoidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "radiation pneumonitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphedema"
+      }
+     },
+     {
+      "disease": {
+       "name": "cerebral malaria"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mastodynia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Patent ductus arteriosus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "HIV infectious disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "endothelial dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary biliary cholangitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary atresia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatotic liver disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuropathic pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "Behcet disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Oral ulcer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "generalized epilepsy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pregnancy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Reduced sperm motility"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Duchenne muscular dystrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Duchenne muscular dystrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "schizophrenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "major depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "bipolar disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": {
+       "name": "ischemic stroke"
+      }
+     },
+     {
+      "disease": {
+       "name": "AIDS"
+      }
+     },
+     {
+      "disease": {
+       "name": "astrocytoma (excluding glioblastoma)"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hypoxemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hermansky-Pudlak syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Dysphagia"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia totalis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alopecia universalis"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory bowel disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cocaine use disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Recurrent aphthous stomatitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatohepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "congestive heart failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatopulmonary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "septic shock"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Eisenmenger syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nephrotoxicity"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "perinatal asphyxia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3c83dde1dc3c953f35801b882357008056d9e5a9c27da6570ccebbeb0c8c926b",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "PBF-509",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4c028fa4eb4377ca8e48e9de9dafeab0b49b940443eec3c57191aba153087f67",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "VIPADENANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4c5ce1ecf4237d768f16aca35a7fa17d08c59188ef3f92dd822236c39497a1d1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ISTRADEFYLLINE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dyskinesia"
+      }
+     },
+     {
+      "disease": {
+       "name": "restless legs syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "spinal cord injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "amyotrophic lateral sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Apathy"
+      }
+     }
+    ]
+   },
+   {
+    "id": "505994aafc3f37d975fe285464c09132d36b2e85d2524337de99a0ad1072bfb2",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "APADENOSON",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5d3ce823c28ca14e19c19111c7b14022d875b4354ea544b23ae820af7915fdca",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DEFIBROTIDE",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2 receptor agonist"
+       },
+       {
+        "mechanismOfAction": "Thrombin antagonist"
+       },
+       {
+        "mechanismOfAction": "Plasminogen activator"
+       },
+       {
+        "mechanismOfAction": "Adenosine A1 receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Recurrent thrombophlebitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatic veno-occlusive disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatic veno-occlusive disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatic veno-occlusive disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute chest syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "respiratory failure"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Kawasaki disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatic veno-occlusive disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pneumonia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute respiratory distress syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatic veno-occlusive disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5dab4593577e8757e1024af1227a2727a59d9929ea2408b4615830e4491b1703",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "BINODENOSON",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Hypertension"
+      }
+     }
+    ]
+   },
+   {
+    "id": "61b54975e1423113c70501c33b2f8f3244df67a4f9c4bbb3932679ce21ec5218",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SIPAGLADENANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor inverse agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "713c455aea7d249d1e1fdb1329f56a8ccde70a6b86ea010dd2ad160170bc9e96",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "IMARADENANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck carcinoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7b0ef8757b6362d991b7f1fb4a4f61897330b8d2e5b5deabac9f192c7edd17e3",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "TOZADENANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8e3e7c8a57b4cd92599f5c0068ca4350692adf317e2f02f7eb9e3613f896f4e4",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "PRELADENANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "8faeb04b1ced856469155da71b0990917b28be738627eff8680bb32922b5a0a9",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PBF-999",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Phosphodiesterase 10A inhibitor"
+       },
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Huntington disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "a9e0f72861ac24efdb6faff73876ae69b3426c9cbdef54e4ec09bdf166c528ef",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "EVODENOSON",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "arteriosclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "open-angle glaucoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ocular hypertension"
+      }
+     }
+    ]
+   },
+   {
+    "id": "a9e88c912f880bab763e1713380c997f2a527ec150e3b9e43be4464cefc5b688",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "AMP579",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A1 receptor agonist"
+       },
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "familial hyperlipidemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b1dd0c01006b8ab6da84cb4b6f72036d5ad8c092eb9aac779f63ee2f6ee18cf8",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "AMINOPHYLLINE",
+     "drugType": "Protein",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Phosphodiesterase 3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Phosphodiesterase 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "asthma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Airway obstruction"
+      }
+     },
+     {
+      "disease": {
+       "name": "Headache"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute kidney injury"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "kidney injury"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic obstructive pulmonary disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "atrial fibrillation"
+      }
+     },
+     {
+      "disease": {
+       "name": "urolithiasis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c0d40f0a2a22117034c9b0f7174f63e0d11bffc67c6db59e4b8de22157918118",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ADENOSINE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "paroxysmal tachycardia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Wolff-Parkinson-White syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Paroxysmal supraventricular tachycardia"
+      }
+     },
+     {
+      "disease": {
+       "name": "gas gangrene"
+      }
+     },
+     {
+      "disease": {
+       "name": "myocardial infarction"
+      }
+     },
+     {
+      "disease": {
+       "name": "combined immunodeficiency"
+      }
+     },
+     {
+      "disease": {
+       "name": "atrial fibrillation"
+      }
+     },
+     {
+      "disease": {
+       "name": "Supraventricular tachycardia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuropathic pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "severe combined immunodeficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ischemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Tako-tsubo cardiomyopathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Paroxysmal atrial fibrillation"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute respiratory distress syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Immunodeficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Tachycardia"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "ischemia reperfusion injury"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "His bundle tachycardia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myocardial ischemia"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c38a75e19baadb1228727c8d438f45e55efe8479dc7fb0460615ce4daedc261d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ETRUMADENANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2b receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "dedifferentiated liposarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c47f55ae2d840bfefc06f4761b96950f6f50e157f9c3c4b0b85f76d1e7773cd6",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "CIFORADENANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "attention deficit-hyperactivity disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "d31c1b5b410f917d6f62c065a7237c15fa593ef9523d1794ff9de8e4df03519d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CAFFEINE CITRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Apnea"
+      }
+     },
+     {
+      "disease": {
+       "name": "Apnea"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "intracranial hemorrhage"
+      }
+     },
+     {
+      "disease": {
+       "name": "bronchopulmonary dysplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Patent ductus arteriosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "cerebral palsy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "perinatal asphyxia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Respiratory distress"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Bradycardia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ileus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "meconium aspiration syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "brain injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute kidney injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "sedation"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain ischemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "perinatal asphyxia"
+      }
+     },
+     {
+      "disease": {
+       "name": "bronchiolitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "premature birth"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "de7e035894900955f09c535d02b9efaccc374a8391cc8075c6cd4db136e14962",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "BVT.115959",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine A2a receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuropathic pain"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e655de661718adbacd5a9b33213291fbd0d6df13cc508b3e3a37dbd1e92c3658",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "OXTRIPHYLLINE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Phosphodiesterase 3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Phosphodiesterase 4 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Cough"
+      }
+     },
+     {
+      "disease": {
+       "name": "Airway obstruction"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f0299e458cb9db9886cf0b6f433836b6e61766fcced907ac00d33e07e22e1c2f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CAFFEINE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Adenosine receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Adenosine receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "migraine disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Apnea"
+      }
+     },
+     {
+      "disease": {
+       "name": "Pain"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Headache"
+      }
+     },
+     {
+      "disease": {
+       "name": "orthostatic hypotension"
+      }
+     },
+     {
+      "disease": {
+       "name": "drug dependence"
+      }
+     },
+     {
+      "disease": {
+       "name": "attention deficit-hyperactivity disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peripheral arterial disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "intermittent vascular claudication"
+      }
+     },
+     {
+      "disease": {
+       "name": "migraine disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Low back pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "common cold"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "obesity disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Low back pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "Neck pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "Low back pain"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bronchopulmonary dysplasia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cocaine dependence"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "short-term memory"
+      }
+     },
+     {
+      "disease": {
+       "name": "obstructive sleep apnea syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "brain injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypoxia"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Vasovagal syncope"
+      }
+     },
+     {
+      "disease": {
+       "name": "Feeding difficulties"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal colic"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ischemic stroke"
+      }
+     },
+     {
+      "disease": {
+       "name": "spinal cord injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "amblyopia"
+      }
+     },
+     {
+      "disease": {
+       "name": "narcolepsy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuropsychological test"
+      }
+     },
+     {
+      "disease": {
+       "name": "septic shock"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sepsis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Myalgia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "perinatal asphyxia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "skin aging"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "obsessive-compulsive disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": {
+       "name": "mood disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Weight loss"
+      }
+     },
+     {
+      "disease": {
+       "name": "cognition"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mortality"
+      }
+     },
+     {
+      "disease": {
+       "name": "schizophrenia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Apnea"
+      }
+     },
+     {
+      "disease": {
+       "name": "burning mouth syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "sleep quality"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 957,
+  "rows": [
+   {
+    "disease": {
+     "name": "Parkinson disease"
+    },
+    "score": 0.6099360799679965
+   },
+   {
+    "disease": {
+     "name": "migraine disorder"
+    },
+    "score": 0.6095119586016496
+   },
+   {
+    "disease": {
+     "name": "asthma"
+    },
+    "score": 0.6094930967376457
+   },
+   {
+    "disease": {
+     "name": "paroxysmal tachycardia"
+    },
+    "score": 0.5868213846274001
+   },
+   {
+    "disease": {
+     "name": "Apnea"
+    },
+    "score": 0.5762229012611852
+   },
+   {
+    "disease": {
+     "name": "Wolff-Parkinson-White syndrome"
+    },
+    "score": 0.5645044200773564
+   },
+   {
+    "disease": {
+     "name": "Pain"
+    },
+    "score": 0.561351584526898
+   },
+   {
+    "disease": {
+     "name": "Airway obstruction"
+    },
+    "score": 0.5511872888339344
+   }
+  ]
+ }
+}

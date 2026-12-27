@@ -1,0 +1,10 @@
+{
+ "pmid": "42372143",
+ "doi": "10.1073/pnas.2604658123",
+ "title": "The mechanism for ligand activation of the Smoothened G protein-coupled receptor.",
+ "abstract": "The Smoothened (SMO) G protein-coupled receptor is a key part of the Hedgehog (Hh) signaling pathway, and it is an oncoprotein that is an important target for understanding cancers such as basal cell carcinoma. However, its mechanism of activation remains unknown. To this end, we investigate here the sequence of G protein and cholesterol (CHL) ligand binding to SMO on the pathway toward activation. Our results are consistent with the G protein-first activation pathway of SMO in the Hh signaling pathway. In this model, CHL first binds to the cysteine rich domain (CRD) of the inactive SMO, which remains inactive at this stage. The G protein can then spontaneously bind to this SMO, forming a precoupled complex that remains inactive while Patched (PTCH) is attached to the membrane. Upon binding of the Hh ligand to PTCH, the CHL levels in the membrane increase, enabling CHL to also bind to the transmembrane domain (TMD) of SMO. With CHL occupying both the CRD and the TMD sites, opening of the G protein becomes energetically favorable, promoting GDP release and initiating downstream G-protein signaling.",
+ "retrieved_at": "2026-09-13T17:02:59",
+ "url": "https://europepmc.org/article/MED/42372143",
+ "corrections": [],
+ "sha256": "fcf0eab25433166622026821c9bec8d610bf5122b247fd514ec03fc41a48aa17"
+}

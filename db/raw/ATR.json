@@ -1,0 +1,744 @@
+{
+ "id": "ENSG00000175054",
+ "approvedSymbol": "ATR",
+ "approvedName": "ATR checkpoint kinase",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Serine/threonine protein kinase which activates checkpoint signaling upon genotoxic stresses such as ionizing radiation (IR), ultraviolet light (UV), or DNA replication stalling, thereby acting as a DNA damage sensor (PubMed:10597277, PubMed:10608806, PubMed:10859164, PubMed:11721054, PubMed:12791985, PubMed:12814551, PubMed:14657349, PubMed:14729973, PubMed:14742437, PubMed:15210935, PubMed:15496423, PubMed:16260606, PubMed:21144835, PubMed:21777809, PubMed:23273981, PubMed:25083873, PubMed:27723717, PubMed:27723720, PubMed:30139873, PubMed:33848395, PubMed:37788673, PubMed:37832547, PubMed:9427750, PubMed:9636169). Recognizes the substrate consensus sequence [ST]-Q (PubMed:10597277, PubMed:10608806, PubMed:10859164, PubMed:11721054, PubMed:12791985, PubMed:12814551, PubMed:14657349, PubMed:14729973, PubMed:14742437, PubMed:15210935, PubMed:15496423, PubMed:16260606, PubMed:21144835, PubMed:23273981, PubMed:27723717, PubMed:27723720, PubMed:33848395, PubMed:9427750, PubMed:9636169). Phosphorylates BRCA1, CHEK1, MCM2, RAD17, RBBP8, RPA2, SMC1 and p53/TP53, which collectively inhibit DNA replication and mitosis and promote DNA repair, recombination and apoptosis (PubMed:11114888, PubMed:11418864, PubMed:11865061, PubMed:21777809, PubMed:23273981, PubMed:25083873, PubMed:9925639). Phosphorylates 'Ser-139' of histone variant H2AX at sites of DNA damage, thereby regulating DNA damage response mechanism (PubMed:11673449). Required for FANCD2 ubiquitination (PubMed:15314022). Critical for maintenance of fragile site stability and efficient regulation of centrosome duplication (PubMed:12526805). Acts as a regulator of the S-G2 transition by restricting the activity of CDK1 during S-phase to prevent premature entry into G2 (PubMed:30139873). Acts as a regulator of the nuclear envelope integrity in response to DNA damage and stress (PubMed:25083873, PubMed:37788673, PubMed:37832547). Acts as a mechanical stress sensor at the nuclear envelope: relocalizes to the nuclear envelope in response to mechanical stress and mediates a checkpoint via phosphorylation of CHEK1 (PubMed:25083873). Also promotes nuclear envelope rupture in response to DNA damage by mediating phosphorylation of LMNA at 'Ser-282', leading to lamin disassembly (PubMed:37832547). Involved in the inflammatory response to genome instability and double- stranded DNA breaks: acts by localizing to micronuclei arising from genome instability and catalyzing phosphorylation of LMNA at 'Ser-395', priming LMNA for subsequent phosphorylation by CDK1 and micronuclei envelope rupture (PubMed:37788673). The rupture of micronuclear envelope triggers the cGAS-STING pathway thereby activating the type I interferon response and innate immunity (PubMed:37788673). Positively regulates the restart of stalled replication forks following activation by the KHDC3L-OOEP scaffold complex (By similarity). {ECO:0000250|UniProtKB:Q9JKK8, ECO:0000269|PubMed:10597277, ECO:0000269|PubMed:10608806, ECO:0000269|PubMed:10859164, ECO:0000269|PubMed:11114888, ECO:0000269|PubMed:11418864, ECO:0000269|PubMed:11673449, ECO:0000269|PubMed:11721054, ECO:0000269|PubMed:11865061, ECO:0000269|PubMed:12526805, ECO:0000269|PubMed:12791985, ECO:0000269|PubMed:12814551, ECO:0000269|PubMed:14657349, ECO:0000269|PubMed:14729973, ECO:0000269|PubMed:14742437, ECO:0000269|PubMed:15210935, ECO:0000269|PubMed:15314022, ECO:0000269|PubMed:15496423, ECO:0000269|PubMed:16260606, ECO:0000269|PubMed:21144835, ECO:0000269|PubMed:21777809, ECO:0000269|PubMed:23273981, ECO:0000269|PubMed:25083873, ECO:0000269|PubMed:27723717, ECO:0000269|PubMed:27723720, ECO:0000269|PubMed:30139873, ECO:0000269|PubMed:33848395, ECO:0000269|PubMed:37788673, ECO:0000269|PubMed:37832547, ECO:0000269|PubMed:9427750, ECO:0000269|PubMed:9636169, ECO:0000269|PubMed:9925639}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Nucleus envelope"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Golgi apparatus"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 4,
+  "rows": [
+   {
+    "id": "37eefdeaea3294a982c2285be2f680d26c633747b33e1baf9a78f1015e5954de",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "BERZOSERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine-protein kinase ATR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "4201db17ffacae23a83a9190b1d2e5f0d78ca76faa32e38feedc15cf2b81c50c",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "ELIMUSERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine-protein kinase ATR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Ewing sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "alveolar rhabdomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "db3369bc66d5a12a082ea09f7fa96e03092f1621c61b1bb4494b15f92b14842e",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "CERALASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine-protein kinase ATR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cholangiocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "carcinosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fab4dbc52b7d861c8c97cd58a9945f19865dab024795506022143930a6439da2",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "M4344",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine-protein kinase ATR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1360,
+  "rows": [
+   {
+    "disease": {
+     "name": "Seckel syndrome 1"
+    },
+    "score": 0.7428730900336173
+   },
+   {
+    "disease": {
+     "name": "familial cutaneous telangiectasia and oropharyngeal predisposition cancer syndrome"
+    },
+    "score": 0.6688938047652033
+   },
+   {
+    "disease": {
+     "name": "Seckel syndrome"
+    },
+    "score": 0.6658738444401131
+   },
+   {
+    "disease": {
+     "name": "microcephalic primordial dwarfism"
+    },
+    "score": 0.5128974024223946
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.47398134072739206
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.4569958354937023
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.42279989046463334
+   },
+   {
+    "disease": {
+     "name": "lung carcinoma"
+    },
+    "score": 0.38721164648266165
+   }
+  ]
+ }
+}

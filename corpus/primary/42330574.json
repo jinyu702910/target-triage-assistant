@@ -1,0 +1,10 @@
+{
+ "pmid": "42330574",
+ "doi": "10.1016/j.compbiolchem.2026.109203",
+ "title": "Free energy perturbation-assisted identification of checkpoint kinase 1 targeted small-molecule inhibitors for cancer therapy using AI- and physics-driven molecular design.",
+ "abstract": "Checkpoint kinase 1 (Chk1) is a vital protein that preserves genomic integrity by regulating cellular responses to DNA damage and replication stress. Because of its key role in cell cycle control, Chk1 has become an attractive target for cancer therapy. Advanced computational methods were used to identify new Chk1 inhibitors, combining REINVENT4 for de novo molecule creation and DeLA-Drug for analogue design. A library of potential molecules was developed from known active compounds using the Mol2Mol generator in REINVENT4. Drug-like properties were verified through ADMET analysis with pkCSM. Three promising candidates, namely, CHD1, CHD2, and CHD3, were selected based on their superior binding free energies (ΔG bind  values of -8.92, -6.32, and -5.25 kcal/mol, respectively) compared to the co-crystal ligand 5CV (-4.92 kcal/mol). These candidates were further assessed using molecular dynamics (MD) simulations and MM-GBSA binding free-energy calculations, and the best compound was also subjected to absolute free-energy perturbation (FEP) analysis. The selected compounds were predicted to exhibit high conformational diversity and strong dynamic stability, as demonstrated by free-energy landscape and principal component analyses. The binding disrupted the intramolecular hydrogen-bond network in Chk1 and encouraged the formation of new hydrogen bonds. These results provide a strong foundation for optimizing and developing new Chk1 inhibitors as potential anticancer agents.",
+ "retrieved_at": "2026-09-13T16:26:21",
+ "url": "https://europepmc.org/article/MED/42330574",
+ "corrections": [],
+ "sha256": "fec37593844f0a739c226a646ff9416a1a8eb86097b57fbbc49febbaa877e8e5"
+}

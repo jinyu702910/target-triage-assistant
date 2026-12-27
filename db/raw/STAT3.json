@@ -1,0 +1,321 @@
+{
+ "id": "ENSG00000168610",
+ "approvedSymbol": "STAT3",
+ "approvedName": "signal transducer and activator of transcription 3",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Signal transducer and transcription activator that mediates cellular responses to interleukins, KITLG/SCF, LEP and other growth factors (PubMed:10688651, PubMed:11294841, PubMed:12359225, PubMed:12873986, PubMed:15194700, PubMed:15653507, PubMed:16285960, PubMed:17344214, PubMed:18242580, PubMed:18782771, PubMed:22306293, PubMed:23084476, PubMed:28262505, PubMed:32929201, PubMed:38404237). Once activated, recruits coactivators, such as NCOA1 or MED1, to the promoter region of the target gene (PubMed:15653507, PubMed:16285960, PubMed:17344214, PubMed:18782771, PubMed:28262505, PubMed:32929201). May mediate cellular responses to activated FGFR1, FGFR2, FGFR3 and FGFR4 (PubMed:12873986). Upon activation of IL6ST/gp130 signaling by interleukin-6 (IL6), binds to the IL6-responsive elements identified in the promoters of various acute-phase protein genes (PubMed:12359225). Activated by IL31 through IL31RA (PubMed:15194700). Acts as a regulator of inflammatory response by regulating differentiation of naive CD4(+) T-cells into T-helper Th17 or regulatory T-cells (Treg): acetylation promotes its transcription activity and cell differentiation while deacetylation and oxidation of lysine residues by LOXL3 inhibits differentiation (PubMed:28065600, PubMed:28262505). Involved in cell cycle regulation by inducing the expression of key genes for the progression from G1 to S phase, such as CCND1 (PubMed:17344214). Mediates the effects of LEP on melanocortin production, body energy homeostasis and lactation (By similarity). May play an apoptotic role by transctivating BIRC5 expression under LEP activation (PubMed:18242580). Cytoplasmic STAT3 represses macroautophagy by inhibiting EIF2AK2/PKR activity (PubMed:23084476). Plays a crucial role in basal beta cell functions, such as regulation of insulin secretion (By similarity). Following JAK/STAT signaling activation and as part of a complex with NFATC3 and NFATC4, binds to the alpha-beta E4 promoter region of CRYAB and activates transcription in cardiomyocytes (By similarity). Involved in the oncostatin-M-mediated signaling pathway through both type I OSM receptor complex (heterodimers composed of LIFR and IL6ST) and type II OSM receptor complex (heterodimers composed of OSMR and IL6ST) (PubMed:9188471). {ECO:0000250|UniProtKB:P42227, ECO:0000269|PubMed:10688651, ECO:0000269|PubMed:11294841, ECO:0000269|PubMed:12359225, ECO:0000269|PubMed:12873986, ECO:0000269|PubMed:15194700, ECO:0000269|PubMed:15653507, ECO:0000269|PubMed:16285960, ECO:0000269|PubMed:17344214, ECO:0000269|PubMed:18242580, ECO:0000269|PubMed:18782771, ECO:0000269|PubMed:22306293, ECO:0000269|PubMed:23084476, ECO:0000269|PubMed:28065600, ECO:0000269|PubMed:28262505, ECO:0000269|PubMed:32929201, ECO:0000269|PubMed:38404237, ECO:0000269|PubMed:9188471}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "a7def91c98c15b130ec8b6f236338162763f5044a630d3594632832442af040d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "DANVATIRSEN",
+     "drugType": "Oligonucleotide",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "STAT-3 mRNA 3'UTR antisense inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1976,
+  "rows": [
+   {
+    "disease": {
+     "name": "Autosomal dominant hyper-IgE syndrome"
+    },
+    "score": 0.7765335035390648
+   },
+   {
+    "disease": {
+     "name": "autoimmune disease"
+    },
+    "score": 0.7585332796293018
+   },
+   {
+    "disease": {
+     "name": "hyper-IgE recurrent infection syndrome 1, autosomal dominant"
+    },
+    "score": 0.7518129931585587
+   },
+   {
+    "disease": {
+     "name": "hyper-IgE syndrome"
+    },
+    "score": 0.6745147724492637
+   },
+   {
+    "disease": {
+     "name": "hyper-IgE syndrome 6, autosomal dominant, with recurrent infections"
+    },
+    "score": 0.6682122755150819
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.6223381836923799
+   },
+   {
+    "disease": {
+     "name": "STAT3 gain of function"
+    },
+    "score": 0.5541278111628126
+   },
+   {
+    "disease": {
+     "name": "Crohn disease"
+    },
+    "score": 0.5214106944862157
+   }
+  ]
+ }
+}

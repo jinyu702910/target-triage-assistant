@@ -1,0 +1,16 @@
+{"time": "2026-09-13T04:59:23.218809+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T04:59:23.290778+00:00", "event": "operation", "action": "upload", "status": "success"}
+{"time": "2026-09-13T04:59:23.294284+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T04:59:23.294284+00:00", "event": "llm_dispatch", "stage": "answer", "model": "kimi-k2.6", "host": "api.moonshot.cn", "input_chars": 701, "max_output_tokens": 2000}
+{"time": "2026-09-13T04:59:23.295291+00:00", "event": "network_attempt", "host": "api.moonshot.cn", "external": true}
+{"time": "2026-09-13T04:59:49.232231+00:00", "event": "network_result", "host": "api.moonshot.cn", "status": "connected", "external": true}
+{"time": "2026-09-13T04:59:49.280194+00:00", "event": "llm_result", "status": "success", "stage": "answer", "model": "kimi-k2.6", "usage": {"prompt_tokens": 350, "completion_tokens": 986, "total_tokens": 1336}}
+{"time": "2026-09-13T04:59:49.285192+00:00", "event": "operation", "action": "ask", "status": "success"}
+{"time": "2026-09-13T05:04:44.478302+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T05:04:44.481297+00:00", "event": "operation", "action": "upload", "status": "success"}
+{"time": "2026-09-13T05:04:44.509300+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T05:04:44.509300+00:00", "event": "llm_dispatch", "stage": "answer", "model": "kimi-k2.6", "host": "api.moonshot.cn", "input_chars": 701, "max_output_tokens": 2000}
+{"time": "2026-09-13T05:04:44.510296+00:00", "event": "network_attempt", "host": "api.moonshot.cn", "external": true}
+{"time": "2026-09-13T05:05:27.016489+00:00", "event": "network_result", "host": "api.moonshot.cn", "status": "connected", "external": true}
+{"time": "2026-09-13T05:05:27.029495+00:00", "event": "llm_result", "status": "success", "stage": "answer", "model": "kimi-k2.6", "usage": {"prompt_tokens": 350, "completion_tokens": 1489, "total_tokens": 1839}}
+{"time": "2026-09-13T05:05:27.037497+00:00", "event": "operation", "action": "ask", "status": "success"}

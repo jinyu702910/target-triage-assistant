@@ -1,0 +1,10 @@
+{
+ "pmid": "42593915",
+ "doi": "10.1021/acs.jmedchem.6c01357",
+ "title": "Property-Biased Covalent DNA-Encoded Library Screening Enabled the Discovery of AM-8719, A Structurally Novel, CNS-Penetrant KRAS G12C Inhibitor.",
+ "abstract": "Activating mutations in the Kirsten rat sarcoma (KRAS) gene are prevalent oncogenic drivers in nonsmall cell lung cancer (NSCLC). Patients harboring KRAS-mutant lung cancers frequently develop central nervous system (CNS) metastases. Although approved KRAS G12C inhibitors (i.e., sotorasib and adagrasib) show promising clinical CNS activity, these agents demonstrate low preclinical brain-to-plasma ratios, raising the question of whether compounds with elevated preclinical Kp,uu,brain values might show enhanced clinical performance. Here, we report the first successful application of DNA-encoded library (DEL) screening technology to the identification of CNS-penetrant covalent inhibitors of KRAS G12C. In this effort, a property-biased covalent DEL-screening approach enabled the discovery of a structurally novel series of hydrogen bond donor-free KRAS G12C inhibitors with improved CNS exposure. Leveraging structure-based design, we refined this hit series to deliver lead compound AM-8719, a CNS-penetrant, orally efficacious KRAS G12C inhibitor exhibiting 200-fold improved potency with respect to initial screening hits.",
+ "retrieved_at": "2026-09-13T16:05:10",
+ "url": "https://europepmc.org/article/MED/42593915",
+ "corrections": [],
+ "sha256": "25dd19f068d778e88d6ae50a9a349604d9a95da9097d0dfd1174a78c473cdf08"
+}

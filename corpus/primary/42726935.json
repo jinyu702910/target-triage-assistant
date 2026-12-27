@@ -1,0 +1,10 @@
+{
+ "pmid": "42726935",
+ "doi": "10.1158/2326-6066.cir-26-0213",
+ "title": "KRAS-G12C inhibition-induced enrichment of MHC-Ihigh immune-active tumor cells directs immune-effector TME development to augment therapeutic efficacy.",
+ "abstract": "Inhibition of KRASG12C (G12Ci) has shown promising clinical activity in several cancers; however, emergence of resistance is a major limitation to long-term benefit. It remains unknown how G12Ci impacts the tumor immune microenvironment and its association with resistance. We investigated the immune modulatory impact of the G12Ci sotorasib in KrasG12C/Trp53-/- (KP) lung and colon carcinoma models. Single-cell RNA sequencing of tumors in both models demonstrated sotorasib-induced loss of proliferative tumor cells and to the enrichment of immune-active tumor cells with elevated NF-B and interferon signaling, and elevated MHC-I expression. These changes led to an increased proportion of effector T cells and MHC-IIhi macrophages in the tumors, and a reduced proportion of regulatory myeloid cells. Furthermore, sotorasib-resistant tumors exhibited a marked reduction of MHC-Ihigh immune-active tumor cells and immune cell type changes. Enrichment of immune-active tumor cells was associated directly with sotorasib-induced activation of NF-B and STAT1, leading to heightened responsiveness to inflammatory cytokines and to upregulation of MHC-I and chemokine expression. These findings indicate that modulation of immune-active tumor cell populations is a key mechanism associated with G12Ci therapeutic efficacy and the development of resistance.",
+ "retrieved_at": "2026-09-13T16:04:38",
+ "url": "https://europepmc.org/article/MED/42726935",
+ "corrections": [],
+ "sha256": "179c8d4e7d588c62b7cfbaea481e976c77bf68f0d685f3d406925b9e862ba39a"
+}

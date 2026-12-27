@@ -1,0 +1,154 @@
+[
+  {
+    "trial": "SPOTLIGHT",
+    "eid": "E4",
+    "target": "cldn18_2",
+    "endpoint": "PFS",
+    "n_total": 565,
+    "n_arms": [
+      283,
+      282
+    ],
+    "experimental": "zolbetuximab + mFOLFOX6",
+    "control": "placebo + mFOLFOX6",
+    "phase": "III",
+    "design": "随机、双盲、安慰剂对照",
+    "population": "CLDN18.2阳性、HER2阴性、局部晚期不可切除或转移性胃/胃食管结合部腺癌",
+    "line": "一线",
+    "nct": "NCT03504397",
+    "unit": "月",
+    "median": [
+      10.61,
+      8.67
+    ],
+    "hr": 0.75,
+    "hr_ci95": [
+      0.6,
+      0.94
+    ],
+    "p": 0.0066,
+    "median_missing_reason": null,
+    "source": "https://europepmc.org/article/MED/37068504",
+    "pmid": "37068504",
+    "doi": "10.1016/s0140-6736(23)00620-7",
+    "source_quote": "Zolbetuximab treatment showed a significant reduction in the risk of disease progression or death compared with placebo (hazard ratio [HR] 0·75, 95% CI 0·60-0·94; p=0·0066). The median progression-free survival was 10·61 months (95% CI 8·90-12·48) in the zolbetuximab group versus 8·67 months (8·21-10·28) in the placebo group.",
+    "abstract_sha256": "3ad1ef26245fbda70a3d7bd4453d0a18295fcfdf3de76f95e57b4d26814da4b6",
+    "validation_status": "assistant_extracted_from_primary_abstract; independent_human_review_pending",
+    "correction_notice": true,
+    "correction_note": "原文有勘误记录，尚未逐条核实对数值的影响"
+  },
+  {
+    "trial": "SPOTLIGHT",
+    "eid": "E4",
+    "target": "cldn18_2",
+    "endpoint": "OS",
+    "n_total": 565,
+    "n_arms": [
+      283,
+      282
+    ],
+    "experimental": "zolbetuximab + mFOLFOX6",
+    "control": "placebo + mFOLFOX6",
+    "phase": "III",
+    "design": "随机、双盲、安慰剂对照",
+    "population": "CLDN18.2阳性、HER2阴性、局部晚期不可切除或转移性胃/胃食管结合部腺癌",
+    "line": "一线",
+    "nct": "NCT03504397",
+    "unit": "月",
+    "median": [
+      null,
+      null
+    ],
+    "hr": 0.75,
+    "hr_ci95": [
+      0.6,
+      0.94
+    ],
+    "p": 0.0053,
+    "median_missing_reason": "当前摘要未报告OS中位数；不从旧摘编补全",
+    "source": "https://europepmc.org/article/MED/37068504",
+    "pmid": "37068504",
+    "doi": "10.1016/s0140-6736(23)00620-7",
+    "source_quote": "Zolbetuximab treatment also showed a significant reduction in the risk of death versus placebo (HR 0·75, 95% CI 0·60-0·94; p=0·0053).",
+    "abstract_sha256": "3ad1ef26245fbda70a3d7bd4453d0a18295fcfdf3de76f95e57b4d26814da4b6",
+    "validation_status": "assistant_extracted_from_primary_abstract; independent_human_review_pending",
+    "correction_notice": true,
+    "correction_note": "原文有勘误记录，尚未逐条核实对数值的影响"
+  },
+  {
+    "trial": "GLOW",
+    "eid": "E5",
+    "target": "cldn18_2",
+    "endpoint": "PFS",
+    "n_total": 507,
+    "n_arms": [
+      null,
+      null
+    ],
+    "experimental": "zolbetuximab + CAPOX",
+    "control": "placebo + CAPOX",
+    "phase": "III",
+    "design": "随机、双盲、安慰剂对照",
+    "population": "CLDN18.2阳性、HER2阴性、局部晚期不可切除或转移性胃/胃食管结合部腺癌",
+    "line": "一线",
+    "nct": "NCT03653507",
+    "unit": "月",
+    "median": [
+      8.21,
+      6.8
+    ],
+    "hr": 0.687,
+    "hr_ci95": [
+      0.544,
+      0.866
+    ],
+    "p": 0.0007,
+    "median_missing_reason": null,
+    "source": "https://europepmc.org/article/MED/37524953",
+    "pmid": "37524953",
+    "doi": "10.1038/s41591-023-02465-7",
+    "source_quote": "GLOW met the primary endpoint of progression-free survival (median, 8.21 months versus 6.80 months with zolbetuximab versus placebo; hazard ratio (HR) = 0.687; 95% confidence interval (CI), 0.544-0.866; P = 0.0007) and key secondary endpoint of overall survival (median, 14.39 months versus 12.16 months; HR = 0.771; 95% CI, 0.615-0.965; P = 0.0118).",
+    "abstract_sha256": "c5ab13f49fd22f13970758d0de3b949ba3b4acfd25fd47c81b74fde2ea51809d",
+    "validation_status": "assistant_extracted_from_primary_abstract; independent_human_review_pending",
+    "correction_notice": false,
+    "correction_note": null
+  },
+  {
+    "trial": "GLOW",
+    "eid": "E5",
+    "target": "cldn18_2",
+    "endpoint": "OS",
+    "n_total": 507,
+    "n_arms": [
+      null,
+      null
+    ],
+    "experimental": "zolbetuximab + CAPOX",
+    "control": "placebo + CAPOX",
+    "phase": "III",
+    "design": "随机、双盲、安慰剂对照",
+    "population": "CLDN18.2阳性、HER2阴性、局部晚期不可切除或转移性胃/胃食管结合部腺癌",
+    "line": "一线",
+    "nct": "NCT03653507",
+    "unit": "月",
+    "median": [
+      14.39,
+      12.16
+    ],
+    "hr": 0.771,
+    "hr_ci95": [
+      0.615,
+      0.965
+    ],
+    "p": 0.0118,
+    "median_missing_reason": null,
+    "source": "https://europepmc.org/article/MED/37524953",
+    "pmid": "37524953",
+    "doi": "10.1038/s41591-023-02465-7",
+    "source_quote": "GLOW met the primary endpoint of progression-free survival (median, 8.21 months versus 6.80 months with zolbetuximab versus placebo; hazard ratio (HR) = 0.687; 95% confidence interval (CI), 0.544-0.866; P = 0.0007) and key secondary endpoint of overall survival (median, 14.39 months versus 12.16 months; HR = 0.771; 95% CI, 0.615-0.965; P = 0.0118).",
+    "abstract_sha256": "c5ab13f49fd22f13970758d0de3b949ba3b4acfd25fd47c81b74fde2ea51809d",
+    "validation_status": "assistant_extracted_from_primary_abstract; independent_human_review_pending",
+    "correction_notice": false,
+    "correction_note": null
+  }
+]

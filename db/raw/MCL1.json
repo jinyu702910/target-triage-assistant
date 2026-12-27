@@ -1,0 +1,408 @@
+{
+ "id": "ENSG00000143384",
+ "approvedSymbol": "MCL1",
+ "approvedName": "MCL1 apoptosis regulator, BCL2 family member",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Involved in the regulation of apoptosis versus cell survival, and in the maintenance of viability but not of proliferation. Mediates its effects by interactions with a number of other regulators of apoptosis. Isoform 1 inhibits apoptosis. Isoform 2 promotes apoptosis. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Membrane ; Single-pass membrane protein"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Mitochondrion"
+  },
+  {
+   "location": "Nucleus, nucleoplasm"
+  },
+  {
+   "location": "Mitochondria"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 2,
+  "rows": [
+   {
+    "id": "10ab8af8b5955dbdd1fc9b9c2ce34e7c46fc6ef6201a0fd53cbcacd3bcbc4199",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "OBATOCLAX",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Apoptosis regulator Bcl-2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Apoptosis regulator Bcl-W inhibitor"
+       },
+       {
+        "mechanismOfAction": "Bcl-2-related protein A1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Induced myeloid leukemia cell differentiation protein Mcl-1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Apoptosis regulator Bcl-X inhibitor"
+       },
+       {
+        "mechanismOfAction": "Bcl-2-like protein 10 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3424f1f76a75bb898611faf9ecdee81544769f89bf71b1a338a4c497fdef9427",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "OBATOCLAX MESYLATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Apoptosis regulator Bcl-2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Apoptosis regulator Bcl-W inhibitor"
+       },
+       {
+        "mechanismOfAction": "Bcl-2-related protein A1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Induced myeloid leukemia cell differentiation protein Mcl-1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Apoptosis regulator Bcl-X inhibitor"
+       },
+       {
+        "mechanismOfAction": "Bcl-2-like protein 10 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Thrombocytopenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic mastocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "aplastic anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 881,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.4902958845422405
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the skeletal system"
+    },
+    "score": 0.41219765858167995
+   },
+   {
+    "disease": {
+     "name": "prostate carcinoma"
+    },
+    "score": 0.38357552647800197
+   },
+   {
+    "disease": {
+     "name": "Epidermal Inclusion Cyst"
+    },
+    "score": 0.32127008166200827
+   },
+   {
+    "disease": {
+     "name": "small cell lung carcinoma"
+    },
+    "score": 0.30393615486880293
+   },
+   {
+    "disease": {
+     "name": "coronary artery disorder"
+    },
+    "score": 0.249717190626148
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.21327501307194346
+   },
+   {
+    "disease": {
+     "name": "myocardial ischemia"
+    },
+    "score": 0.20384355670309348
+   }
+  ]
+ }
+}

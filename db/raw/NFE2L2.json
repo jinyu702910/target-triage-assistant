@@ -1,0 +1,442 @@
+{
+ "id": "ENSG00000116044",
+ "approvedSymbol": "NFE2L2",
+ "approvedName": "NFE2 like bZIP transcription factor 2",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Transcription factor that plays a key role in the response to oxidative stress: binds to antioxidant response (ARE) elements present in the promoter region of many cytoprotective genes, such as phase 2 detoxifying enzymes, and promotes their expression, thereby neutralizing reactive electrophiles (PubMed:11035812, PubMed:19489739, PubMed:29018201, PubMed:31398338). In normal conditions, ubiquitinated and degraded in the cytoplasm by the BCR(KEAP1) complex (PubMed:11035812, PubMed:15601839, PubMed:29018201). In response to oxidative stress, electrophile metabolites inhibit activity of the BCR(KEAP1) complex, promoting nuclear accumulation of NFE2L2/NRF2, heterodimerization with one of the small Maf proteins and binding to ARE elements of cytoprotective target genes (PubMed:19489739, PubMed:29590092). The NFE2L2/NRF2 pathway is also activated in response to selective autophagy: autophagy promotes interaction between KEAP1 and SQSTM1/p62 and subsequent inactivation of the BCR(KEAP1) complex, leading to NFE2L2/NRF2 nuclear accumulation and expression of cytoprotective genes (PubMed:20452972). The NFE2L2/NRF2 pathway is also activated during the unfolded protein response (UPR), contributing to redox homeostasis and cell survival following endoplasmic reticulum stress (By similarity). May also be involved in the transcriptional activation of genes of the beta-globin cluster by mediating enhancer activity of hypersensitive site 2 of the beta-globin locus control region (PubMed:7937919). Also plays an important role in the regulation of the innate immune response and antiviral cytosolic DNA sensing. It is a critical regulator of the innate immune response and survival during sepsis by maintaining redox homeostasis and restraint of the dysregulation of pro-inflammatory signaling pathways like MyD88- dependent and -independent and TNF signaling (By similarity). Suppresses macrophage inflammatory response by blocking pro- inflammatory cytokine transcription and the induction of IL6 (By similarity). Binds to the proximity of pro-inflammatory genes in macrophages and inhibits RNA Pol II recruitment. The inhibition is independent of the NRF2-binding motif and reactive oxygen species level (By similarity). Represses antiviral cytosolic DNA sensing by suppressing the expression of the adapter protein STING1 and decreasing responsiveness to STING1 agonists while increasing susceptibility to infection with DNA viruses (PubMed:30158636). Once activated, limits the release of pro-inflammatory cytokines in response to human coronavirus SARS-CoV-2 infection and to virus-derived ligands through a mechanism that involves inhibition of IRF3 dimerization. Also inhibits both SARS-CoV-2 replication, as well as the replication of several other pathogenic viruses including Herpes Simplex Virus-1 and-2, Vaccinia virus, and Zika virus through a type I interferon (IFN)- independent mechanism (PubMed:33009401). {ECO:0000250|UniProtKB:Q60795, ECO:0000269|PubMed:11035812, ECO:0000269|PubMed:15601839, ECO:0000269|PubMed:19489739, ECO:0000269|PubMed:20452972, ECO:0000269|PubMed:29018201, ECO:0000269|PubMed:29590092, ECO:0000269|PubMed:30158636, ECO:0000269|PubMed:31398338, ECO:0000269|PubMed:33009401, ECO:0000269|PubMed:7937919}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm, cytosol"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Basal body"
+  },
+  {
+   "location": "Centrosome"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Golgi apparatus"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 2,
+  "rows": [
+   {
+    "id": "961343370f473984f2082739ec63d45fc1843d8209b3b44aad4045a29a8877d0",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "BARDOXOLONE METHYL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma antagonist"
+       },
+       {
+        "mechanismOfAction": "Inhibitor of nuclear factor kappa B kinase beta subunit inhibitor"
+       },
+       {
+        "mechanismOfAction": "Keap1/Nrf2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mixed connective tissue disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "autosomal dominant polycystic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alport syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "IgA glomerulonephritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "focal segmental glomerulosclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "bfd833dc5cd0c3b5086351d74d9b3553c3bfe86006b67d4a01d551110216983f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "OMAVELOXOLONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Nuclear factor erythroid 2-related factor 2 activator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Friedreich ataxia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Friedreich ataxia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Ocular pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "Mitochondrial myopathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psychiatric disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dysphagia"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 2392,
+  "rows": [
+   {
+    "disease": {
+     "name": "immunodeficiency, developmental delay, and hypohomocysteinemia"
+    },
+    "score": 0.7657171839639489
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.601776605961279
+   },
+   {
+    "disease": {
+     "name": "squamous cell lung carcinoma"
+    },
+    "score": 0.5871318693877191
+   },
+   {
+    "disease": {
+     "name": "Friedreich ataxia"
+    },
+    "score": 0.5474574637624428
+   },
+   {
+    "disease": {
+     "name": "head and neck squamous cell carcinoma"
+    },
+    "score": 0.511322939669636
+   },
+   {
+    "disease": {
+     "name": "urinary bladder cancer"
+    },
+    "score": 0.4580184742606768
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the skeletal system"
+    },
+    "score": 0.4400408358089759
+   },
+   {
+    "disease": {
+     "name": "lung carcinoma"
+    },
+    "score": 0.39866840057301456
+   }
+  ]
+ }
+}

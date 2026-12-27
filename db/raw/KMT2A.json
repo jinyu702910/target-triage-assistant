@@ -1,0 +1,344 @@
+{
+ "id": "ENSG00000118058",
+ "approvedSymbol": "KMT2A",
+ "approvedName": "lysine methyltransferase 2A",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Histone methyltransferase that plays an essential role in early development and hematopoiesis (PubMed:12453419, PubMed:15960975, PubMed:19187761, PubMed:19556245, PubMed:20677832, PubMed:21220120, PubMed:26886794). Catalytic subunit of the MLL1/MLL complex, a multiprotein complex that mediates both methylation of 'Lys-4' of histone H3 (H3K4me) complex and acetylation of 'Lys-16' of histone H4 (H4K16ac) (PubMed:12453419, PubMed:15960975, PubMed:19187761, PubMed:19556245, PubMed:20677832, PubMed:21220120, PubMed:24235145, PubMed:26886794). Catalyzes methyl group transfer from S-adenosyl-L- methionine to the epsilon-amino group of 'Lys-4' of histone H3 (H3K4) via a non-processive mechanism. Part of chromatin remodeling machinery predominantly forms H3K4me1 and H3K4me2 methylation marks at active chromatin sites where transcription and DNA repair take place (PubMed:12453419, PubMed:15960975, PubMed:19187761, PubMed:19556245, PubMed:20677832, PubMed:21220120, PubMed:25561738, PubMed:26886794). Has weak methyltransferase activity by itself, and requires other component of the MLL1/MLL complex to obtain full methyltransferase activity (PubMed:19187761, PubMed:26886794). Has no activity toward histone H3 phosphorylated on 'Thr-3', less activity toward H3 dimethylated on 'Arg-8' or 'Lys-9', while it has higher activity toward H3 acetylated on 'Lys-9' (PubMed:19187761). Binds to unmethylated CpG elements in the promoter of target genes and helps maintain them in the nonmethylated state (PubMed:20010842). Required for transcriptional activation of HOXA9 (PubMed:12453419, PubMed:20010842, PubMed:20677832). Promotes PPP1R15A-induced apoptosis (PubMed:10490642). Plays a critical role in the control of circadian gene expression and is essential for the transcriptional activation mediated by the CLOCK-BMAL1 heterodimer (By similarity). Establishes a permissive chromatin state for circadian transcription by mediating a rhythmic methylation of 'Lys-4' of histone H3 (H3K4me) and this histone modification directs the circadian acetylation at H3K9 and H3K14 allowing the recruitment of CLOCK-BMAL1 to chromatin (By similarity). Also has auto-methylation activity on Cys-3882 in absence of histone H3 substrate (PubMed:24235145). {ECO:0000250|UniProtKB:P55200, ECO:0000269|PubMed:10490642, ECO:0000269|PubMed:12453419, ECO:0000269|PubMed:15960975, ECO:0000269|PubMed:19187761, ECO:0000269|PubMed:19556245, ECO:0000269|PubMed:20010842, ECO:0000269|PubMed:21220120, ECO:0000269|PubMed:24235145, ECO:0000269|PubMed:26886794, ECO:0000305|PubMed:20677832}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 2,
+  "rows": [
+   {
+    "id": "2bcc9d2bd0e0b78f102ef1131de5d698d0a49c0442a1b2b887830f912d5710ee",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "REVUMENIB SESQUIFUMARATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Menin/Histone-lysine N-methyltransferase MLL inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "mixed phenotype acute leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5613cc391348a13a8adb26d596f0fe938b29f6e754af450f4145b84de4c56677",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "REVUMENIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Menin inhibitor"
+       },
+       {
+        "mechanismOfAction": "Menin/Histone-lysine N-methyltransferase MLL inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia of ambiguous lineage"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mixed phenotype acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1817,
+  "rows": [
+   {
+    "disease": {
+     "name": "Wiedemann-Steiner syndrome"
+    },
+    "score": 0.7991648322059146
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.5563287982726096
+   },
+   {
+    "disease": {
+     "name": "Intellectual disability"
+    },
+    "score": 0.5378539666624462
+   },
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.4606631169951073
+   },
+   {
+    "disease": {
+     "name": "acute lymphoblastic leukemia"
+    },
+    "score": 0.4350591240842288
+   },
+   {
+    "disease": {
+     "name": "Kabuki syndrome 1"
+    },
+    "score": 0.4257425439965088
+   },
+   {
+    "disease": {
+     "name": "urinary bladder cancer"
+    },
+    "score": 0.40751319996759494
+   },
+   {
+    "disease": {
+     "name": "microcephaly"
+    },
+    "score": 0.3997705763612182
+   }
+  ]
+ }
+}

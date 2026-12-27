@@ -1,0 +1,246 @@
+{
+ "id": "ENSG00000154269",
+ "approvedSymbol": "ENPP3",
+ "approvedName": "ectonucleotide pyrophosphatase/phosphodiesterase 3",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Hydrolase that metabolizes extracellular nucleotides, including ATP, GTP, UTP and CTP (PubMed:29717535, PubMed:9344668). Also hydrolyzes extracellular 2',3'-cGAMP (cyclic GMP-AMP), a second messenger that activates TMEM173/STING and triggers type-I interferon production, and is therefore involved in the regulation of innate immune response (PubMed:38749434). 2',3'-cGAMP appears to be further processed to GMP, AMP and inorganic phosphate (PubMed:38749434). Limits mast cells and basophils response during inflammation and during the chronic phases of allergic responses by eliminating extracellular ATP, a signaling molecule activating these cells in an autocrine manner. Metabolizes extracellular ATP in the lumen of the small intestine, and thereby prevents ATP-induced apoptosis of intestinal plasmacytoid dendritic cells (By similarity). Has a broad specificity and can also hydrolyze UDP-GlcNAc into UMP and GlcNAc-1-phosphate and potentially several other intracellular nucleotide sugars, including UDP-GalNAc, CMP-NeuAc, GDP-Fuc, and UDP-GlcA. Thereby, could modulate glycan biosynthesis and protein glycosylation (By similarity). Can hydrolyze extracellular dinucleoside polyphosphates, including the vasoactive adenosine polyphosphates as well (PubMed:12846830). In addition, displays an alkaline phosphodiesterase activity in vitro (PubMed:11342463). {ECO:0000250|UniProtKB:Q6DYE8, ECO:0000269|PubMed:11342463, ECO:0000269|PubMed:12846830, ECO:0000269|PubMed:29717535, ECO:0000269|PubMed:38749434, ECO:0000269|PubMed:9344668}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type II membrane protein"
+  },
+  {
+   "location": "Apical cell membrane ; Single-pass type II membrane protein"
+  },
+  {
+   "location": "Secreted"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "14183bdf4d59d82c44d978ff246b7a92c3e2511a9a86451c5bda6ffade09fccb",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "AGS-16C3F",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tubulin disrupting agent"
+       },
+       {
+        "mechanismOfAction": "Ectonucleotide pyrophosphatase/phosphodiesterase family member 3 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 344,
+  "rows": [
+   {
+    "disease": {
+     "name": "type 2 diabetes mellitus"
+    },
+    "score": 0.3416913445401132
+   },
+   {
+    "disease": {
+     "name": "adolescent idiopathic scoliosis"
+    },
+    "score": 0.3190831683351062
+   },
+   {
+    "disease": {
+     "name": "diabetes mellitus"
+    },
+    "score": 0.28441149996745757
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.17821116779689536
+   },
+   {
+    "disease": {
+     "name": "Hashimoto thyroiditis"
+    },
+    "score": 0.17678833021763574
+   },
+   {
+    "disease": {
+     "name": "metabolic syndrome"
+    },
+    "score": 0.10291960418201526
+   },
+   {
+    "disease": {
+     "name": "renal cell carcinoma"
+    },
+    "score": 0.10086419589037202
+   },
+   {
+    "disease": {
+     "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+    },
+    "score": 0.07705000810466663
+   }
+  ]
+ }
+}

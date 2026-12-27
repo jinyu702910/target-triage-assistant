@@ -1,0 +1,10 @@
+{
+ "pmid": "42480518",
+ "doi": "10.1016/j.molcel.2026.06.038",
+ "title": "Disruption of microhomology-mediated end joining in Ewing sarcoma.",
+ "abstract": "Ewing sarcoma (EwS) is a group of bone and soft-tissue cancers in children and young adults. Because EwS cells have pronounced sensitivity to radiation and chemotherapy-induced DNA damage, the oncoprotein EWS-FLI1 is likely to be involved in DNA repair. Here, we demonstrate that EWS-FLI1 causes a defect in microhomology-mediated end joining (MMEJ) repair. EWSR1 is a splicing factor that promotes the faithful splicing of the POLQ pre-mRNA, required for the expression of Polθ, a critical protein in the MMEJ pathway. Expression of EWS-FLI1 or depletion of EWSR1 causes increased POLQ exon 25 skipping, decreased Polθ expression, impaired MMEJ, and enhanced cellular sensitivity to inhibitors of the Fanconi anemia (FA), homologous recombination (HR), or non-homologous end joining (NHEJ) pathways, through the mechanism of synthetic lethality. Correction of POLQ exon 25 skipping restored Polθ expression and MMEJ activity in EwS. Inhibitors of the FA, HR, or NHEJ pathways may therefore provide a targeted therapy for EwS patients.",
+ "retrieved_at": "2026-09-13T16:54:13",
+ "url": "https://europepmc.org/article/MED/42480518",
+ "corrections": [],
+ "sha256": "3d224ea1fcaa6a91d520959a0be6ed0072a129d7f99d634c9bf1aba762e97412"
+}

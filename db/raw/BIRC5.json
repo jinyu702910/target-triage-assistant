@@ -1,0 +1,339 @@
+{
+ "id": "ENSG00000089685",
+ "approvedSymbol": "BIRC5",
+ "approvedName": "baculoviral IAP repeat containing 5",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Multitasking protein that has dual roles in promoting cell proliferation and preventing apoptosis (PubMed:20627126, PubMed:21364656, PubMed:25778398, PubMed:28218735, PubMed:9859993). Component of a chromosome passage protein complex (CPC) which is essential for chromosome alignment and segregation during mitosis and cytokinesis (PubMed:16322459). Acts as an important regulator of the localization of this complex; directs CPC movement to different locations from the inner centromere during prometaphase to midbody during cytokinesis and participates in the organization of the center spindle by associating with polymerized microtubules (PubMed:20826784). Involved in the recruitment of CPC to centromeres during early mitosis via association with histone H3 phosphorylated at 'Thr-3' (H3pT3) during mitosis (PubMed:20929775). The complex with RAN plays a role in mitotic spindle formation by serving as a physical scaffold to help deliver the RAN effector molecule TPX2 to microtubules (PubMed:18591255). May counteract a default induction of apoptosis in G2/M phase (PubMed:9859993). The acetylated form represses STAT3 transactivation of target gene promoters (PubMed:20826784). May play a role in neoplasia (PubMed:10626797). Inhibitor of CASP3 and CASP7 (PubMed:21536684). Essential for the maintenance of mitochondrial integrity and function (PubMed:25778398). Isoform 2 and isoform 3 do not appear to play vital roles in mitosis (PubMed:12773388, PubMed:16291752). Isoform 3 shows a marked reduction in its anti- apoptotic effects when compared with the displayed wild-type isoform (PubMed:10626797). {ECO:0000269|PubMed:10626797, ECO:0000269|PubMed:12773388, ECO:0000269|PubMed:16291752, ECO:0000269|PubMed:16322459, ECO:0000269|PubMed:18591255, ECO:0000269|PubMed:20627126, ECO:0000269|PubMed:20826784, ECO:0000269|PubMed:20929775, ECO:0000269|PubMed:21364656, ECO:0000269|PubMed:21536684, ECO:0000269|PubMed:25778398, ECO:0000269|PubMed:28218735, ECO:0000269|PubMed:9859993}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Chromosome, centromere"
+  },
+  {
+   "location": "Cytoplasm, cytoskeleton, spindle"
+  },
+  {
+   "location": "Chromosome, centromere, kinetochore"
+  },
+  {
+   "location": "Midbody"
+  },
+  {
+   "location": "Cytokinetic bridge"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 2,
+  "rows": [
+   {
+    "id": "14c3c640d590c3f119da33aa5f3d524cb8aa7c20ec74b7eed1182a41023445a3",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SVN53-67/M57-KLH PEPTIDE VACCINE",
+     "drugType": "Vaccine component",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Baculoviral IAP repeat-containing protein 5 vaccine antigen"
+       },
+       {
+        "mechanismOfAction": "Hemocyanin 1 vaccine antigen"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "brain glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ependymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "1640fdbe44c0c26d2e61c8ad4347c5e85d317dabdf217b836ebf40421386bc6c",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "GATAPARSEN",
+     "drugType": "Oligonucleotide",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Survivin mRNA antisense inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1000,
+  "rows": [
+   {
+    "disease": {
+     "name": "rheumatoid arthritis"
+    },
+    "score": 0.1881607970686419
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.13993384315910812
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.13813246945130495
+   },
+   {
+    "disease": {
+     "name": "glioblastoma"
+    },
+    "score": 0.13323819937598114
+   },
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.12961171670897306
+   },
+   {
+    "disease": {
+     "name": "central nervous system cancer"
+    },
+    "score": 0.12784706669696014
+   },
+   {
+    "disease": {
+     "name": "breast carcinoma"
+    },
+    "score": 0.1269274588827194
+   },
+   {
+    "disease": {
+     "name": "prostate cancer"
+    },
+    "score": 0.1261837856402653
+   }
+  ]
+ }
+}

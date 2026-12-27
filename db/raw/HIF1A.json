@@ -1,0 +1,226 @@
+{
+ "id": "ENSG00000100644",
+ "approvedSymbol": "HIF1A",
+ "approvedName": "hypoxia inducible factor 1 subunit alpha",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Functions as a master transcriptional regulator of the adaptive response to hypoxia (PubMed:11292861, PubMed:11566883, PubMed:15465032, PubMed:16973622, PubMed:17610843, PubMed:18658046, PubMed:20624928, PubMed:22009797, PubMed:30125331, PubMed:9887100). Under hypoxic conditions, activates the transcription of over 40 genes, including erythropoietin, glucose transporters, glycolytic enzymes, vascular endothelial growth factor, HILPDA, and other genes whose protein products increase oxygen delivery or facilitate metabolic adaptation to hypoxia (PubMed:11292861, PubMed:11566883, PubMed:15465032, PubMed:16973622, PubMed:17610843, PubMed:20624928, PubMed:22009797, PubMed:30125331, PubMed:9887100). Plays an essential role in embryonic vascularization, tumor angiogenesis and pathophysiology of ischemic disease (PubMed:22009797). Heterodimerizes with ARNT; heterodimer binds to core DNA sequence 5'-TACGTG-3' within the hypoxia response element (HRE) of target gene promoters (By similarity). Activation requires recruitment of transcriptional coactivators such as CREBBP and EP300 (PubMed:16543236, PubMed:9887100). Activity is enhanced by interaction with NCOA1 and/or NCOA2 (PubMed:10594042). Interaction with redox regulatory protein APEX1 seems to activate CTAD and potentiates activation by NCOA1 and CREBBP (PubMed:10202154, PubMed:10594042). Involved in the axonal distribution and transport of mitochondria in neurons during hypoxia (PubMed:19528298). {ECO:0000250|UniProtKB:Q61221, ECO:0000269|PubMed:10202154, ECO:0000269|PubMed:10594042, ECO:0000269|PubMed:11292861, ECO:0000269|PubMed:11566883, ECO:0000269|PubMed:15465032, ECO:0000269|PubMed:16543236, ECO:0000269|PubMed:16973622, ECO:0000269|PubMed:17610843, ECO:0000269|PubMed:18658046, ECO:0000269|PubMed:19528298, ECO:0000269|PubMed:20624928, ECO:0000269|PubMed:22009797, ECO:0000269|PubMed:30125331, ECO:0000269|PubMed:9887100}.",
+  "(Microbial infection) Upon infection by human coronavirus SARS-CoV-2, is required for induction of glycolysis in monocytes and the consequent pro-inflammatory state (PubMed:32697943). In monocytes, induces expression of ACE2 and cytokines such as IL1B, TNF, IL6, and interferons (PubMed:32697943). Promotes human coronavirus SARS-CoV-2 replication and monocyte inflammatory response (PubMed:32697943). ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus speckle"
+  },
+  {
+   "location": "Nuclear bodies"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 1827,
+  "rows": [
+   {
+    "disease": {
+     "name": "Enchondromatosis"
+    },
+    "score": 0.3788193510518193
+   },
+   {
+    "disease": {
+     "name": "breast ductal adenocarcinoma"
+    },
+    "score": 0.3738507045053024
+   },
+   {
+    "disease": {
+     "name": "colorectal adenocarcinoma"
+    },
+    "score": 0.37241203850775806
+   },
+   {
+    "disease": {
+     "name": "kidney neoplasm"
+    },
+    "score": 0.3720589313589502
+   },
+   {
+    "disease": {
+     "name": "brain glioblastoma"
+    },
+    "score": 0.37068859424875583
+   },
+   {
+    "disease": {
+     "name": "lymphoid neoplasm"
+    },
+    "score": 0.37050380432141355
+   },
+   {
+    "disease": {
+     "name": "carcinoma of liver and intrahepatic biliary tract"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "endometrial endometrioid adenocarcinoma"
+    },
+    "score": 0.3695798546847018
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "pmid": "42686681",
+ "doi": "10.1038/s41392-026-02932-w",
+ "title": "CDK12/13 inhibition overcomes platinum resistance by impairing RNA metabolism.",
+ "abstract": "Epithelial ovarian cancer (EOC) is a highly lethal disease characterized by a high rate of platinum (PT)-resistant recurrence. Dysregulation of transcriptional and alternative splicing (AS) has been suggested as a possible mechanism of PT resistance involving transcriptional cyclin-dependent kinases (CDKs). We report that pharmacological CDK12/CDK13 inhibition (CDK12i) synergistically enhances PT-induced cytotoxicity in a large number of PT-sensitive and PT-resistant EOC models. CDK12i effectively delayed the emergence of PT-resistant recurrences in vitro and in vivo. Acquired resistance to CDK12i enhanced PT sensitivity, revealing a therapeutically exploitable vulnerability to PT. CDK12i strongly reshapes transcriptional elongation and RNA processing, impacting multiple categories of AS, with marked enrichment of transcripts involved in the DNA damage repair (DDR) pathway. We proved that CDK12 interacts with the splicing master regulator SFPQ/p54 nrb  complex, driving its distribution in transcriptional condensates. The p54 nrb  subunit of the complex is required for the CDK12-SFPQ interaction and to ensure splicing reprogramming and CDK12i-induced cytotoxicity in all the EOC models tested. The use of CT7439, a novel clinical-grade CDK12i, which is now in phase I/II clinical trials, confirmed the therapeutic potential of CDK12i, either as monotherapy or in combination with PT. These findings emphasize that the therapeutic potential of CDK12i extends beyond DDR regulation, encompassing a critical role in RNA processing and AS. This dual impact affects EOC survival and may provide a novel, clinically relevant therapeutic strategy for hard-to-treat PT-resistant patients for whom effective treatment options remain limited.",
+ "retrieved_at": "2026-09-13T16:24:34",
+ "url": "https://europepmc.org/article/MED/42686681",
+ "corrections": [],
+ "sha256": "dbdf3d2ddb77ab61c8b82ff0f9c9f9145ad2f2a12ffa7a8d51a8c360e4451da6"
+}

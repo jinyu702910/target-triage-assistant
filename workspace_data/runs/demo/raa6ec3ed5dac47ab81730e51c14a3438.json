@@ -1,0 +1,65 @@
+{
+  "id": "raa6ec3ed5dac47ab81730e51c14a3438",
+  "project": "demo",
+  "goal": "给研发新人讲解 CLDN18.2，准备一次组内分享",
+  "created": "2026-09-13T03:23:24.555604+00:00",
+  "status": "clarifying",
+  "steps": 0,
+  "limit": 12,
+  "allow_extensions": false,
+  "mcp_grants": [],
+  "mcp_configs": {},
+  "events": [],
+  "sources": {},
+  "candidates": {},
+  "skill": "",
+  "last_answer": null,
+  "cancel_requested": false,
+  "provider": {
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-flash"
+  },
+  "scenario": "target",
+  "plan": [
+    "确认基因、变体、物种与目标癌种",
+    "解释生物学机制与成药逻辑",
+    "整理代表药物、试验人群与主要终点",
+    "核对数值、单位、置信区间与原始出处",
+    "形成新人简报和待核验清单"
+  ],
+  "plan_version": 1,
+  "plan_history": [],
+  "review": null,
+  "target": "",
+  "routes_snapshot": {},
+  "requirements": {
+    "version": 2,
+    "confirmed": false,
+    "fields": {
+      "purpose": "给研发新人讲解 CLDN18.2，用于组内学习分享",
+      "scope": "CLDN18.2，胃癌",
+      "sources": "待确认",
+      "deliverable": "待确认",
+      "acceptance": "待确认",
+      "unknowns": "待确认"
+    },
+    "round": 0,
+    "history": [
+      {
+        "version": 1,
+        "fields": {
+          "purpose": "",
+          "scope": "",
+          "sources": "",
+          "deliverable": "",
+          "acceptance": "",
+          "unknowns": ""
+        },
+        "confirmed": false,
+        "time": "2026-09-13T03:23:24.571136+00:00"
+      }
+    ],
+    "suggestions": null,
+    "started": "2026-09-13T03:23:24.555604+00:00"
+  }
+}

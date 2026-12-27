@@ -1,0 +1,213 @@
+{
+ "id": "ENSG00000104814",
+ "approvedSymbol": "MAP4K1",
+ "approvedName": "mitogen-activated protein kinase kinase kinase kinase 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Serine/threonine-protein kinase, which plays a role in the response to environmental stress (PubMed:24362026). Appears to act upstream of the JUN N-terminal pathway (PubMed:8824585). Activator of the Hippo signaling pathway which plays a pivotal role in organ size control and tumor suppression by restricting proliferation and promoting apoptosis. MAP4Ks act in parallel to and are partially redundant with STK3/MST2 and STK4/MST2 in the phosphorylation and activation of LATS1/2, and establish MAP4Ks as components of the expanded Hippo pathway (PubMed:26437443). May play a role in hematopoietic lineage decisions and growth regulation (PubMed:24362026, PubMed:8824585). Together with CLNK, it enhances CD3-triggered activation of T-cells and subsequent IL2 production (By similarity). {ECO:0000250|UniProtKB:P70218, ECO:0000269|PubMed:24362026, ECO:0000269|PubMed:26437443, ECO:0000269|PubMed:8824585}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Plasma membrane"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 269,
+  "rows": [
+   {
+    "disease": {
+     "name": "response to xenobiotic stimulus"
+    },
+    "score": 0.2196872050727644
+   },
+   {
+    "disease": {
+     "name": "poisoning"
+    },
+    "score": 0.2196872050727644
+   },
+   {
+    "disease": {
+     "name": "injury"
+    },
+    "score": 0.14124953856525818
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.10636191322183548
+   },
+   {
+    "disease": {
+     "name": "acute myeloid leukemia"
+    },
+    "score": 0.08855528929472435
+   },
+   {
+    "disease": {
+     "name": "systemic lupus erythematosus"
+    },
+    "score": 0.08705929908258651
+   },
+   {
+    "disease": {
+     "name": "melanoma"
+    },
+    "score": 0.0789496653485783
+   },
+   {
+    "disease": {
+     "name": "glioma"
+    },
+    "score": 0.07653943921553337
+   }
+  ]
+ }
+}

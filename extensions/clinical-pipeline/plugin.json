@@ -1,0 +1,8 @@
+{
+  "schema": "research-workspace.plugin.v1",
+  "id": "clinical-pipeline",
+  "name": "药物临床管线",
+  "description": "示例场景包：整理药物、适应症、线次、研究阶段与终点。",
+  "version": "1.0.0",
+  "fields": ["药物与适应症", "治疗线次", "试验与阶段", "样本量", "终点与区间", "来源日期", "缺失与待核验事项"]
+}

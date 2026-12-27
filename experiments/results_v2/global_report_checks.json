@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "global report artifact only",
+  "source_hashes_checked": 49,
+  "native_mathml_formulas": 9,
+  "checks": [
+    "all TOC anchors resolve",
+    "all images render",
+    "global result denominators retained",
+    "code expansion and collapse",
+    "lightbox and Escape",
+    "desktop/mobile layout"
+  ],
+  "javascript_errors": []
+}

@@ -1,0 +1,29 @@
+.search-composer{background:white;border:1px solid #dfe5ed;border-radius:8px;padding:20px;margin-top:22px;box-shadow:none}
+.search-composer>label{font-size:11px;color:#7d8795}
+.search-composer textarea{display:block;width:100%;border:0;resize:vertical;font:15px/1.8 "Segoe UI","Microsoft YaHei",sans-serif;color:#35475c;outline:none;padding:12px 0;background:white}
+.search-options{display:flex;gap:10px;align-items:center;border-top:1px solid #edf1f5;padding-top:13px;flex-wrap:wrap}
+.search-options select,.search-options>input{font-size:11px;padding:7px;border:1px solid #dfe6ef;border-radius:5px;background:white;color:#596a7f}
+.search-options>input{width:105px}
+.search-options label{font-size:11px;color:#7c8795}
+.search-options button{margin-left:auto;font-size:12px;padding:8px 20px}
+.search-suggestions{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.search-suggestions button{font-size:11px;background:white;border-radius:7px;border-color:#dfe6ef;color:#5d7088;padding:6px 12px}
+.search-empty{padding:50px 20px;text-align:center;color:#8794a5}
+.search-empty>span{font-size:55px;font-weight:200;color:#aeb8c5}
+.search-empty h3{font-size:17px;font-weight:500}
+.search-empty p{font-size:12px;color:#969faa}
+.result-count,.search-result-bar{font-size:12px;color:#728196}
+.search-result-bar{display:flex;align-items:center;justify-content:space-between;margin:20px 0}
+.search-result-bar button{font-size:11px}
+.search-query-info{font-size:11px;color:#7d8a9a;margin-bottom:20px}
+.paper-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.paper-actions button,.paper-actions a{font-size:11px;padding:6px 12px;color:#2f6fae;border:1px solid #dfe6ef;border-radius:6px;background:white;text-decoration:none}
+.abstract-preview{font-size:12px;line-height:1.9;color:#6f7f92}
+#paper-reader{max-width:880px;padding:30px}
+#paper-reader h2{font-size:23px;line-height:1.6;margin:22px 0 12px}
+.reader-toolbar{display:flex;justify-content:space-between;align-items:center}
+.reader-toolbar button{font-size:11px}
+.reader-abstract{font-size:14px;line-height:2.1;white-space:pre-wrap;color:#435870}
+.review-label input{width:100%;margin-top:8px;padding:10px;border:1px solid #dce5ef;border-radius:6px;font:inherit}
+.search-options :disabled{opacity:.4}
+@media(max-width:700px){.search-options button{margin-left:0}.search-options{gap:8px}.search-composer{padding:15px}.search-options select{max-width:100%}#paper-reader{padding:20px}#paper-reader h2{font-size:18px}}

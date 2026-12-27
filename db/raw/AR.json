@@ -1,0 +1,3954 @@
+{
+ "id": "ENSG00000169083",
+ "approvedSymbol": "AR",
+ "approvedName": "androgen receptor",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Steroid hormone receptors are ligand-activated transcription factors that regulate eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues (PubMed:19022849). Transcription factor activity is modulated by bound coactivator and corepressor proteins like ZBTB7A that recruits NCOR1 and NCOR2 to the androgen response elements/ARE on target genes, negatively regulating androgen receptor signaling and androgen-induced cell proliferation (PubMed:20812024). Transcription activation is also down-regulated by NR0B2. Activated, but not phosphorylated, by HIPK3 and ZIPK/DAPK3. {ECO:0000269|PubMed:14664718, ECO:0000269|PubMed:15563469, ECO:0000269|PubMed:17591767, ECO:0000269|PubMed:17911242, ECO:0000269|PubMed:18084323, ECO:0000269|PubMed:19022849, ECO:0000269|PubMed:19345326, ECO:0000269|PubMed:20812024, ECO:0000269|PubMed:20980437, ECO:0000269|PubMed:25091737}.",
+  "[Isoform 3]: Lacks the C-terminal ligand-binding domain and therefore constitutively regulates the transcription of a specific set of canonical AR-target genes, including PSA/KLK3 and TMPRSS2, independently of steroid hormones (PubMed:19244107, PubMed:25008967). However, some genes are differentially regulated by full-length AR (isoform 1) and isoform 3. Isoform 3-specific target genes may be regulated independently of FOXA1 expression (PubMed:25008967). .",
+  "[Isoform 4]: Lacks the C-terminal ligand-binding domain and may therefore constitutively activate the transcription of a specific set of genes independently of steroid hormones. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 40,
+  "rows": [
+   {
+    "id": "068548f25dad3993cb6f219b088bb820014a88119542b288314267c7d8900261",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "OXANDROLONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "alcoholic hepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Weight loss"
+      }
+     },
+     {
+      "disease": {
+       "name": "decubitus ulcer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lower extremity fracture"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "wound healing"
+      }
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Klinefelter syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anemia (phenotype)"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypoplastic left heart syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Fanconi anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Growth delay"
+      }
+     },
+     {
+      "disease": {
+       "name": "facioscapulohumeral muscular dystrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "spinal cord injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "rotator cuff syndrome"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "1734c5a1124447fc7fc4f0a86bb12306817e359bdcb8f931bd743eca66d4f127",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CR 1447",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       },
+       {
+        "mechanismOfAction": "Estrogen receptor beta agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "1b2b30af1320c3767b8e8889ab3d1924f9f12fe671c3a6b3c16131105d5600a6",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "GSK2849466",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "heart failure"
+      }
+     }
+    ]
+   },
+   {
+    "id": "20ac7334e481e22196a05323cd33f767717f0ad8c5b5c60c3c90303c118e6711",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "NANDROLONE DECANOATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "aplastic anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "hip fracture"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcopenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "idiopathic pulmonary fibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Weight loss"
+      }
+     },
+     {
+      "disease": {
+       "name": "Skeletal muscle atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "muscle atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "muscular atrophy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malnutrition"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "burn"
+      }
+     }
+    ]
+   },
+   {
+    "id": "236811e12619212315d9ab3d379eb065cb5900d6e91cfab6f532a458d6eb4b05",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TESTOSTERONE UNDECANOATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "orchitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "Klinefelter syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gender identity disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "respiratory failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Leydig cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Gonadotropin deficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "body weight"
+      }
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatotic liver disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatohepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "spinal cord injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "Fatigue"
+      }
+     },
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sarcopenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "cirrhosis of liver"
+      }
+     },
+     {
+      "disease": {
+       "name": "Delayed puberty"
+      }
+     },
+     {
+      "disease": {
+       "name": "Delayed puberty"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2e70ed1bc62d14a38ccabd98fe7079e6e006ad998376db8d37a486cc971f85a1",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "GLPG0492",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Cachexia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "325b3330951922f2bd4c75732200a3f6ed357e3ef707b642d732a34ddeb4fb33",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "HE3235",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "357e1d33ac16c49a41f03d51c65740a0844d2c834c5e1d07358eac77f067c294",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "VK5211",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hip fracture"
+      }
+     },
+     {
+      "disease": {
+       "name": "musculoskeletal system disorder"
+      }
+     }
+    ]
+   },
+   {
+    "id": "38b04b5fe17ad60f8b482a930772e39e38f7f9366b8298d6e44271a4d13531a0",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "GALETERONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Cytochrome P450 17A1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4b7cbc4ba4210b739dbbfdde46c9fa1b3ec0c9c3e6845d5f2c3e7dac5f74e628",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "LGD-2941",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "51a59d244bead07948625205a0e11a4b5450aecc236a06518b601309ad087e4f",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SEVITERONEL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Cytochrome P450 17A1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "51f72bb90cd5738ce65f5088ed43517d452788ab1156ed398f903d571e3cda0f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "BICALUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lower urinary tract symptom"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "precocious puberty"
+      }
+     },
+     {
+      "disease": {
+       "name": "familial male-limited precocious puberty"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "salivary duct carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatotic liver disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatohepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "581395c0bf8bc2c5b6a522a55fe6d61e345f80684fc103047aeae19e7d09cf7e",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TESTOSTERONE CYPIONATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "orchitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rotator cuff syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "anorexia nervosa"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic back pain"
+      }
+     },
+     {
+      "disease": {
+       "name": "Stress urinary incontinence"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "667929c4814fd3dc69f5388ae0b616268b5260c12d13e439391c14aafa5cfafc",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "DIMETHYLCURCUMIN",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia"
+      }
+     },
+     {
+      "disease": {
+       "name": "stage 5 chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "thrombotic disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6ba0bfb2ef89cda3e548b2c9b809545dc0b241d96a8d47aa46659af033aa52b4",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "STANOZOLOL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hereditary angioedema"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6d7d8057e3193021efc07e65e850115f4982dcad869b75a00ef032036dff2d13",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "OXYMETHOLONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "aplastic anemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6f09bd0b809bcfc463e15b3340b759b4e316b1dc6c63ff45cfb2194029b2a974",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "TESTOSTERONE PROPIONATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6f25389098f4a15d8fe6968244397ddcc7f69f8a4b5bc4e125e307aa9d3b59b1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TESTOSTERONE ENANTHATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "orchitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Urinary incontinence"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic obstructive pulmonary disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "motor neuron disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Kennedy disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Weight loss"
+      }
+     },
+     {
+      "disease": {
+       "name": "HIV infectious disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "spinal cord injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Delayed puberty"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7739f64d644297ac9536d52a0176fe8f3395231ed8b1176fd3425925c30ac192",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CLASCOTERONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "androgenetic alopecia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "83a8c4416bb75ba4a31a6e71a0f502ac25d9ab0956c8fcb8a0d4337cf573d25e",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "CYPROTERONE ACETATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Glucocorticoid receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Progesterone receptor agonist"
+       },
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hot flashes"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hirsutism"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "benign prostatic hyperplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Impaired glucose tolerance"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraphilic disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraphilic disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "periodontal disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "gingivitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "86422ca14fd0afa04b43d58aaaae698d34f00586fc406a9c8e70cf400c64cc42",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "ENOBOSARM",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "muscle atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "muscular atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "muscle atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Skeletal muscle atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Stress urinary incontinence"
+      }
+     },
+     {
+      "disease": {
+       "name": "obesity disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Overweight"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "8d053804dc551b72c94df6febc20600fe9077b4a834a6b1489ef49bf85240961",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "NILUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "9531f0ec962a5c91372a076d29012d9c5d5e91b3e9cfd344d41496eb4c7bc110",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "METHYLTESTOSTERONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "orchitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hypertension"
+      }
+     }
+    ]
+   },
+   {
+    "id": "95ea66dddb9118f072841ce3afb9d3244f067b14e16a563dfb0e0b9bab83da26",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DANAZOL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       },
+       {
+        "mechanismOfAction": "Progesterone receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast fibrocystic disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Menorrhagia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast fibrocystic disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "thrombotic thrombocytopenic purpura"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "autoimmune thrombocytopenic purpura"
+      }
+     },
+     {
+      "disease": {
+       "name": "anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic macular edema"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary fibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hepatic fibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "aplastic anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "dyskeratosis congenita"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Fanconi anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary fibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "idiopathic pulmonary fibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Bone marrow hypocellularity"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "98ce55c763c867ef768c038bca56089a12a7ee4b05c3cc31289373ce6d80be4f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "FLUOXYMESTERONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "orchitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9f131e57ab7bf893d1da904eccd1c8436c2e8268e040688063f2201c18f3e6c9",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DAROLUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "salivary gland cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian granulosa tumour"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian granulosa cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "a1317ef3319d8e4f96c3e8bf77f85f6e5f31c3dd4b5f6b2675ab51128d3197a1",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AZD3514",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "a59db29d80b2ffc94c98d2e3fcb57c08a574e1d52af96910757e97013b4eed96",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TESTOSTERONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "orchitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Klinefelter syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "physiological sexual disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "erectile dysfunction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mood disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Insulin resistance"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Fatigue"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hip fracture"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Klinefelter syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "premature menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Premature ovarian insufficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Osteopenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "spinal cord injury"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "wound healing"
+      }
+     },
+     {
+      "disease": {
+       "name": "Growth delay"
+      }
+     },
+     {
+      "disease": {
+       "name": "myocardial infarction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Muscle weakness"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "HIV infectious disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "AIDS"
+      }
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sarcopenia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Abdominal obesity"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "Chronic pain"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "heart failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "Anxiety"
+      }
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "anorexia nervosa"
+      }
+     },
+     {
+      "disease": {
+       "name": "eating disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Azoospermia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "testicular cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Keratoconjunctivitis sicca"
+      }
+     },
+     {
+      "disease": {
+       "name": "dry eye syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "stage 5 chronic kidney disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "male fertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Peyronie disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Renal insufficiency"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney failure"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Facioscapulohumeral dystrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Priapism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypopituitarism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "obstructive sleep apnea syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "major depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "Delayed puberty"
+      }
+     },
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypertensive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "heart disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Stress urinary incontinence"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatotic liver disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Headache"
+      }
+     }
+    ]
+   },
+   {
+    "id": "a740c7ca9e0d3ba0135f6f811832e39a6c48f24132f00cd5fa25f3e9650a7d15",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "FLUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "congenital adrenal hyperplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metabolic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "b016d8624a2a441f2298a91d750c3284758cdb8ee3c38f03e718b2df85ad3e25",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "REZVILUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary duct carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b178b8e3bb88520e92d5a8d1931c9b6f070405ae594f03a578d20cf1dab9cded",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ABIRATERONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       },
+       {
+        "mechanismOfAction": "Cytochrome P450 17A1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Steroid 5-alpha-reductase inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary tract obstruction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bone fracture"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b36baf2727ef32a897836847e42ce00959e61c6491d04c413da9da45d6ae6869",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ETHYLESTRENOL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "b38e6719703ffa490558fab03c965a282699fbb509d18762ecc6ea7e7b982652",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "GSK2881078",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "chronic obstructive pulmonary disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Muscle weakness"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c9acb58b23777e6ea5b9674cca41b9218a61dbde625ad93997c82d82df207c01",
+    "maxClinicalStage": "UNKNOWN",
+    "drug": {
+     "name": "METHANDROSTENOLONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c9f23da288f93c19c2c24e0a31df0ba8373a8ebf1cfb3059fed78d2e51bb3026",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "LY2452473",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "erectile dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "benign prostatic hyperplasia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "da539e6153df92ab9a077b167db2cf626e29cfaf5b5c41f8d889a0ea117673d7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "APALUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progression free survival"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "da638dce4b2ff5fc576d21684019d70495eb99037ce2046d55d444b07353ad0d",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "PRUXELUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e0f67a7c3b98b6101c7901fd7d7dc9968c00df14db5dfefdb51b21cb91a737c2",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "APC-100",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e1387958c99dcc370053d0f355bab889fa22bdddde25ea5c02fb2fab320c03e4",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "MK-0773",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcopenia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ed0b2b3633bd6b885909810d65473db7a9e92fe2f962d72d5c443d88f8e41686",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ENZALUTAMIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Androgen Receptor antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bone metastasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "salivary gland cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progesterone-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian granulosa cell tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary tract obstruction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bone fracture"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 2938,
+  "rows": [
+   {
+    "disease": {
+     "name": "androgen insensitivity syndrome"
+    },
+    "score": 0.844554379006743
+   },
+   {
+    "disease": {
+     "name": "partial androgen insensitivity syndrome"
+    },
+    "score": 0.8190056905875258
+   },
+   {
+    "disease": {
+     "name": "prostate cancer"
+    },
+    "score": 0.8026045909519542
+   },
+   {
+    "disease": {
+     "name": "Kennedy disease"
+    },
+    "score": 0.7424409439078037
+   },
+   {
+    "disease": {
+     "name": "prostate carcinoma"
+    },
+    "score": 0.7355895026336221
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.6805485186913741
+   },
+   {
+    "disease": {
+     "name": "hypogonadism"
+    },
+    "score": 0.6795004620905458
+   },
+   {
+    "disease": {
+     "name": "prostate adenocarcinoma"
+    },
+    "score": 0.6685375488342614
+   }
+  ]
+ }
+}

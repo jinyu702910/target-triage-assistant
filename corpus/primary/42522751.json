@@ -1,0 +1,10 @@
+{
+ "pmid": "42522751",
+ "doi": "10.1111/gtc.70140",
+ "title": "Combined Inhibition of Wee1 and Checkpoint Kinases Synergistically Provokes S-Phase Progression and Mitotic Entry, and Promotes Cell Death Under Heat Stress.",
+ "abstract": "Hyperthermia, induced by heat stress (HS), inhibits cancer cell proliferation and induces cell death. We have previously demonstrated that the inhibition of checkpoint kinase 1/2 (Chk1/2) abrogated G2/M arrest and promoted cell death under HS conditions. Here, we investigated whether Wee1 inhibition promoted mitotic entry and cell death in cells exposed to HS in combination with a Chk1/2 inhibitor. MK-1775, a selective Wee1 inhibitor, promoted HS-induced loss of cell viability and increased the SubG1 population in HeLa S3 cells, accompanied by enhanced recovery of EdU incorporation and reduced G2-phase accumulation following HS. Either MK-1775 or AZD-7762, a Chk1/2 inhibitor, alone counteracted HS-induced suppression of EdU incorporation and G2 arrest, whereas their combination further promoted EdU incorporation, mitotic entry, and loss of cell viability under HS. These findings suggest that Wee1 and Chk1/2 cooperatively regulate both S-phase progression and mitotic entry under HS, thereby contributing to cell survival. Moreover, the combination of MK-1775 and AZD-7762 abrogated G2 arrest and enhanced HS-induced cell death in MG-63 and HSC-3 cells. These findings indicate that simultaneous inhibition of Wee1 and Chk1/2 could be a promising strategy for augmenting the therapeutic efficacy of hyperthermia.",
+ "retrieved_at": "2026-09-13T17:06:47",
+ "url": "https://europepmc.org/article/MED/42522751",
+ "corrections": [],
+ "sha256": "6b2ba2c84544ae9c05a188bc19328d3737a88a28b1977c23c3c2c8f2be7f72a6"
+}

@@ -1,0 +1,246 @@
+{
+ "id": "ENSG00000147257",
+ "approvedSymbol": "GPC3",
+ "approvedName": "glypican 3",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Cell surface proteoglycan (PubMed:14610063). Negatively regulates the hedgehog signaling pathway when attached via the GPI- anchor to the cell surface by competing with the hedgehog receptor PTC1 for binding to hedgehog proteins (By similarity). Binding to the hedgehog protein SHH triggers internalization of the complex by endocytosis and its subsequent lysosomal degradation (By similarity). Positively regulates the canonical Wnt signaling pathway by binding to the Wnt receptor Frizzled and stimulating the binding of the Frizzled receptor to Wnt ligands (PubMed:16227623, PubMed:24496449). Positively regulates the non-canonical Wnt signaling pathway (By similarity). Binds to CD81 which decreases the availability of free CD81 for binding to the transcriptional repressor HHEX, resulting in nuclear translocation of HHEX and transcriptional repression (By similarity). Inhibits the dipeptidyl peptidase activity of DPP4 (PubMed:17549790). Plays a role in limb patterning and skeletal development by controlling the cellular response to BMP4 (By similarity). Modulates the effects of growth factors BMP2, BMP7 and FGF7 on renal branching morphogenesis (By similarity). Required for coronary vascular development (By similarity). Plays a role in regulating cell movements during gastrulation (By similarity). {ECO:0000250|UniProtKB:Q6V9Y8, ECO:0000250|UniProtKB:Q8CFZ4, ECO:0000269|PubMed:14610063, ECO:0000269|PubMed:16227623, ECO:0000269|PubMed:17549790, ECO:0000269|PubMed:24496449}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Lipid-anchor, GPI-anchor ; Extracellular side"
+  },
+  {
+   "location": "Plasma membrane"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 1,
+  "rows": [
+   {
+    "id": "a8e2fd93842422ecb1761fab65c0c7fc4845c134086c1d840eac03fc057338e1",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CODRITUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Glypican-3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1923,
+  "rows": [
+   {
+    "disease": {
+     "name": "Simpson-Golabi-Behmel syndrome type 1"
+    },
+    "score": 0.7673485679399364
+   },
+   {
+    "disease": {
+     "name": "Simpson-Golabi-Behmel syndrome"
+    },
+    "score": 0.7400653271008071
+   },
+   {
+    "disease": {
+     "name": "Wilms tumor 1"
+    },
+    "score": 0.7173375804646523
+   },
+   {
+    "disease": {
+     "name": "COVID-19"
+    },
+    "score": 0.5421261660772376
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.4950931281276598
+   },
+   {
+    "disease": {
+     "name": "dengue disease"
+    },
+    "score": 0.4619748183558772
+   },
+   {
+    "disease": {
+     "name": "thyroid gland papillary carcinoma"
+    },
+    "score": 0.3750261147703895
+   },
+   {
+    "disease": {
+     "name": "pancreatic ductal adenocarcinoma"
+    },
+    "score": 0.3720713362106304
+   }
+  ]
+ }
+}

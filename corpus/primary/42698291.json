@@ -1,0 +1,10 @@
+{
+ "pmid": "42698291",
+ "doi": "10.1111/cas.70516",
+ "title": "Triggering SORL1 Expression Restricts ccRCC Progression by Inducing Ubiquitination-Mediated c-Myc Degradation.",
+ "abstract": "Clear cell renal cell carcinoma (ccRCC) represents one of the most prevalent malignancies worldwide, characterized by high incidence and mortality rates. It is characterized by mitochondrial dysfunction with enhanced Warburg effect. In this study, we identify the sortilin-related receptor 1 (SORL1) as a regulator of ccRCC progression and a potential molecular target for oxidative phosphorylation inhibition. The present evidence demonstrates that SORL1 promotes the ubiquitin-mediated degradation of C-MYC via TRIM22, which is associated with the downregulation of ACO2 and IDH2 and a consequent suppression of oxidative phosphorylation capacity. Molecular investigations further indicated that Cefoperazone could bind to SORL1 and increase its protein level, exerting the SORL1-triggering function. Targeting delivery Cefoperazone exhibits unexpected anti-tumor performances in ccRCC. Collectively, our findings establish SORL1 as a tumor suppressor in ccRCC and highlight its potential as a therapeutic target in advancing ccRCC clinical treatment strategies.",
+ "retrieved_at": "2026-09-13T16:45:36",
+ "url": "https://europepmc.org/article/MED/42698291",
+ "corrections": [],
+ "sha256": "b75d683a7e20816aaef58fad1970446bcd5d8d5b73de49f620466c6c740aaede"
+}

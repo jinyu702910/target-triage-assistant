@@ -1,0 +1,651 @@
+{
+  "corpus_stats": [
+    [
+      "KRAS G12C",
+      11,
+      25,
+      891,
+      "198.52"
+    ],
+    [
+      "SHP2（PTPN11）",
+      21,
+      37,
+      1531,
+      "203.86"
+    ],
+    [
+      "CLDN18.2",
+      14,
+      23,
+      1171,
+      "245.48"
+    ]
+  ],
+  "tokenization": [
+    {
+      "text": "格索雷塞的ORR是多少",
+      "tokens": [
+        "orr",
+        "格",
+        "索",
+        "雷",
+        "塞",
+        "的",
+        "是",
+        "多",
+        "少",
+        "格索",
+        "索雷",
+        "雷塞",
+        "塞的",
+        "的是",
+        "是多",
+        "多少"
+      ]
+    },
+    {
+      "text": "KRAS G12C作用于RAF-MEK-ERK通路",
+      "tokens": [
+        "kras",
+        "g12c",
+        "raf-mek-erk",
+        "作",
+        "用",
+        "于",
+        "通",
+        "路",
+        "作用",
+        "用于",
+        "于通",
+        "通路"
+      ]
+    },
+    {
+      "text": "SPOTLIGHT的PFS和半衰期是多少",
+      "tokens": [
+        "spotlight",
+        "pfs",
+        "的",
+        "和",
+        "半",
+        "衰",
+        "期",
+        "是",
+        "多",
+        "少",
+        "的和",
+        "和半",
+        "半衰",
+        "衰期",
+        "期是",
+        "是多",
+        "多少"
+      ]
+    }
+  ],
+  "retrieval_example": {
+    "query": "格索雷塞的ORR是多少",
+    "hits": [
+      {
+        "eid": "E7",
+        "level": "L1",
+        "kind": "文献",
+        "title": "Li Z, et al. Lancet Respir Med 2024 (NCT05383898)",
+        "ref": "Lancet Respir Med 2024. DOI:10.1016/S2213-2600(24)00110-3；正大天晴-益方生物授权协议公告（2023-08）",
+        "sections": [
+          "代表药物",
+          "差异化"
+        ],
+        "text": "格索雷塞（安方宁，益方→正大天晴）于2024年11月获NMPA批准",
+        "score": 11.411,
+        "hybrid": 1.25
+      },
+      {
+        "eid": "E2",
+        "level": "L5",
+        "kind": "企业公告",
+        "title": "益方生物格索雷塞获批公告 2024-11",
+        "ref": "益方生物《关于格索雷塞片获批上市的公告》，2024-11",
+        "sections": [
+          "流行病学"
+        ],
+        "text": "KRAS突变见于约25-30%肺腺癌",
+        "score": 9.563,
+        "hybrid": 0.888
+      },
+      {
+        "eid": "E3",
+        "level": "L1",
+        "kind": "文献",
+        "title": "Canon J, et al. Nature 2019",
+        "ref": "Nature 2019;575:217-223. DOI:10.1038/s41586-019-1694-1",
+        "sections": [
+          "生物学功能"
+        ],
+        "text": "KRAS是RAF-MEK-ERK信号通路上游的分子开关（小GTP酶），是人类肿瘤中突变频率最高的癌基因之一",
+        "score": 5.726,
+        "hybrid": 0.752
+      },
+      {
+        "eid": "E9",
+        "level": "L1",
+        "kind": "文献",
+        "title": "de Langen AJ, et al. Lancet 2023 (CodeBreaK 200)",
+        "ref": "Lancet 2023;401:733-746. DOI:10.1016/S0140-6736(23)00221-0；FDA ODAC会议（2023-10）",
+        "sections": [
+          "失败风险"
+        ],
+        "text": "确证性III期CodeBreaK 200中，sotorasib对比多西他赛mPFS仅5.6对4.3个月，OS无显著差异",
+        "score": 5.179,
+        "hybrid": 0.704
+      },
+      {
+        "eid": "E11",
+        "level": "L1",
+        "kind": "文献",
+        "title": "Glecirasib+sitneprotafib一线联合 2025",
+        "ref": "Lancet Respir Med 2025；NCT05288205；港交所招股书行业概览 2026-05",
+        "sections": [
+          "差异化"
+        ],
+        "text": "G12C与SHP2抑制剂的全口服联合方案一线ORR约71%，路径已被验证",
+        "score": 3.389,
+        "hybrid": 0.547
+      }
+    ]
+  },
+  "card_trace": [
+    {
+      "section": "② 生物学功能",
+      "hits": [
+        [
+          "E1",
+          21.143
+        ]
+      ]
+    },
+    {
+      "section": "③ 肿瘤表达与流行病学",
+      "hits": [
+        [
+          "E14",
+          17.183
+        ],
+        [
+          "E2",
+          1.204
+        ],
+        [
+          "E3",
+          1.395
+        ]
+      ]
+    },
+    {
+      "section": "④ 成药逻辑",
+      "hits": [
+        [
+          "E6",
+          9.354
+        ]
+      ]
+    },
+    {
+      "section": "⑤ 代表药物与关键数据",
+      "hits": [
+        [
+          "E3",
+          17.603
+        ],
+        [
+          "E11",
+          9.763
+        ],
+        [
+          "E4",
+          3.722
+        ],
+        [
+          "E5",
+          3.715
+        ],
+        [
+          "E10",
+          3.222
+        ],
+        [
+          "E9",
+          1.809
+        ]
+      ]
+    },
+    {
+      "section": "⑥ 临床进展与失败风险",
+      "hits": [
+        [
+          "E7",
+          37.654
+        ],
+        [
+          "E6",
+          12.088
+        ],
+        [
+          "E11",
+          7.644
+        ]
+      ]
+    },
+    {
+      "section": "⑦ 差异化立项建议",
+      "hits": [
+        [
+          "E8",
+          25.019
+        ],
+        [
+          "E12",
+          16.864
+        ],
+        [
+          "E13",
+          6.268
+        ]
+      ]
+    }
+  ],
+  "card_audit": {
+    "ok": true,
+    "sections": [
+      {
+        "ok": true,
+        "citation_count": 1,
+        "matched_claim_count": 1,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      },
+      {
+        "ok": true,
+        "citation_count": 3,
+        "matched_claim_count": 3,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      },
+      {
+        "ok": true,
+        "citation_count": 1,
+        "matched_claim_count": 1,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      },
+      {
+        "ok": true,
+        "citation_count": 6,
+        "matched_claim_count": 6,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      },
+      {
+        "ok": true,
+        "citation_count": 3,
+        "matched_claim_count": 3,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      },
+      {
+        "ok": true,
+        "citation_count": 3,
+        "matched_claim_count": 3,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      }
+    ],
+    "missing_refs": [],
+    "external_factual_accuracy": null,
+    "external_review_status": "pending"
+  },
+  "qa_examples": [
+    {
+      "question": "SPOTLIGHT的样本量是多少",
+      "mode": "quantitative",
+      "q": "SPOTLIGHT的样本量是多少",
+      "a": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750） [E4]。",
+      "refs": [
+        "E4"
+      ],
+      "numeric_records": [
+        {
+          "eid": "E4",
+          "claim_index": 0,
+          "metric": "sample_size",
+          "value": 565.0,
+          "comparator": null,
+          "unit": "人",
+          "qualifier": "",
+          "quote": "565例",
+          "start": 14,
+          "end": 18,
+          "context": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750）",
+          "title": "Shitara K, et al. Lancet 2023（SPOTLIGHT，NCT03504397）",
+          "ref": "Lancet 2023;401:1655-1668. DOI:10.1016/S0140-6736(23)00620-7",
+          "source_verification": "primary_abstract_available; independent_review_pending",
+          "population": null,
+          "line_of_therapy": null,
+          "ci95": null,
+          "ci_status": "not_extracted",
+          "interpretation": "语料摘编数值；人群与组别以完整上下文为准；不可跨试验直接排名"
+        }
+      ],
+      "criteria": {
+        "entities": [
+          [
+            "SPOTLIGHT"
+          ]
+        ],
+        "scope": [],
+        "metrics": [
+          "sample_size"
+        ]
+      },
+      "assessments": [
+        {
+          "eid": "E1",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E2",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E3",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E4",
+          "assessment": "support",
+          "entity_match": true,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E5",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E6",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E7",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E8",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E9",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E10",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E11",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E12",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E13",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E14",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        }
+      ],
+      "missing": [],
+      "verification": {
+        "ok": true,
+        "citation_count": 1,
+        "matched_claim_count": 1,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      }
+    },
+    {
+      "question": "SPOTLIGHT的PFS和半衰期是多少",
+      "mode": "partial",
+      "q": "SPOTLIGHT的PFS和半衰期是多少",
+      "a": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750） [E4]。",
+      "refs": [
+        "E4"
+      ],
+      "numeric_records": [
+        {
+          "eid": "E4",
+          "claim_index": 0,
+          "metric": "pfs",
+          "value": 10.6,
+          "comparator": 8.7,
+          "unit": "月",
+          "qualifier": "",
+          "quote": "mPFS 10.6对8.7个月",
+          "start": 56,
+          "end": 71,
+          "context": "III期SPOTLIGHT（565例）：zolbetuximab+mFOLFOX6对比安慰剂+mFOLFOX6，mPFS 10.6对8.7个月（HR 0.751），mOS 18.2对15.5个月（HR 0.750）",
+          "title": "Shitara K, et al. Lancet 2023（SPOTLIGHT，NCT03504397）",
+          "ref": "Lancet 2023;401:1655-1668. DOI:10.1016/S0140-6736(23)00620-7",
+          "source_verification": "primary_abstract_available; independent_review_pending",
+          "population": null,
+          "line_of_therapy": null,
+          "ci95": null,
+          "ci_status": "not_extracted",
+          "interpretation": "语料摘编数值；人群与组别以完整上下文为准；不可跨试验直接排名",
+          "descriptive_difference": 1.9,
+          "difference_note": "同一句所报中位数之差，不是HR、不代表显著性或因果效应"
+        }
+      ],
+      "criteria": {
+        "entities": [
+          [
+            "SPOTLIGHT"
+          ]
+        ],
+        "scope": [],
+        "metrics": [
+          "pfs",
+          "half_life"
+        ]
+      },
+      "assessments": [
+        {
+          "eid": "E1",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E2",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E3",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E4",
+          "assessment": "support",
+          "entity_match": true,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E5",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E6",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E7",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E8",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E9",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E10",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E11",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E12",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E13",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        },
+        {
+          "eid": "E14",
+          "assessment": "insufficient_information",
+          "entity_match": false,
+          "scope_match": true,
+          "method": "explicit_alias_rules_not_semantic_entailment"
+        }
+      ],
+      "missing": [
+        "half_life"
+      ],
+      "verification": {
+        "ok": true,
+        "citation_count": 1,
+        "matched_claim_count": 1,
+        "unknown_refs": [],
+        "residual": "",
+        "scope": "internal_corpus_fidelity_only"
+      }
+    },
+    {
+      "question": "佐妥昔单抗治疗肺癌的数据",
+      "mode": "insufficient",
+      "q": "佐妥昔单抗治疗肺癌的数据",
+      "a": "证据不足，待验证。未找到同时覆盖所指定实体、人群或治疗范围的证据；请补充相应原始研究。",
+      "refs": [],
+      "criteria": {
+        "entities": [
+          [
+            "zolbetuximab",
+            "佐妥昔单抗",
+            "佐妥昔"
+          ]
+        ],
+        "scope": [
+          [
+            "肺癌",
+            "NSCLC",
+            "lung"
+          ]
+        ],
+        "metrics": []
+      },
+      "missing": [],
+      "verification_scope": "internal_corpus_only"
+    }
+  ]
+}

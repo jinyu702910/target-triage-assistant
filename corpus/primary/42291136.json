@@ -1,0 +1,10 @@
+{
+ "pmid": "42291136",
+ "doi": "10.1016/j.omton.2026.201240",
+ "title": "SIRPα ablated iPSC-derived macrophages resist hypophagia and enhance mAb-dependent and CAR-mediated cytotoxicity of solid tumors.",
+ "abstract": "The SIRPα-CD47 \"don't eat me\" checkpoint axis plays a critical role in shaping antitumor activities of macrophages within the tumor microenvironment (TME). However, targeting this axis with anti-CD47 antibodies to enhance antitumor responses in clinical trials has been challenging. Here, we demonstrated that  SIRPA -knockout (KO) iPSC-derived macrophages (iMacs) exhibit superior antitumor activity against various CD47-expressing tumors  in vitro  when combined with cancer-targeted monoclonal antibodies (mAbs) or chimeric antigen receptors (CARs). Moreover,  SIRPA -KO protected macrophages from mAb- and CAR-driven hypophagia, enabling efficient tumoricidal effects even after serial tumor exposures. Retention of phagocytic activities in  SIRPA -KO iMacs was associated with heightened surface expression of Fc receptors and GD2-CAR compared to their  SIRPA -expressing counterparts. Despite the powerful impact of  SIRPA -KO on iMac antitumor activities  in vitro , only modest efficacy was observed in human xenograft mouse models of SK-OV3 ovarian carcinoma and CHLA-163 neuroblastoma treated with mAb or CAR-iMac therapy, indicating further engineering or combinatorial therapeutic strategies are needed for potent  in vivo  antitumor efficacy. Together, these findings identify SIRPα as a regulator in macrophage hypophagia and underscore the advantages of using  SIRPA -KO macrophage therapeutic strategies to modulate the SIRPα-CD47 checkpoint to unleash macrophage antitumor activity within the TME.",
+ "retrieved_at": "2026-09-13T17:01:34",
+ "url": "https://europepmc.org/article/MED/42291136",
+ "corrections": [],
+ "sha256": "90adeceed59f9322c4fa165775cc4e9954dcd0a5bdd4eb824005b83380f74816"
+}

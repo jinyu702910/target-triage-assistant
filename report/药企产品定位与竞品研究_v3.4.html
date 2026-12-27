@@ -1,0 +1,96 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>药企产品定位与12个竞品研究 · v3.4</title><style>
+:root {
+  --ink: #1a202c; --sub: #4a5568; --line: #e2e8f0; --accent: #2b6cb0;
+  --code-bg: #f7f8fa; --side-w: 264px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); background: #fff;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.75; font-size: 15.5px;
+}
+.layout { display: flex; max-width: 1240px; margin: 0 auto; }
+/* ---------- 侧边目录 ---------- */
+nav#toc {
+  position: sticky; top: 0; align-self: flex-start; width: var(--side-w);
+  height: 100vh; overflow-y: auto; padding: 28px 18px 60px 28px;
+  border-right: 1px solid var(--line); flex: 0 0 var(--side-w);
+}
+nav#toc .toc-title { font-weight: 700; font-size: 14px; color: var(--sub);
+  letter-spacing: .08em; margin-bottom: 14px; }
+a.toc-item {
+  display: block; color: var(--sub); text-decoration: none; font-size: 13px;
+  padding: 4px 10px; border-left: 2px solid transparent; border-radius: 0 6px 6px 0;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+a.toc-item.lv1 { padding-left: 22px; font-size: 12.5px; }
+a.toc-item:hover { background: #f0f4fa; color: var(--ink); }
+a.toc-item.active { border-left-color: var(--accent); color: var(--accent);
+  background: #f0f4fa; font-weight: 600; }
+/* ---------- 正文 ---------- */
+main { flex: 1 1 auto; min-width: 0; padding: 40px 56px 120px 44px; }
+h1 { font-size: 26px; line-height: 1.4; border-bottom: 2px solid var(--ink);
+  padding-bottom: 12px; }
+h2 { font-size: 20px; margin-top: 48px; padding-left: 10px;
+  border-left: 4px solid var(--accent); }
+h3 { font-size: 16.5px; margin-top: 30px; color: #2d3748; }
+strong { color: #111; }
+a { color: var(--accent); }
+hr { border: none; border-top: 1px dashed var(--line); margin: 36px 0; }
+blockquote {
+  margin: 14px 0; padding: 10px 16px; color: var(--sub);
+  border-left: 3px solid var(--line); background: #fafbfc;
+}
+table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 13.5px; }
+th, td { border: 1px solid var(--line); padding: 6px 10px; text-align: left;
+  vertical-align: top; }
+th { background: #f0f4fa; }
+tr:nth-child(even) td { background: #fafbfc; }
+img { max-width: 100%; border: 1px solid var(--line); border-radius: 8px;
+  cursor: zoom-in; display: block; margin: 18px auto; }
+code {
+  font-family: Consolas, "JetBrains Mono", monospace; font-size: 13px;
+  background: #eef1f5; padding: 1px 5px; border-radius: 4px;
+}
+/* ---------- 代码块 ---------- */
+.codebox { margin: 16px 0; border: 1px solid var(--line); border-radius: 8px;
+  overflow: hidden; }
+.codebar { display: flex; justify-content: flex-end; gap: 8px;
+  background: #edf1f6; padding: 4px 10px; }
+.codebar button {
+  border: 1px solid var(--line); background: #fff; border-radius: 5px;
+  font-size: 11.5px; padding: 2px 10px; cursor: pointer; color: var(--sub);
+}
+.codebar button:hover { color: var(--accent); border-color: var(--accent); }
+.codebox pre { margin: 0; padding: 14px 16px; overflow-x: auto;
+  background: var(--code-bg); max-height: 560px; transition: max-height .25s; }
+.codebox pre.folded { max-height: 120px; overflow-y: hidden;
+  -webkit-mask-image: linear-gradient(#000 60%, transparent); }
+.codebox pre code { background: none; padding: 0; font-size: 12.8px;
+  line-height: 1.55; }
+/* ---------- 公式 ---------- */
+.katex-display { overflow-x: auto; padding: 6px 0; }
+/* ---------- 图片放大 ---------- */
+#lightbox {
+  position: fixed; inset: 0; background: rgba(15,20,30,.82); display: none;
+  align-items: center; justify-content: center; z-index: 99; cursor: zoom-out;
+}
+#lightbox img { max-width: 94vw; max-height: 92vh; border: none; }
+/* ---------- 打印 ---------- */
+@page { size: A4; margin: 16mm 14mm; }
+@media print {
+  nav#toc, .codebar, #lightbox { display: none !important; }
+  .layout { display: block; }
+  main { padding: 0; }
+  .codebox pre { max-height: none !important; }
+  .codebox pre.folded { max-height: none !important; -webkit-mask-image: none; }
+  h2 { page-break-before: auto; page-break-after: avoid; }
+  table, .codebox, img { page-break-inside: avoid; }
+  img { max-height: 120mm; }
+  body { font-size: 12.5px; }
+}
+@media (max-width: 900px) {
+  nav#toc { display: none; }
+  main { padding: 24px 18px 80px; }
+}
+html{scroll-behavior:smooth}main{min-width:0}.table-scroll{overflow-x:auto}td{vertical-align:top}p{line-height:1.9}.filters{display:flex;gap:20px;align-items:center;padding:16px;background:#f0f5fb}select,button{padding:8px;border:1px solid #ccd7e5;background:white;border-radius:6px}.mobile-nav{display:none}@media(max-width:900px){.mobile-nav{display:block}.layout{display:block}}@media print{.filters,button,.mobile-nav{display:none}.table-scroll{overflow:visible}}</style></head><body><div class="layout"><nav id="toc"><div class="toc-title">产品定位与竞品研究</div><a class="toc-item" href="#position">产品定位：药企为什么选择我们</a><a class="toc-item" href="#competition">12个竞品与专业参照</a><a class="toc-item" href="#modules">生物、医学与药学板块设计</a><a class="toc-item" href="#cost">节省token与总成本的设计</a><a class="toc-item" href="#accuracy">准确性应如何定义与提高</a><a class="toc-item" href="#evaluation">公平对照与业务收益验证</a><a class="toc-item" href="#pitch">路演讲法与乙方建设顺序</a></nav><main><details class="mobile-nav"><summary>报告目录</summary><a class="toc-item" href="#position">产品定位：药企为什么选择我们</a><a class="toc-item" href="#competition">12个竞品与专业参照</a><a class="toc-item" href="#modules">生物、医学与药学板块设计</a><a class="toc-item" href="#cost">节省token与总成本的设计</a><a class="toc-item" href="#accuracy">准确性应如何定义与提高</a><a class="toc-item" href="#evaluation">公平对照与业务收益验证</a><a class="toc-item" href="#pitch">路演讲法与乙方建设顺序</a></details><button onclick="window.print()">打印 / 保存PDF</button><h1>药企为什么选择我们？<br>产品定位、竞品与专业能力设计</h1><p>v3.4 · 2026年9月9日 · 面向汇报同学与接手团队</p><p>结论先行：优势应来自专业任务的可复用交付与验证，而非通用Agent功能数量。本报告包含已核实事实、设计判断和待验证假设，三者分别说明。</p><section id="position"><h2>产品定位：药企为什么选择我们</h2><p><strong>建议定位：面向药企研发新人的肿瘤靶点研究与证据汇报工作台。</strong>先把反复发生的靶点学习、临床证据核对和研发简报做成可复用流程，再按真实需求拓展。底层模型可以更换，专业字段、证据要求和审核方法才是需要持续维护的产品内容。</p><p>企业购买的理由应是更少的重复配置、遗漏与人工返工，以及更容易接手的研究材料。这些是需要验证的价值主张，当前尚没有真实采购、用户收益或全面竞品胜出的证据。通用Agent已经能加载专业Skill、连接工具；“有Agent、有MCP、有审计”不足以形成独有优势。</p><div class="table-scroll"><table><thead><tr><th>选择情形</th><th>建议</th><th>理由</th></tr></thead><tbody><tr><td>少量、非标准任务，使用者熟悉工具</td><td>先用通用Agent或现有科研工具</td><td>避免为低频任务承担额外软件维护成本</td></tr><tr><td>多位新人反复做同类药企材料</td><td>试点本产品的场景任务包</td><td>统一输入字段、证据表、交付与审核，再检验是否减少返工</td></tr><tr><td>需要湿实验管理、独家情报或新靶点发现</td><td>连接相应专业平台</td><td>本项目不具备替代这些系统的数据和科学验证</td></tr><tr><td>已有成熟内部Agent与专业Skill</td><td>优先交付可复用任务包或连接器</td><td>若换一个外壳没有额外收益，就不应要求客户迁移</td></tr></tbody></table></div><p>可以形成的长期资产包括：获得授权并版本化的专家核验证据、针对常见混淆的规则、独立评测题、场景审核清单和企业模板映射。当前自动生成的卡片、公开数据与普通提示词容易被复现；只有持续验证和真实使用反馈才能提高替换成本。</p></section><section id="competition"><h2>12个竞品与专业参照</h2><div class="filters"><label>筛选类别 <select id="competitor-filter"><option>全部</option><option>通用Agent</option><option>文献与科研</option><option>药企专业平台</option><option>待核实</option></select></label><span id="count">12个对象</span></div><p>纳入12个对象：3个通用Agent候选、5个文献与科研产品、4个专业平台或数据参照。8个获得支持其所述定位的官网或论文正文；4个信息不足，保留为待核实对象。专业平台不全部是直接竞品，表中比较的是替代、组合与接入关系。</p><p>来源读取日期为2026年9月9日。官网功能介绍属于供应商陈述，论文成绩属于作者实验；本轮没有登录竞品完成同题测试，没有独立比较准确率、价格、速度或企业采购条件。未核实不表示没有功能，不做星级或综合分排名。</p><div class="table-scroll"><table><thead><tr><th>类别 / 产品</th><th>核实状态</th><th>公开材料支持的能力</th><th>与药企任务的关系</th><th>我们的选择依据</th></tr></thead><tbody><tr class="competitor-row"><td>通用Agent<br><a href="https://learn.chatgpt.com/docs/build-skills">Codex</a></td><td>已核实</td><td>支持可复用Skill、插件和MCP；技能按需加载以管理上下文。</td><td>可由工程团队接入专业方法与企业数据；不能声称它不懂生物医药或不能节省token。</td><td>我们的机会是交付预先定义、验证并维护的药企任务包，减少每位新人自行搭流程。若团队已有成熟Skill与数据连接，通用Agent可能已足够。</td></tr><tr class="competitor-row"><td>通用Agent<br><a href="https://claude.com/product/cowork">Claude Cowork</a></td><td>已核实</td><td>官网描述跨文件与工具完成任务、查看进度、调整方向及交付审核。</td><td>通用办公和研究协作能力值得对标；本产品的Steer、Queue和模板入口不是独有。</td><td>应比药企特定事实的完整度、返工和交付一致性，不以有没有聊天界面来区分。</td></tr><tr class="competitor-row"><td>通用Agent<br><a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research">Perplexity Research</a></td><td>待核实</td><td>本轮产品介绍与帮助页均返回访问限制，未获得可核实正文。</td><td>保留为联网研究候选；本轮不判定其具体数据范围、功能、价格或效果。</td><td>后续用相同药企问题和来源核验表实测，当前不参与能力打分。</td></tr><tr class="competitor-row"><td>文献与科研<br><a href="https://elicit.com/">Elicit</a></td><td>已核实</td><td>官网介绍科学文献检索、研究报告、临床试验搜索，以及生成带引用的表格等研究产物。</td><td>与证据整理和研究报告的重叠很强，不能将其简单描述为只会搜论文。</td><td>差异应聚焦企业内部资料、既定字段、场景审核和历史材料复用；是否优于它必须做任务对照。</td></tr><tr class="competitor-row"><td>文献与科研<br><a href="https://consensus.app/">Consensus</a></td><td>待核实</td><td>官网可访问，但本轮只取得简短搜索界面文字，未核实完整功能。</td><td>列为科学研究检索候选；不依据品牌定位推断全文、系统综述或企业管理能力。</td><td>安排公开资料同题测试后再补功能结论，不填主观评分。</td></tr><tr class="competitor-row"><td>文献与科研<br><a href="https://scispace.com/">SciSpace</a></td><td>待核实</td><td>官网及介绍页本轮均返回403，未核实当前版本正文。</td><td>列为科研阅读与工作流候选；功能细节、可用地区及订阅边界待核实。</td><td>后续获得可访问的官方说明或实际演示后补充，访问失败不是能力缺失。</td></tr><tr class="competitor-row"><td>文献与科研<br><a href="https://arxiv.org/abs/2512.06879">WisPaper</a></td><td>已核实</td><td>论文描述Scholar Search、Library和AI Feeds，串联发现、整理与追踪。</td><td>是文献工作流的重要参照。论文指标来自其特定任务，不能与我们的49/50开发问答直接排名。</td><td>可以借鉴资料组织；本项目应把找到的文献继续组织成药企字段与审核材料。未复现其检索效果。</td></tr><tr class="competitor-row"><td>文献与科研<br><a href="https://github.com/aipoch/open-science/releases/tag/v0.26.0">Open Science v0.26.0</a></td><td>已核实</td><td>发布记录介绍本地科研工作台、Python/R、文献库及SSH/Slurm计算等。</td><td>计算执行、环境和文献管理范围比本原型更广；本产品目前不运行任意Python/R或HPC任务。</td><td>借鉴任务状态和工作台体验。专业分析可按企业部署条件接入成熟工具，不为模仿外壳重复搭建计算平台。</td></tr><tr class="competitor-row"><td>药企专业平台<br><a href="https://www.benchling.com/">Benchling</a></td><td>已核实</td><td>官网介绍实验记录、结构化研发数据、工作流、仪器集成以及AI相关能力。</td><td>是实验与研发数据平台参照，采购对象和部署范围与新人文献研究助手不同。</td><td>本项目更适合作为研究证据与简报入口；未来可连接企业实验记录，不能宣称替代其数据基础设施。</td></tr><tr class="competitor-row"><td>药企专业平台<br><a href="https://clarivate.com/life-sciences-healthcare/solutions/cortellis/">Cortellis</a></td><td>待核实</td><td>本轮Clarivate官方产品页访问受限，未核实产品模块及许可边界。</td><td>保留为专业研发情报候选；本报告不声称掌握其覆盖率、独家数据或采购价格。</td><td>先由企业确认已有许可和实际模块，再评估连接或替代，不能用公开网页搜索假定覆盖付费情报。</td></tr><tr class="competitor-row"><td>药企专业平台<br><a href="https://pharma.ai/pandaomics">PandaOmics</a></td><td>已核实</td><td>官网介绍多组学分析、靶点发现与评估、通路分析及知识图谱。</td><td>靶点发现及组学分析与本项目证据阅读的深度不同；我们没有相应预测模型或发现效果验证。</td><td>近期组织已知靶点证据；需要新靶点发现时接入专门分析结果，并保留方法、样本和验证边界。</td></tr><tr class="competitor-row"><td>药企专业平台<br><a href="https://opentargets.org/">Open Targets</a></td><td>已核实</td><td>开放平台聚合多源数据，支持靶点与疾病证据分析及优先级研究。</td><td>它也是本项目自动靶点画像的来源之一，属于数据与分析参照，并非直接的聊天Agent竞品。</td><td>在其公开证据之上增加具体任务、人群条件、原文核对和企业交付流程；数据来源不能包装成自有壁垒。</td></tr></tbody></table></div></section><section id="modules"><h2>生物、医学与药学板块设计</h2><p>先建设三个能够共享资料结构和审核方法的板块。后五个是设计方向，不是已经上线的能力。临床证据字段应成为公共基础，避免每个板块重新读相同论文、重复生成不一致的数值。</p><div class="table-scroll"><table><thead><tr><th>优先级 / 板块</th><th>输入与交付</th><th>专业要求</th><th>当前状态</th><th>验收指标</th></tr></thead><tbody><tr><td>优先落地<br>新人靶点学习与复核</td><td>靶点、听众、癌种、现有文献 → 机制图解内容、成药逻辑、代表药物、学习问答与待核验清单</td><td>区分基因/蛋白/变体；区分机制假设、动物证据与人体证据；考察是否真正理解</td><td>已有143张卡片、检索、需求卡与简报流程；卡片不是143个已专家审核的知识单元</td><td>理解题正确率、关键遗漏、原文定位时间；新人获益待真实用户测量</td></tr><tr><td>优先落地<br>临床证据结构化与可比性检查</td><td>论文与试验资料 → 人群/线次/方案/对照/n/终点/HR/CI/随访/出处证据表</td><td>禁止混淆PFS与OS；中位数差不能冒充HR；不同患者和研究不能直接排名</td><td>已有数值案例、条件约束及引用检查；广泛自动字段提取与可比性判定仍需开发</td><td>逐字段精确率与召回率、错误人群引用率、专家核对用时</td></tr><tr><td>优先落地<br>管线调研与研发会议材料</td><td>适应症、药物类型、截止日、企业模板 → 管线表、事实/判断/缺失与汇报大纲</td><td>研发阶段、地区和更新时间需有出处；临床失败原因不得由未达终点直接推定</td><td>已有管线计划、资料库、审核、内容导出；自动更新、全面情报与Office自动套版未完成</td><td>阶段标签正确率、过期资料率、材料返工、更新用时</td></tr><tr><td>后续拓展<br>生物标志物与患者分层</td><td>检测方式、阈值、人群资料 → 分层证据矩阵、伴随诊断相关资料</td><td>区分蛋白表达、扩增和突变；检测平台、阈值与取材时间影响解释</td><td>可复用资料与引用流程；专门检测字段和分析模块尚未实现</td><td>分层字段完整率、检测条件混用率、专家一致性</td></tr><tr><td>后续拓展<br>转化研究与实验依据整理</td><td>体内外研究与临床数据 → 物种/模型/实验条件/结果/转化缺口矩阵</td><td>区分细胞系、动物和人；相关性不能当因果，模型结果不能直接推断人体疗效</td><td>当前可保存文件、辅助检索；无专门实验设计或因果推断引擎</td><td>跨物种误推断率、实验条件遗漏、专家认可的缺口识别</td></tr><tr><td>后续拓展<br>药理与PK/PD证据核对</td><td>暴露、剂量、给药途径和反应数据 → 参数表、单位核验、暴露反应分析说明</td><td>区分体外IC50与体内暴露；保留游离/总浓度、单位、采样条件；模型拟合需明确方法</td><td>尚无PK/PD计算引擎；需要经测试的计算工具与药理专家，不能依靠LLM心算</td><td>单位换算和参数复算一致性、条件遗漏率；不输出患者个体剂量建议</td></tr><tr><td>后续拓展<br>安全性与药物相互作用证据整理</td><td>研究报告、标签和公开安全资料 → 风险证据、发生条件、严重程度及待核验问题</td><td>区分事件与归因；保留对照、分母、暴露时间，不能把无报告当无风险</td><td>尚无药物警戒系统或安全性信号检测；需专业数据与审核流程</td><td>不良事件字段一致性、漏报及错误归因；不替代药物警戒报送</td></tr><tr><td>后续拓展<br>CMC与注册资料准备</td><td>批准的SOP、方法及模板 → 资料目录、版本差异和缺失项清单</td><td>关注文件版本、适用工艺和地区；受控记录、签名与变更管理另有要求</td><td>仅有模板保存和通用审核；无GxP验证、法规符合性判断或企业电子签名</td><td>资料缺失率、版本错配与准备用时；需要质量与注册团队定义验收</td></tr></tbody></table></div></section><section id="cost"><h2>节省token与总成本的设计</h2><p>省token不应等同于选更便宜的模型。换模型主要改变单价和能力；真正减少重复处理，需要结构化资料、合理选取证据和重复利用已核对内容。单次调用减少但返工增加，可能让总成本更高。</p><div class="table-scroll"><table><thead><tr><th>设计</th><th>实现机制与适用条件</th><th>当前状态</th><th>需要防止的问题</th></tr></thead><tbody><tr><td>确定性处理先行</td><td>文件解析、身份匹配、数值检查尽量用规则；缺证据时直接返回缺失</td><td>部分已实现</td><td>规则会遗漏变体和上下文；不能把所有任务都变成规则摘录</td></tr><tr><td>按阶段选择模型</td><td>澄清、计划、回答、预审独立配置，预审按需调用</td><td>已实现路由及用量记录</td><td>低价模型导致反复规划或引用错误时，总成本可能更高</td></tr><tr><td>缩短重复上下文</td><td>规划传近期记录；回答传相关证据；保留来源与条件</td><td>已实现有限上下文</td><td>字符截断不是精确token预算；关键条件可能被省略</td></tr><tr><td>结构化证据复用</td><td>将已核验的人群、终点和出处按证据版本保存，多个交付共用</td><td>尚未实现完整的跨任务核验证据复用</td><td>不能把模型草稿缓存成事实；更新文献后须失效重核</td></tr><tr><td>任务结果缓存</td><td>缓存键包含资料版本、需求、规则与模型版本，命中后显示来源和生成时间</td><td>待开发</td><td>不能跨项目权限复用私密数据，不能复用旧试验结论</td></tr><tr><td>增量更新</td><td>只处理新文献、变更字段与受影响的结论</td><td>目前手动搜索，自动增量更新待开发</td><td>监控漏检、失效来源和旧答案残留</td></tr><tr><td>精简工具与技能输入</td><td>仅提供当前任务相关工具、目录及必要Skill正文</td><td>已有目录预览限制，精细按场景筛选待优化</td><td>技能按需加载也是Codex已有设计，不是独有创新</td></tr><tr><td>Steer与Queue减少重启</td><td>小幅纠正继续当前任务，后续工作有序衔接</td><td>v3.4已实现，保留前段回答和消息记录</td><td>消息会增加上下文；不能预先声称总token一定下降</td></tr></tbody></table></div><p>记录每个阶段的调用数、输入/输出token、模型、失败及返工。相同模型条件下比较token；跨模型或不同分词器时以实际费用、时间和质量为主，原始token总数只作辅助。免费额度和订阅费用不能假装等同API按量价格。总成本还应考虑人工审核、数据许可、接入和维护。</p></section><section id="accuracy"><h2>准确性应如何定义与提高</h2><p>把“准确率”拆开。找到相关文献、识别正确患者、提取正确数字、用引文支持结论、发现缺失和完成业务要求，是不同终点。当前49/50属于参与开发的固定规则题，不能称为医学准确率98%，也不能与WisPaper不同任务的论文指标直接比较。</p><div class="table-scroll"><table><thead><tr><th>层面</th><th>建议指标与分母</th><th>专业验证方式</th></tr></thead><tbody><tr><td>身份与范围</td><td>正确身份/变体/癌种/线次判断数 ÷ 全部对应判断数</td><td>独立标注，加入近似名称与不同线次的干扰题</td></tr><tr><td>检索</td><td>找到的应有证据数 ÷ 专家标注的全部应有证据数</td><td>冻结候选库与检索日期；记录全文不可得的限制</td></tr><tr><td>字段提取</td><td>精确率：正确字段数/输出字段数；召回率：正确字段数/应有字段数</td><td>分别报告n、HR、区间、终点、单位及人群，明确字段匹配规则</td></tr><tr><td>引用与陈述</td><td>由引用支持的可验证陈述数 ÷ 已核对陈述数</td><td>专家判断语义支持；逐字引句存在不等于陈述成立</td></tr><tr><td>缺失与拒答</td><td>不应回答却作答的比例、应能回答却拒答的比例</td><td>同时报告覆盖率，防止大量拒答制造高准确率</td></tr><tr><td>业务交付</td><td>审核一次通过的任务数 ÷ 全部任务数；返工次数与用时</td><td>按用户事先确认的要求评分，材料匿名交给审核者</td></tr></tbody></table></div><p>至少由两名具备相应领域能力的审核者独立核验关键内容，分歧交由第三人或预定流程处理；报告一致性与修改规则。不同任务的容错要求应在测试前由药企负责人确定，不能先看结果再改通过标准。</p></section><section id="evaluation"><h2>公平对照与业务收益验证</h2><p>建议设计三组，而不只挑选一个没有配置专业提示词的弱对手。A组：合理配置的通用Agent，给相同资料和任务说明；B组：通用Agent加相同专业Skill、字段与审核清单；C组：本产品使用相同任务包。C对B更接近衡量工作台、状态和复用机制的额外价值。</p><p>可配置同一底层模型的系统应首先固定模型、输出限制、证据和检索快照；闭源产品不能配置同一模型时，另列产品级比较，不能把差异单独归因于我们的流程。专业数据库及检索产品再按对应子任务评价，不强行用同一个总分排名。</p><div class="table-scroll"><table><thead><tr><th>实验</th><th>控制与记录</th><th>能够回答的问题</th></tr></thead><tbody><tr><td>需求澄清对照</td><td>开/关澄清；包含访谈时间、全部调用和返工</td><td>前期多问是否降低后期遗漏</td></tr><tr><td>规则与结构化证据消融</td><td>保留其他条件，只去掉一项检查或复用机制</td><td>哪项设计贡献了质量或成本变化</td></tr><tr><td>模型分工对照</td><td>单模型与分阶段模型；质量门槛事先确定</td><td>分工是否在质量可接受时降低总费用</td></tr><tr><td>四种模型/联网模式</td><td>相同任务与资料可用性标记；无网无法回答的任务也计入结果</td><td>哪些任务不需要模型，联网增加了什么</td></tr><tr><td>新人使用研究</td><td>平衡任务顺序与用户经验，防止做过题产生学习偏差</td><td>是否减少求助、提高理解与交付效率</td></tr><tr><td>迁移试点</td><td>记录新增场景的配置、代码修改、标注、培训与验收工时</td><td>业务扩展到底复用了多少，而不是只看界面能否复用</td></tr></tbody></table></div><p>先用试点估计任务差异与错误发生率，再决定正式样本量。按任务和靶点簇报告区间及逐题失败，不把同一靶点的多个问题都当独立样本；多指标与多竞品比较应预先指定主要终点，说明探索性分析。</p><p>上线收益门槛建议写成：关键质量不低于事先约定的专业标准，同时降低端到端人工时间或总成本；阈值由药企负责人和专家在测试前确认。本轮尚无这些收益数据，不给虚构的节省百分比、采购回报或发表保证。</p></section><section id="pitch"><h2>路演讲法与乙方建设顺序</h2><p><strong>路演主张：</strong>我们把药企新人反复经历的靶点学习、临床证据核对和研发简报整理成一套可接手的工作流程。用户先确认研究范围，系统再组织带条件和出处的材料；过程中可补充要求，最后按最初需求和新增要求审核。</p><p>面对“为什么不用Codex”的追问，可以回答：Codex和其他成熟Agent可以完成很多相同操作，也可以安装专业技能。我们提供的是已经组织好的药企字段、规则、资料结构和审核入口；价值要看团队是否因此少做重复配置、少漏条件、少返工。若增强后的通用Agent同样省时省钱，我们也可以把专业任务包交付给现有平台，而非强制客户换软件。</p><p>近期展示一个完整例子：CLDN18.2胃癌一线、新人听众、两页材料；核对人群和HR出处；Steer要求补充限制；Queue安排后续问答；审核检查原始要求和补充消息。不要在这一段里宣称新靶点发现、自动临床决策或全流程药企数字化已经完成。</p><p>乙方先选一个场景，补齐授权资料与专家核验，形成一份能反复使用的任务包；再做独立对照，证明收益后扩展到相邻场景。最应投入的不是更多按钮，而是专业数据质量、评测和企业实际工作衔接。</p></section></main></div><script>document.querySelector('#competitor-filter').onchange=e=>{let n=0;document.querySelectorAll('.competitor-row').forEach(r=>{r.hidden=e.target.value!=='全部'&&!r.innerText.includes(e.target.value);if(!r.hidden)n++});document.querySelector('#count').textContent=n+'个对象'};</script></body></html>

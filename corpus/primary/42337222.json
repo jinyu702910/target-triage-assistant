@@ -1,0 +1,10 @@
+{
+ "pmid": "42337222",
+ "doi": "10.1007/s10142-026-01931-y",
+ "title": "USP37 facilitates hepatocellular carcinoma progression by deubiquitinating RAF1 and activating ERK1/2 signaling.",
+ "abstract": "USP37 plays a pivotal role in cell cycle regulation, oncogenesis and metastasis. So far, the precise mechanisms and function of USP37 in hepatocellular carcinoma (HCC) remain unclear. In this study, we found USP37 expression was significantly elevated in HCC tissues compared to adjacent normal tissues and high expression was negatively correlated with patient prognosis. Functional assays including CCK-8, EdU staining, colony formation assays, patient derived organoids, transwell assays, wound healing, and in vivo models demonstrated that USP37 significantly promoted proliferation and migration of HCC cells. Mechanistically, USP37 interacted with RAF1, enhancing its protein stability and activating the ERK signaling pathway. This study identifies a novel mechanism by which USP37 promotes HCC cell proliferation through stabilizing RAF1 and activating the RAF-ERK signaling pathway. These findings highlight USP37 as a potential therapeutic target for HCC.",
+ "retrieved_at": "2026-09-13T16:59:21",
+ "url": "https://europepmc.org/article/MED/42337222",
+ "corrections": [],
+ "sha256": "e6ad28812d13e98f9d82fcc7b075d3db847f7ab2178b7908d4d18e75a8a04b39"
+}

@@ -1,0 +1,10 @@
+{
+ "pmid": "42678527",
+ "doi": "10.1007/s00277-026-07264-x",
+ "title": "Sequencing asymmetry: the case for caution before first-line pirtobrutinib in chronic lymphocytic leukemia.",
+ "abstract": "The phase III BRUIN CLL-313 and CLL-314 trials have established pirtobrutinib, a noncovalent Bruton tyrosine kinase (BTK) inhibitor, as a candidate for first-line therapy in chronic lymphocytic leukemia (CLL), and all-lines regulatory approval has now been granted in the European Union. We highlight an untested asymmetry: after failure of covalent BTK inhibitors, pirtobrutinib retains phase III-validated activity, whereas resistance to first-line pirtobrutinib can arise through kinase-domain mutations (e.g., A428D, L528W) that confer in vitro cross-resistance to covalent agents, the class that currently anchors relapse management. No clinical data exist on covalent BTK inhibitors after pirtobrutinib failure. We argue that, until reverse-sequence data emerge, a cautious approach that retains the clinically validated covalent-first sequence is reasonable for patients expected to need multiple lines of therapy, and we suggest mutation testing at progression, registry tracking of post-pirtobrutinib outcomes, and explicit discussion of sequencing in forthcoming guideline updates.",
+ "retrieved_at": "2026-09-13T16:12:36",
+ "url": "https://europepmc.org/article/MED/42678527",
+ "corrections": [],
+ "sha256": "8d804f6c6f48afcba53137635e6d97572327d2a0d5a6c638654a2dc6301a2238"
+}

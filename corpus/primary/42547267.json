@@ -1,0 +1,10 @@
+{
+ "pmid": "42547267",
+ "doi": "10.1101/gad.353628.126",
+ "title": "Targeting <i>EZH2</i> oncogenic splicing: decoding the regulatory network and antisense correction.",
+ "abstract": "Recurrent mutations in splicing factors (SFs) have been established as crucial drivers of tumorigenesis in several types of blood cancer and are also common in a variety of solid tumors. Mutations change the RNA-binding preferences of SFs, promote global splicing alterations, and often generate erroneous mRNAs that are then degraded by nonsense-mediated mRNA decay (NMD). Consequently, several critical genes linked to hematopoiesis are dysregulated, leading to blood cancer. Although the field has progressed considerably in identifying aberrant genes and affected pathways, effective therapies have not yet emerged. To address this key gap, we instigated a gene-specific targeted strategy by unlocking the regulatory network. As a proof of concept, we scrutinized a tumor suppressor gene,  EZH2 , which is a bona fide target in SRSF2 mutated cancer. We precisely defined splicing  cis -elements in  EZH2  transcripts and illustrated the dynamic choreography of regulatory proteins in the entire splicing and NMD catalytic pathways. We then designed antisense oligonucleotides (ASOs) targeting important regulatory sites. Our lead ASO successfully corrects aberrant splicing and NMD, restores the expression and function of EZH2, and partially rescues hematopoietic defects and cellular properties. Our study demonstrates that ASO pharmacology is an actionable strategy for clinical development, challenging the existing paradigms in SF mutated cancers.",
+ "retrieved_at": "2026-09-13T16:31:41",
+ "url": "https://europepmc.org/article/MED/42547267",
+ "corrections": [],
+ "sha256": "568deeb62828ab5d84ef3c9c27058ce9b949f0b27ed29ccceef9b6c125efed41"
+}

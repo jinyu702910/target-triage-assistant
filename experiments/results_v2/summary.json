@@ -1,0 +1,1750 @@
+{
+  "schema": "2.0",
+  "created_at": "2026-09-08T11:50:47.466426+00:00",
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "vector_backend": "disabled_in_all_controlled_arms",
+    "seed": 42
+  },
+  "dataset_hashes": {
+    "experiments\\datasets\\external_blind_template.json": "0b64ea6ea26340eb92d36f3bffa37211853550400a18ea494d15c5917c02f169",
+    "experiments\\datasets\\regression.json": "0dd83f5064c098979ab1641760e7625fd01ee0816859a1bad91186be744b969d"
+  },
+  "shared_frozen_corpus_sha256": "0a7a59e4c8ddd18e639eb5011903ccc4aaebe4796dcdf614f9be25322bc4c781",
+  "evaluation_scope": "development_regression_NOT_independent_validation",
+  "evaluated_dataset_sha256": "0dd83f5064c098979ab1641760e7625fd01ee0816859a1bad91186be744b969d",
+  "summaries": {
+    "baseline": {
+      "qa_behavior": {
+        "n": 50,
+        "successes": 39,
+        "estimate": 0.78,
+        "wilson95": [
+          0.6475845041874634,
+          0.8724608402978559
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "strata": {
+        "development_challenge": {
+          "n": 29,
+          "successes": 18,
+          "estimate": 0.6206896551724138,
+          "wilson95": [
+            0.4400254420598852,
+            0.7731197789919015
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        },
+        "legacy_regression": {
+          "n": 21,
+          "successes": 21,
+          "estimate": 1.0,
+          "wilson95": [
+            0.8453609810751531,
+            1
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        }
+      },
+      "qa_cluster_interval": {
+        "estimate": 0.78,
+        "cluster_bootstrap95": [
+          0.7230769230769231,
+          0.9047619047619048
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "answerable": {
+        "n": 24,
+        "successes": 14,
+        "estimate": 0.5833333333333334,
+        "wilson95": [
+          0.3883466586522876,
+          0.7553239739018824
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "refusal": {
+        "n": 26,
+        "successes": 25,
+        "estimate": 0.9615384615384616,
+        "wilson95": [
+          0.8110722109696524,
+          0.9931780150064564
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "identity": {
+        "n": 27,
+        "successes": 13,
+        "estimate": 0.48148148148148145,
+        "wilson95": [
+          0.3074322697621846,
+          0.6601438424504771
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "retrieval": {
+        "recall@1": {
+          "estimate": 0.8636363636363636,
+          "cluster_bootstrap95": [
+            0.7375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@3": {
+          "estimate": 0.9696969696969697,
+          "cluster_bootstrap95": [
+            0.9032258064516129,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@5": {
+          "estimate": 1.0,
+          "cluster_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "precision@5": {
+          "estimate": 0.22424242424242435,
+          "cluster_bootstrap95": [
+            0.20000000000000007,
+            0.25000000000000006
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "rr": {
+          "estimate": 0.946969696969697,
+          "cluster_bootstrap95": [
+            0.8984375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "ndcg@5": {
+          "estimate": 0.9625189497722667,
+          "cluster_bootstrap95": [
+            0.9293214481419887,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        }
+      },
+      "latency_ms": {
+        "median": 0.047200010158121586,
+        "p95": 0.18401998677290965,
+        "scope": "warm_store_one_pass_CPU; not deployment latency"
+      }
+    },
+    "full": {
+      "qa_behavior": {
+        "n": 50,
+        "successes": 49,
+        "estimate": 0.98,
+        "wilson95": [
+          0.8950455641036219,
+          0.9964607407283539
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "strata": {
+        "development_challenge": {
+          "n": 29,
+          "successes": 29,
+          "estimate": 1.0,
+          "wilson95": [
+            0.8830302015002593,
+            1
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        },
+        "legacy_regression": {
+          "n": 21,
+          "successes": 20,
+          "estimate": 0.9523809523809523,
+          "wilson95": [
+            0.7733063992587743,
+            0.9915440121901737
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        }
+      },
+      "qa_cluster_interval": {
+        "estimate": 0.98,
+        "cluster_bootstrap95": [
+          0.9574468085106383,
+          1.0
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "answerable": {
+        "n": 24,
+        "successes": 23,
+        "estimate": 0.9583333333333334,
+        "wilson95": [
+          0.7975819352134406,
+          0.9926065438344942
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "refusal": {
+        "n": 26,
+        "successes": 26,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8712710781407846,
+          1
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "identity": {
+        "n": 27,
+        "successes": 27,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8754449702581328,
+          0.9999999999999998
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "retrieval": {
+        "recall@1": {
+          "estimate": 0.8636363636363636,
+          "cluster_bootstrap95": [
+            0.7375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@3": {
+          "estimate": 0.9696969696969697,
+          "cluster_bootstrap95": [
+            0.9032258064516129,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@5": {
+          "estimate": 1.0,
+          "cluster_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "precision@5": {
+          "estimate": 0.22424242424242435,
+          "cluster_bootstrap95": [
+            0.20000000000000007,
+            0.25000000000000006
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "rr": {
+          "estimate": 0.946969696969697,
+          "cluster_bootstrap95": [
+            0.8984375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "ndcg@5": {
+          "estimate": 0.9625189497722667,
+          "cluster_bootstrap95": [
+            0.9293214481419887,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        }
+      },
+      "latency_ms": {
+        "median": 0.36810000892728567,
+        "p95": 2.80833999859169,
+        "scope": "warm_store_one_pass_CPU; not deployment latency"
+      }
+    },
+    "no_criteria": {
+      "qa_behavior": {
+        "n": 50,
+        "successes": 46,
+        "estimate": 0.92,
+        "wilson95": [
+          0.8116175308165717,
+          0.968450485911407
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "strata": {
+        "development_challenge": {
+          "n": 29,
+          "successes": 25,
+          "estimate": 0.8620689655172413,
+          "wilson95": [
+            0.6944100627964798,
+            0.9450256003588804
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        },
+        "legacy_regression": {
+          "n": 21,
+          "successes": 21,
+          "estimate": 1.0,
+          "wilson95": [
+            0.8453609810751531,
+            1
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        }
+      },
+      "qa_cluster_interval": {
+        "estimate": 0.92,
+        "cluster_bootstrap95": [
+          0.8709677419354839,
+          1.0
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "answerable": {
+        "n": 24,
+        "successes": 24,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8620237953250198,
+          1
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "refusal": {
+        "n": 26,
+        "successes": 22,
+        "estimate": 0.8461538461538461,
+        "wilson95": [
+          0.6646880067178652,
+          0.9384996627642165
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "identity": {
+        "n": 27,
+        "successes": 27,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8754449702581328,
+          0.9999999999999998
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "retrieval": {
+        "recall@1": {
+          "estimate": 0.8636363636363636,
+          "cluster_bootstrap95": [
+            0.7375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@3": {
+          "estimate": 0.9696969696969697,
+          "cluster_bootstrap95": [
+            0.9032258064516129,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@5": {
+          "estimate": 1.0,
+          "cluster_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "precision@5": {
+          "estimate": 0.22424242424242435,
+          "cluster_bootstrap95": [
+            0.20000000000000007,
+            0.25000000000000006
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "rr": {
+          "estimate": 0.946969696969697,
+          "cluster_bootstrap95": [
+            0.8984375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "ndcg@5": {
+          "estimate": 0.9625189497722667,
+          "cluster_bootstrap95": [
+            0.9293214481419887,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        }
+      },
+      "latency_ms": {
+        "median": 0.6298499938566238,
+        "p95": 2.828225001576355,
+        "scope": "warm_store_one_pass_CPU; not deployment latency"
+      }
+    },
+    "no_synonyms": {
+      "qa_behavior": {
+        "n": 50,
+        "successes": 49,
+        "estimate": 0.98,
+        "wilson95": [
+          0.8950455641036219,
+          0.9964607407283539
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "strata": {
+        "development_challenge": {
+          "n": 29,
+          "successes": 29,
+          "estimate": 1.0,
+          "wilson95": [
+            0.8830302015002593,
+            1
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        },
+        "legacy_regression": {
+          "n": 21,
+          "successes": 20,
+          "estimate": 0.9523809523809523,
+          "wilson95": [
+            0.7733063992587743,
+            0.9915440121901737
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        }
+      },
+      "qa_cluster_interval": {
+        "estimate": 0.98,
+        "cluster_bootstrap95": [
+          0.9574468085106383,
+          1.0
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "answerable": {
+        "n": 24,
+        "successes": 23,
+        "estimate": 0.9583333333333334,
+        "wilson95": [
+          0.7975819352134406,
+          0.9926065438344942
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "refusal": {
+        "n": 26,
+        "successes": 26,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8712710781407846,
+          1
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "identity": {
+        "n": 27,
+        "successes": 27,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8754449702581328,
+          0.9999999999999998
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "retrieval": {
+        "recall@1": {
+          "estimate": 0.8636363636363636,
+          "cluster_bootstrap95": [
+            0.7375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@3": {
+          "estimate": 0.9696969696969697,
+          "cluster_bootstrap95": [
+            0.9032258064516129,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@5": {
+          "estimate": 0.9696969696969697,
+          "cluster_bootstrap95": [
+            0.9032258064516129,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "precision@5": {
+          "estimate": 0.21212121212121224,
+          "cluster_bootstrap95": [
+            0.20000000000000004,
+            0.23076923076923078
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "rr": {
+          "estimate": 0.9419191919191919,
+          "cluster_bootstrap95": [
+            0.8854166666666665,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "ndcg@5": {
+          "estimate": 0.9473290759740277,
+          "cluster_bootstrap95": [
+            0.8822031319548903,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        }
+      },
+      "latency_ms": {
+        "median": 0.3786000015679747,
+        "p95": 2.893439994659273,
+        "scope": "warm_store_one_pass_CPU; not deployment latency"
+      }
+    },
+    "no_level": {
+      "qa_behavior": {
+        "n": 50,
+        "successes": 49,
+        "estimate": 0.98,
+        "wilson95": [
+          0.8950455641036219,
+          0.9964607407283539
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "strata": {
+        "development_challenge": {
+          "n": 29,
+          "successes": 29,
+          "estimate": 1.0,
+          "wilson95": [
+            0.8830302015002593,
+            1
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        },
+        "legacy_regression": {
+          "n": 21,
+          "successes": 20,
+          "estimate": 0.9523809523809523,
+          "wilson95": [
+            0.7733063992587743,
+            0.9915440121901737
+          ],
+          "unit": "case",
+          "caveat": "case dependence not modelled by Wilson"
+        }
+      },
+      "qa_cluster_interval": {
+        "estimate": 0.98,
+        "cluster_bootstrap95": [
+          0.9574468085106383,
+          1.0
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "answerable": {
+        "n": 24,
+        "successes": 23,
+        "estimate": 0.9583333333333334,
+        "wilson95": [
+          0.7975819352134406,
+          0.9926065438344942
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "refusal": {
+        "n": 26,
+        "successes": 26,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8712710781407846,
+          1
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "identity": {
+        "n": 27,
+        "successes": 27,
+        "estimate": 1.0,
+        "wilson95": [
+          0.8754449702581328,
+          0.9999999999999998
+        ],
+        "unit": "case",
+        "caveat": "case dependence not modelled by Wilson"
+      },
+      "retrieval": {
+        "recall@1": {
+          "estimate": 0.8636363636363636,
+          "cluster_bootstrap95": [
+            0.7375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@3": {
+          "estimate": 0.9696969696969697,
+          "cluster_bootstrap95": [
+            0.9032258064516129,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "recall@5": {
+          "estimate": 1.0,
+          "cluster_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "precision@5": {
+          "estimate": 0.22424242424242435,
+          "cluster_bootstrap95": [
+            0.20000000000000007,
+            0.25000000000000006
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "rr": {
+          "estimate": 0.946969696969697,
+          "cluster_bootstrap95": [
+            0.8984375,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        },
+        "ndcg@5": {
+          "estimate": 0.9625189497722667,
+          "cluster_bootstrap95": [
+            0.9293214481419887,
+            1.0
+          ],
+          "n_clusters": 5,
+          "resamples": 5000,
+          "seed": 42,
+          "caveat": "exploratory; few target clusters and development-selected cases"
+        }
+      },
+      "latency_ms": {
+        "median": 0.36689997068606317,
+        "p95": 2.8339799871901037,
+        "scope": "warm_store_one_pass_CPU; not deployment latency"
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "comparator": "baseline",
+      "candidate": "full",
+      "paired_difference": {
+        "estimate": 0.2,
+        "cluster_bootstrap95": [
+          0.09523809523809523,
+          0.2361111111111111
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "regressions": 1,
+      "improvements": 11,
+      "p_two_sided": 0.00634765625,
+      "interpretation": "exploratory_only; independence and confirmatory sampling not established",
+      "holm_p": 0.025390625
+    },
+    {
+      "comparator": "no_criteria",
+      "candidate": "full",
+      "paired_difference": {
+        "estimate": 0.06,
+        "cluster_bootstrap95": [
+          0.0,
+          0.12121212121212122
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "regressions": 1,
+      "improvements": 4,
+      "p_two_sided": 0.375,
+      "interpretation": "exploratory_only; independence and confirmatory sampling not established",
+      "holm_p": 1.0
+    },
+    {
+      "comparator": "no_synonyms",
+      "candidate": "full",
+      "paired_difference": {
+        "estimate": 0.0,
+        "cluster_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "regressions": 0,
+      "improvements": 0,
+      "p_two_sided": 1.0,
+      "interpretation": "exploratory_only; independence and confirmatory sampling not established",
+      "holm_p": 1.0
+    },
+    {
+      "comparator": "no_level",
+      "candidate": "full",
+      "paired_difference": {
+        "estimate": 0.0,
+        "cluster_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "n_clusters": 5,
+        "resamples": 5000,
+        "seed": 42,
+        "caveat": "exploratory; few target clusters and development-selected cases"
+      },
+      "regressions": 0,
+      "improvements": 0,
+      "p_two_sided": 1.0,
+      "interpretation": "exploratory_only; independence and confirmatory sampling not established",
+      "holm_p": 1.0
+    }
+  ],
+  "product_integrity": [
+    {
+      "target": "kras_g12c",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 13
+    },
+    {
+      "target": "shp2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 12
+    },
+    {
+      "target": "cldn18_2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 31
+    },
+    {
+      "target": "abl1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "adora2a",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "akt1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "akt2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "alk",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ar",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "arid1a",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "atm",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "atr",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "aurka",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "aurkb",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "axl",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "bcl2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "bcl2l1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "birc5",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "braf",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "brd4",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "btk",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ccnd1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ccne1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cd19",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cd22",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cd274",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cd276",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cd33",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cd47",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cdc7",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cdk12",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cdk4",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cdk6",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cdk7",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cdk9",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ceacam5",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "chek1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "chek2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "cldn6",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "csf1r",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ctla4",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ddr2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "dll3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "dnmt1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "dnmt3a",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "dot1l",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "egfr",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "enpp3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "entpd1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "erbb2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "erbb3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "erbb4",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "esr1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ezh2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "fasn",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "fgfr1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "fgfr2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "fgfr3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "fgfr4",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "flt3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "folr1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "gls",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "gpc3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "gprc5d",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "havcr2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "hdac1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "hdac6",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "hif1a",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "hras",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "idh1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "idh2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ido1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "igf1r",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "il3ra",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "jak1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "jak2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "kdm1a",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "kdr",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "keap1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "kit",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "klrc1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "kmt2a",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "lag3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ldha",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "map2k1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "map2k2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "map4k1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "mat2a",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "mcl1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "mdm2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "met",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ms4a1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "msln",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "mtor",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "muc1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "myc",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "mycn",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "nf1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "nfe2l2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "notch1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "nras",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ntrk1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ntrk2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ntrk3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "parp1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "parp2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "pdcd1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "pdcd1lg2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "pdgfra",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "pdgfrb",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "pik3ca",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "pik3cb",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "plk1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "plk4",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "polq",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "porcn",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "prkdc",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "prmt5",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "pten",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "raf1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ret",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ror1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "ros1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "sez6",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "sirpa",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "slc34a2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "smarca2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "smarca4",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "smo",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "sos1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "src",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "stat3",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "sting1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "tacstd2",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "tigit",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "tnfrsf17",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "tp53",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "usp1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "vsir",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "vtcn1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "wee1",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "wrn",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    },
+    {
+      "target": "xiap",
+      "ok": true,
+      "missing_refs": [],
+      "numeric_records": 0
+    }
+  ],
+  "publication_readiness": {
+    "ready": false,
+    "missing": [
+      "independent blinded domain-expert labels",
+      "external target/source/time holdout",
+      "formal sample-size plan",
+      "inter-rater agreement and adjudication",
+      "clinical claim and correction verification",
+      "independent quantitative extraction benchmark",
+      "external LLM/RAG baseline with matched evidence and cost"
+    ]
+  },
+  "statistical_limitations": [
+    "few target clusters; exploratory intervals",
+    "Wilson assumes independent cases",
+    "McNemar/Holm are descriptive exploratory checks, not confirmatory inference",
+    "no model superiority or zero-hallucination claim",
+    "not all relevant evidence is labeled: retrieval precision is relative to supplied gold only"
+  ]
+}

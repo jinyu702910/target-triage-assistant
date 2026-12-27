@@ -1,0 +1,4141 @@
+{
+ "id": "ENSG00000162434",
+ "approvedSymbol": "JAK1",
+ "approvedName": "Janus kinase 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Non-membrane spanning protein tyrosine kinase that phosphorylates signal-transducing subunits of cytokine receptor complexes like IL2RB, IL10RA, IFNAR2, IL6ST, LIFR, OSMR and IL31RA (PubMed:11909529, PubMed:12133952, PubMed:15194700, PubMed:16239216, PubMed:28111307, PubMed:32750333, PubMed:7615558, PubMed:8232552, PubMed:9188471). Functionnally, is involved in the IFN-alpha/beta/gamma signal pathway (PubMed:16239216, PubMed:28111307, PubMed:32750333, PubMed:7615558, PubMed:8232552). Mechanistically, in response to interferon-binding to IFNAR1-IFNAR2 heterodimer, phosphorylates and activates its binding partner IFNAR2, creating docking sites for STAT proteins (PubMed:7759950). Directly phosphorylates STAT proteins but also activates STAT signaling through the transactivation of other JAK kinases associated with signaling receptors (PubMed:16239216, PubMed:32750333, PubMed:8232552). Involved in the MT-RNR2/humanin- mediated signaling pathway leading to STAT3 phosphorylation (PubMed:27384491). Binding of CNTF or the CLCF1/CLF heterodimer to CNTFR leads to IL6ST/gp130-LIFR dimerization followed by activation of JAK1 and JAK2 which in turns phosphorylate IL6ST/gp130 and LIFR (PubMed:11294841). The tyrosine phosphorylated signaling receptors serve in turn as docking proteins for STAT3 (PubMed:11294841). Involved in the oncostatin-M-mediated signaling pathway through both type I OSM receptor complex (heterodimers composed of LIFR and IL6ST) and type II OSM receptor complex (heterodimers composed of OSMR and IL6ST) (PubMed:9188471). Involved in the oncostatin-M-mediated signaling pathway through both type I OSM receptor complex (heterodimers composed of LIFR and IL6ST) and type II OSM receptor complex (heterodimers composed of OSMR and IL6ST) (PubMed:9188471). Involved in the Interleukin-31-mediated signaling pathway through the IL31 receptor complex (heterodimers composed of OSMR and IL31RA) (PubMed:15194700). {ECO:0000269|PubMed:11294841, ECO:0000269|PubMed:11909529, ECO:0000269|PubMed:12133952, ECO:0000269|PubMed:15194700, ECO:0000269|PubMed:16239216, ECO:0000269|PubMed:27384491, ECO:0000269|PubMed:28111307, ECO:0000269|PubMed:32750333, ECO:0000269|PubMed:7615558, ECO:0000269|PubMed:7657660, ECO:0000269|PubMed:8232552, ECO:0000269|PubMed:9188471}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Endomembrane system; Peripheral membrane protein"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 25,
+  "rows": [
+   {
+    "id": "05c20b8f7259a783b74762dcf2b3e3e20abc6f3ec626a2386f78a3bf7a7522d6",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "RUXOLITINIB PHOSPHATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "vitiligo"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "atypical chronic myeloid leukemia, BCR-ABL1 negative"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic neutrophilic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "09cffd24aa35b3580fa912d2d7f2a27d6461c7ae6aff19513befa96ccf4048de",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Activin receptor type-1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Splenomegaly"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative disorder"
+      }
+     }
+    ]
+   },
+   {
+    "id": "17c43c5417e48f5e7f7993f7d9efb8f8722aa5e064c6953925ecc0df5b4bc400",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "NEZULCITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Janus Kinase (JAK) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lung injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     }
+    ]
+   },
+   {
+    "id": "201cb491026d711572672a1f9df888b6390895ae02cc12dbe83a8b7ca6d78a3a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DEURUXOLITINIB PHOSPHATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3f481bc0bf07555e8f0762b2ac20d8633dae035033c7fab05d3073296ddd7109",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "BREPOCITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "dermatomyositis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lichen planopilaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "asthma"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriatic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "hidradenitis suppurativa"
+      }
+     },
+     {
+      "disease": {
+       "name": "cicatricial alopecia"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "skin sarcoidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "immune system disorder"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4439f4288e63573cb783fc641b2046c7dee74a878c2b72a49c8df327e2fb21a8",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "ITACITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "digestive system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "systemic sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "marginal zone lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute graft vs. host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "bronchiolitis obliterans syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute graft versus host disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell prolymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "aplastic anemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "44e88131d921d855bb7ecb7e1b62169f0df193127927b4f8b7dbb95cd76e5e31",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "PEFICITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Janus Kinase (JAK) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "44fe0f1b0a112300d5a16a62e804571e82be548bce14b71184e4feb4044350ab",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SOLCITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "Arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "472c6e0bbe920c5fb9d6bba799a9fdb619c8261b34e43489c232946be8021cb2",
+    "maxClinicalStage": "PHASE_2_3",
+    "drug": {
+     "name": "IZENCITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Janus Kinase (JAK) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4be9975fed0ba3614dc68d2e898913634b99cbdc3d7513ba794394065d8d329e",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TOFACITINIB CITRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Janus Kinase (JAK) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psoriatic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alopecia universalis"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia totalis"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     }
+    ]
+   },
+   {
+    "id": "51a13956a768d2b230b9bad0a45f80792843ef404247a428c69fd213eb325e5d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "GUSACITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Janus Kinase (JAK) inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "hand eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "basal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "nevoid basal cell carcinoma syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "Inflammatory abnormality of the skin"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "autoimmune disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "555fc7f46529fdc66929d2ae4f2db28a72c1e126181cab606600aa35ebbe9851",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "FILGOTINIB MALEATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "inflammation"
+      }
+     },
+     {
+      "disease": {
+       "name": "autoimmune disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5734a71ab97c1835cc593866366f2b2d172e879135b967857ef224b31c4b3f16",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "UPADACITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriatic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "temporal arteritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ankylosing spondylitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriatic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "Takayasu arteritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ankylosing spondylitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic-onset juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "hidradenitis suppurativa"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "vitiligo"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sleep disturbance"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Dyspnea"
+      }
+     },
+     {
+      "disease": {
+       "name": "Fatigue"
+      }
+     },
+     {
+      "disease": {
+       "name": "Respiratory distress"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sjogren syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "autoimmune thrombocytopenic purpura"
+      }
+     },
+     {
+      "disease": {
+       "name": "Behcet disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lichen planopilaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "eosinophilic esophagitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "relapsing polychondritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Anal fistula"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "inflammatory bowel disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "interstitial lung disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6fd3238a1074a0d64122399e94ffcf9d75c9a6400fd7f960f54c2cc226b2f244",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "UPADACITINIB HEMIHYDRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7a78723e863c1b7746a9c79ca0bdad9e483a1548a00a47fbb0678c7de89f7bd3",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ABROCITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prurigo nodularis"
+      }
+     },
+     {
+      "disease": {
+       "name": "granuloma annulare"
+      }
+     },
+     {
+      "disease": {
+       "name": "skin sarcoidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "hand eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "Fatigue"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "food allergy"
+      }
+     },
+     {
+      "disease": {
+       "name": "toxic epidermal necrolysis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7d7e25f9a8336b7be4573fd9a1e3175dcd80f033e2a11eb508facf009c3c1eba",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "GLPG-0555",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteoarthritis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8947498d8e908b7c3c94a1d7881c16f727b4218103958326c37a2134a02bfa3d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "BARICITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "juvenile dermatomyositis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polyarticular juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "enthesitis-related juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis-related juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "extended oligoarticular juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic-onset juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "influenza"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19–associated multisystem inflammatory syndrome in children"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute respiratory distress syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "dermatomyositis"
+      }
+     },
+     {
+      "disease": {
+       "name": "lupus nephritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-infectious anterior uveitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Exercise intolerance"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dyspnea"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "systemic sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "polymyalgia rheumatica"
+      }
+     },
+     {
+      "disease": {
+       "name": "dengue disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutieres syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "proteosome-associated autoinflammatory syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "proteosome-associated autoinflammatory syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutières syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "STING-associated vasculopathy with onset in infancy"
+      }
+     },
+     {
+      "disease": {
+       "name": "pneumonia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "temporal arteritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary biliary cholangitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutieres syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Encephalopathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutières syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "idiopathic inflammatory myopathy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pneumonia"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "vitiligo"
+      }
+     },
+     {
+      "disease": {
+       "name": "pyoderma gangrenosum"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sjogren syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "lichen planus"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "focal segmental glomerulosclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myositis disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "autoimmune thrombocytopenic purpura"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "HIV-associated neurocognitive disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "mastitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "oral lichen planus"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sepsis"
+      }
+     },
+     {
+      "disease": {
+       "name": "subarachnoid hemorrhage"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular adenoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Takayasu arteritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lung injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "chondrocalcinosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cardiac sarcoidosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant atrophic papulosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "major depressive disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "HIV-1 infection"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "amyotrophic lateral sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuromyelitis optica"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Autosomal dominant hyper-IgE syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "type IV hypersensitivity disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "type IV hypersensitivity"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "respiratory failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "immunoglobulin G4-related sclerosing disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutieres syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutières syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "interstitial lung disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9a63fee1fe745337aae75ee3c9143a9ac879829f849423fa7082c62ff1c297c9",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DELGOCITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Janus Kinase (JAK) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "hand eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "lichen sclerosus et atrophicus"
+      }
+     },
+     {
+      "disease": {
+       "name": "asthma"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "discoid lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "frontal fibrosing alopecia"
+      }
+     },
+     {
+      "disease": {
+       "name": "palmoplantar pustulosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "lichen planopilaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "central centrifugal cicatricial alopecia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b4f7f63b112f4e3285b24d26bfdcead3b6f230a99895c4793fab1a4fca6f144d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "INCB-047986",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "dc360ad325fa5581493922622a12469d7a5c4b82462cd1552d7ac816338ca9b9",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MOMELOTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Activin receptor type-1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "VEXAS syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": {
+       "name": "Thrombocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "familial thrombocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic neutrophilic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f42154ebd35b2e6b1423c7ed20b03bfc0d01f7deb2a1a553e1c0d52db8266a07",
+    "maxClinicalStage": "PHASE_2_3",
+    "drug": {
+     "name": "CERDULATINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vitiligo"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "f7c099ed4a2d7d52395f6808b255091187241c292c043a9c69e61802144f314d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "FILGOTINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriatic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ankylosing spondylitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "spondyloarthropathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous lupus erythematosus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Sjogren syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory bowel disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "idiopathic inflammatory myopathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "Behcet disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "immunoglobulin G4-related sclerosing disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f8ac89514e9e20569fb3f6a3ede472fd411187e1cd87d59433b55c3559955154",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TOFACITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Janus Kinase (JAK) inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "ulcerative colitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriatic arthritis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "systemic-onset juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "enthesitis-related juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ankylosing spondylitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute respiratory distress syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "granulomatosis with polyangiitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Takayasu arteritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "polymyalgia rheumatica"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia totalis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alopecia universalis"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "polyarticular juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "palmoplantar pustulosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ankylosing spondylitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous leishmaniasis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Crohn disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "scleritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "uveitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "inflammation"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "respiratory failure"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pneumonia"
+      }
+     },
+     {
+      "disease": {
+       "name": "pouchitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Sjogren syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "interstitial lung disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "dermatomyositis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myositis disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "aneurysm"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myocarditis"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary cutaneous T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Down syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cutaneous lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "major depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Sjogren syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "chronic granulomatous disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory bowel disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary sarcoidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "granuloma annulare"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vitiligo"
+      }
+     },
+     {
+      "disease": {
+       "name": "discoid lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "myasthenia gravis"
+      }
+     },
+     {
+      "disease": {
+       "name": "toxic epidermal necrolysis"
+      }
+     },
+     {
+      "disease": {
+       "name": "amyotrophic lateral sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "clinically amyopathic dermatomyositis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anti-neutrophil cytoplasmic antibody-associated vasculitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "spondyloarthropathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "immunoglobulin G4-related sclerosing disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis-related juvenile idiopathic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "prurigo nodularis"
+      }
+     },
+     {
+      "disease": {
+       "name": "frontal fibrosing alopecia"
+      }
+     },
+     {
+      "disease": {
+       "name": "lichen planopilaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "Stevens-Johnson syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Blau syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "hidradenitis suppurativa"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "fa6e8dab458b45adb198ba00a0ca91c43bf3c45ba20c0142cb6673dfa30711d3",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "RUXOLITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase TYK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemophagocytic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "vitiligo"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute respiratory distress syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "macrophage activation syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hand eczema"
+      }
+     },
+     {
+      "disease": {
+       "name": "prurigo nodularis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hidradenitis suppurativa"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell childhood acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "precursor B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell adult acute lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-lymphoblastic lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "precursor B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell adult acute lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypereosinophilic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis vulgaris"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoblastic lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "alopecia areata"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thalassemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cachexia"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemophagocytic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "inflammatory breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mycosis fungoides"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell large granular lymphocyte leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "bronchiolitis obliterans syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "lichen planus"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adult T-cell leukemia/lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "severe acute respiratory syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "necrobiosis lipoidica"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "discoid lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "bronchiolitis obliterans syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myocarditis"
+      }
+     },
+     {
+      "disease": {
+       "name": "autoimmune polyendocrine syndrome type 1"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic graft versus host disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "lichen planus"
+      }
+     },
+     {
+      "disease": {
+       "name": "lichen disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Histiocytosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "seborrheic dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "atypical chronic myeloid leukemia, BCR-ABL1 negative"
+      }
+     },
+     {
+      "disease": {
+       "name": "juvenile myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Eczematoid dermatitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "disease recurrence"
+      }
+     },
+     {
+      "disease": {
+       "name": "inclusion body myositis"
+      }
+     },
+     {
+      "disease": {
+       "name": "graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "dermatomyositis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute graft versus host disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary cutaneous T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "adult T-cell leukemia/lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "HER2 positive breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "dermatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuromyelitis optica"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant atrophic papulosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "severe aplastic anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "acquired polycythemia vera"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential thrombocythemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "idiopathic aplastic anemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sickle cell disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell prolymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic/myeloproliferative neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "histiocytic and dendritic cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cutaneous melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloproliferative disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "clear cell renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycythemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutieres syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Aicardi-Goutières syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ffb72e4d0e16aca6c3d4ec402cabb211d2260b87cf21104fcd387165f0403b84",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "GOLIDOCITINIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tyrosine-protein kinase JAK1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peripheral T-cell lymphoma, not otherwise specified"
+      }
+     },
+     {
+      "disease": {
+       "name": "angioimmunoblastic T-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemophagocytic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "enteropathy-associated T-cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematological toxicity"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "aplastic anemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "autoimmune disease"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1660,
+  "rows": [
+   {
+    "disease": {
+     "name": "rheumatoid arthritis"
+    },
+    "score": 0.7103468962742798
+   },
+   {
+    "disease": {
+     "name": "autoinflammation, immune dysregulation, and eosinophilia"
+    },
+    "score": 0.6928681165327095
+   },
+   {
+    "disease": {
+     "name": "atopic eczema"
+    },
+    "score": 0.5979551264287596
+   },
+   {
+    "disease": {
+     "name": "Eczematoid dermatitis"
+    },
+    "score": 0.5928803780342777
+   },
+   {
+    "disease": {
+     "name": "myelofibrosis"
+    },
+    "score": 0.5912771153050235
+   },
+   {
+    "disease": {
+     "name": "ulcerative colitis"
+    },
+    "score": 0.581495999260018
+   },
+   {
+    "disease": {
+     "name": "psoriatic arthritis"
+    },
+    "score": 0.5662908817100293
+   },
+   {
+    "disease": {
+     "name": "graft versus host disease"
+    },
+    "score": 0.5656892230980526
+   }
+  ]
+ }
+}

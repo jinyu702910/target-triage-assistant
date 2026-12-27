@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checked_at": "2026-09-08T12:39:18.295538+00:00",
+  "query": "(EXT_ID:37524953 AND SRC:MED)",
+  "hit_count": 1,
+  "ids": [
+    "MED:37524953"
+  ],
+  "check": "Live public API returned GLOW title and abstract HR 0.771; not an extraction-quality evaluation.",
+  "live_browser_and_local_endpoint_passed": true
+}

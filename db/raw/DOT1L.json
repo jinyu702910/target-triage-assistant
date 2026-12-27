@@ -1,0 +1,219 @@
+{
+ "id": "ENSG00000104885",
+ "approvedSymbol": "DOT1L",
+ "approvedName": "DOT1 like histone lysine methyltransferase",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Histone methyltransferase that methylates 'Lys-79' of histone H3 (PubMed:12123582, PubMed:38503750, PubMed:38129415). Histones in nucleosomes are preferred as substrate compared to free histones (PubMed:12123582, PubMed:38503750). Binds to DNA (PubMed:12628190, PubMed:38503750). Together with MLLT3/AF9, is involved in SCNN1A transcriptional repression following H3K79 hypermethylation at the promoter (By similarity). {ECO:0000250|UniProtKB:Q6XZL8, ECO:0000269|PubMed:12123582, ECO:0000269|PubMed:12628190, ECO:0000269|PubMed:38129415, ECO:0000269|PubMed:38503750}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 301,
+  "rows": [
+   {
+    "disease": {
+     "name": "Nil-Deshwar neurodevelopmental syndrome"
+    },
+    "score": 0.62765412548842
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.3416998060699511
+   },
+   {
+    "disease": {
+     "name": "atrial fibrillation"
+    },
+    "score": 0.33914945388841683
+   },
+   {
+    "disease": {
+     "name": "neuroblastoma"
+    },
+    "score": 0.33093783854630454
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.30483365418331526
+   },
+   {
+    "disease": {
+     "name": "atrial flutter"
+    },
+    "score": 0.28375116019189717
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the skeletal system"
+    },
+    "score": 0.2713747708230818
+   },
+   {
+    "disease": {
+     "name": "osteoarthritis, knee"
+    },
+    "score": 0.2673429327848539
+   }
+  ]
+ }
+}

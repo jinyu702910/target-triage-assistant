@@ -1,0 +1,10 @@
+{
+ "pmid": "42710618",
+ "doi": "10.1016/j.jcmgh.2026.101880",
+ "title": "Bcl-xL Promotes Gastric Tumorigenesis via Apoptosis-Independent Wnt/β-Catenin Activation and PPARγ Suppression.",
+ "abstract": "Background and aims The Wnt/β-catenin and YAP pathways cooperatively drive gastrointestinal tumor progression. BCL2L1, a YAP target gene, encodes the anti-apoptotic isoform Bcl-xL, which is highly expressed in multiple cancers, but its role in gastric cancer remains unclear. Methods We generated Mist1-CreERT; Apc flox/flox  and bcl-xl flox/flox  mice to study gastric tumorigenesis with or without Bcl-xL. Gastric organoids and xenografts were used to assess proliferation and downstream signaling, and findings were validated in human gastric cancer tissues and databases. Results Deletion of Bcl-xL significantly reduced tumor growth and proliferation in Apc-deficient tumors, organoids, and xenografts. Nuclear β-catenin and Wnt target gene expression were attenuated, partly through derepression of Hnf4a and Pparg, indicating that Bcl-xL promotes Wnt signaling. Concurrently, downregulation of Hnf4a and Pparg contributes to the inhibition of multiple metabolic pathways. In human gastric cancer, high BCL2L1 expression correlated with elevated Wnt target genes and poor prognosis, whereas PPARG expression inversely correlated with BCL2L1 and associated with favorable outcomes. Epidemiological analysis suggested that pioglitazone, a PPARγ agonist, reduced gastric cancer incidence in diabetic patients. Conclusions Bcl-xL promotes gastric tumorigenesis through dual mechanisms-enhancing Wnt signaling and suppressing PPARγ-and highlight Bcl-xL as a potential therapeutic target while suggesting PPARγ activation may be protective.",
+ "retrieved_at": "2026-09-13T16:11:36",
+ "url": "https://europepmc.org/article/MED/42710618",
+ "corrections": [],
+ "sha256": "c2d04b36c579a7cf5c1bda215ed58c53da2f714b7dd9128a8f95aa417c8aaf54"
+}

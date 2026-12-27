@@ -1,0 +1,1028 @@
+{"time": "2026-09-12T15:31:40.098979+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-12T15:32:21.230148+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-12T15:32:36.222756+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-12T15:32:38.361575+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-12T15:32:38.362579+00:00", "event": "operation", "action": "target_search", "status": "success"}
+{"time": "2026-09-12T15:32:45.689744+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-12T15:32:48.391019+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-12T15:32:48.391997+00:00", "event": "operation", "action": "target_search", "status": "success"}
+{"time": "2026-09-15T05:10:03.720279+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T09:42:38.354486+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T09:42:39.284452+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T09:42:40.489316+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-15T09:43:08.867619+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-15T09:43:26.887449+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "error"}
+{"time": "2026-09-15T09:43:41.059255+00:00", "event": "operation", "action": "templates", "status": "success"}
+{"time": "2026-09-15T09:43:47.503580+00:00", "event": "operation", "action": "scenarios", "status": "success"}
+{"time": "2026-09-15T09:43:50.461085+00:00", "event": "operation", "action": "scenarios", "status": "success"}
+{"time": "2026-09-15T09:43:52.439872+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T09:43:54.385012+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-15T09:48:22.777573+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T09:48:25.965791+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-15T09:48:27.439872+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-15T11:31:22.704414+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T11:31:30.843000+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-15T12:46:05.769195+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T13:00:24.044149+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T13:00:25.548738+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-15T13:00:58.888957+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T13:01:06.855618+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T13:13:11.142316+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:09:26.252047+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-15T14:13:03.884311+00:00", "event": "network_attempt", "host": "www.ebi.ac.uk", "external": true}
+{"time": "2026-09-15T14:13:06.469344+00:00", "event": "network_result", "host": "www.ebi.ac.uk", "status": "connected", "external": true}
+{"time": "2026-09-15T14:14:52.880779+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-15T14:14:53.834831+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-15T14:14:56.130253+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-15T14:14:57.289335+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-15T14:14:57.890209+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-15T14:14:58.864443+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-15T14:14:59.313438+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-15T14:15:02.799661+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:15:10.174568+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:15:13.811231+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:15:15.083518+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:15:23.508606+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:15:31.094033+00:00", "event": "operation", "action": "templates", "status": "success"}
+{"time": "2026-09-15T14:15:32.597697+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:15:33.024670+00:00", "event": "operation", "action": "scenarios", "status": "success"}
+{"time": "2026-09-15T14:15:33.791130+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:16:04.269470+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-15T14:16:10.639310+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:13:40.763236+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:13:59.223438+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T12:13:59.227467+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:14:03.445576+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:14:04.220075+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T12:14:18.164373+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T12:14:27.464361+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:27.706653+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:27.707656+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:29.797268+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:29.798287+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:31.396863+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:31.397891+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:33.171371+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:33.172379+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:34.719375+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:34.720791+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:36.854254+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:36.879583+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:38.416602+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:38.426104+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:40.869166+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:40.935222+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:43.247059+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:43.270328+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:45.626556+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:45.661175+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:48.074559+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:48.144549+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:50.624798+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:50.648399+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:53.441831+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:53.526840+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:55.371932+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:55.383575+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:56.959140+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:56.960515+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:14:59.142879+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:14:59.166575+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:15:00.632472+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:15:00.633499+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:15:02.720954+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:15:02.728122+00:00", "event": "operation", "action": "feishu_export_targets", "status": "success"}
+{"time": "2026-09-16T12:39:51.792822+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-16T12:40:19.460835+00:00", "event": "network_attempt", "host": "www.ebi.ac.uk", "external": true}
+{"time": "2026-09-16T12:40:26.014462+00:00", "event": "network_result", "host": "www.ebi.ac.uk", "status": "connected", "external": true}
+{"time": "2026-09-16T12:40:26.906783+00:00", "event": "operation", "action": "evidence_check", "status": "success"}
+{"time": "2026-09-16T12:41:26.858320+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-16T12:41:36.151565+00:00", "event": "operation", "action": "templates", "status": "success"}
+{"time": "2026-09-16T12:41:37.264075+00:00", "event": "operation", "action": "scenarios", "status": "success"}
+{"time": "2026-09-16T12:41:39.639545+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:41:50.688206+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T12:41:50.693213+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:41:51.700389+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T12:41:51.703389+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:41:54.004071+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:41:54.926340+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:38.825658+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:49.068241+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:42:49.949561+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:42:52.151831+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:52.727410+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:52.898102+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:53.207945+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:53.371906+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:53.527738+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:53.687628+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:42:53.855319+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:43:02.076296+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:43:05.248364+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:43:05.434287+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:43:34.108362+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:43:34.260149+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:43:34.438720+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:43:34.590346+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:43:43.040506+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:43:43.190593+00:00", "event": "operation", "action": "feishu_test", "status": "error"}
+{"time": "2026-09-16T12:51:41.956484+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:52:36.792539+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T12:52:36.800855+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:52:37.007801+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T12:52:37.008737+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T12:52:37.012249+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:52:44.264810+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T12:52:44.268317+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T12:56:04.450491+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T12:56:09.268128+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T12:56:09.511813+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true}
+{"time": "2026-09-16T12:56:09.511813+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:07:29.022338+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:07:35.934807+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:07:36.528920+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:07:36.705587+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:07:39.555838+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:07:39.559843+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:07:39.786220+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:07:39.787182+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:07:39.790302+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:07:42.739915+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:07:42.742916+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:07:45.200140+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:07:49.935103+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:07:50.424879+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:07:50.476392+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:07:50.701683+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true}
+{"time": "2026-09-16T13:07:50.702191+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:12:48.683828+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:12:51.394565+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:12:51.399565+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:12:51.601433+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:12:51.602143+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:12:51.604655+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:12:55.512686+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:12:58.448948+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:12:58.454947+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:13:01.105860+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:13:06.416221+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:13:06.933116+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:13:07.012177+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:13:07.264611+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError"}
+{"time": "2026-09-16T13:13:07.265116+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:16:17.051612+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:16:18.451255+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:16:18.455257+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:16:18.686614+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:16:18.687540+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:16:18.690053+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:16:22.660046+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:16:23.500278+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:16:23.503840+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:16:26.145807+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:16:30.557871+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:16:31.056879+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:16:31.128829+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:16:31.423554+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError", "http_code": 400}
+{"time": "2026-09-16T13:16:31.424534+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:18:59.200342+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-16T13:18:59.552790+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:19:01.206869+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:19:01.209866+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:19:01.460779+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:19:01.461497+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:19:01.464007+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:19:03.756324+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:19:03.759324+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:19:05.895441+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:19:09.604248+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:19:10.109625+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:19:10.168446+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:19:10.457016+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError", "http_code": 400}
+{"time": "2026-09-16T13:19:10.458090+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:25:03.755013+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:25:06.901867+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:25:06.908449+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:25:07.128970+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:25:07.130554+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:25:07.134069+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:25:08.922051+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:25:08.925052+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:25:13.551635+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:25:27.122924+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:25:27.627081+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:25:27.661365+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:25:27.966567+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError", "http_code": 400}
+{"time": "2026-09-16T13:25:27.967460+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:26:58.863908+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:27:01.568539+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:27:01.572539+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:27:01.802793+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:27:01.803902+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:27:01.807418+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:27:03.498793+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:27:03.501793+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:27:05.813834+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:27:09.873520+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:27:10.378589+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:27:10.455869+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:27:10.727783+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError", "http_code": 400}
+{"time": "2026-09-16T13:27:10.728891+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:28:34.041931+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:28:36.192045+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:28:36.196308+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:28:36.418416+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:28:36.441686+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:28:36.445115+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:28:40.902351+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:28:40.905355+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:28:44.913818+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:28:48.658239+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:28:49.159196+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:28:49.207932+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:28:49.534644+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError", "http_code": 400}
+{"time": "2026-09-16T13:28:49.535648+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:29:54.853476+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:29:55.419426+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:29:56.489057+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:29:56.493055+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:29:56.741086+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:29:56.741963+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:29:56.745764+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:29:58.529484+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:29:58.531492+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:30:00.399432+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:30:03.848214+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:30:04.349381+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:30:04.375302+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:30:04.669525+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError", "http_code": 400}
+{"time": "2026-09-16T13:30:04.670532+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:30:31.107029+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:30:31.110030+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:30:33.293294+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:30:37.332476+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:30:37.830238+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:30:37.843570+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:30:38.134892+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "HTTPError", "http_code": 400}
+{"time": "2026-09-16T13:30:38.135929+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:30:39.681709+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:30:39.684708+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:31:28.523524+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:31:30.011180+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:31:30.014179+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:31:30.217433+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:31:30.218256+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:31:30.220765+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:31:31.060488+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:31:31.064487+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:31:33.704503+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:31:37.741076+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:38.241654+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:38.290233+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:31:38.736262+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:39.240611+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:39.745554+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:39.953364+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:31:39.954301+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:31:40.236505+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:40.737313+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:41.245055+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:41.435584+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:31:41.436467+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:31:41.743009+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:42.249141+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:42.744176+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:43.203074+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:31:43.221310+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:31:43.285769+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:43.736739+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:44.238314+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:44.634143+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:31:44.635578+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:31:44.736871+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:45.249219+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:45.739007+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:46.236785+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:46.750039+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:47.100547+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:31:47.158043+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:31:47.258249+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:47.745314+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:48.241701+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:48.737014+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:49.249300+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:49.745979+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:50.241256+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:50.739145+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:51.237219+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:51.747668+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:52.240235+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:31:52.276702+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "error", "external": true, "reason": "URLError", "http_code": null}
+{"time": "2026-09-16T13:31:52.277711+00:00", "event": "operation", "action": "feishu_export_targets", "status": "error"}
+{"time": "2026-09-16T13:35:52.828574+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:35:55.984359+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:35:55.988896+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:35:56.214767+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:35:56.216543+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:35:56.219060+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:35:56.924000+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:35:56.926998+00:00", "event": "operation", "action": "feishu_oauth_start", "status": "success"}
+{"time": "2026-09-16T13:36:01.589450+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:36:06.335584+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:06.836313+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:06.895798+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:07.336299+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:07.831353+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:08.345144+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:08.736275+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:08.737268+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:08.833501+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:09.337890+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:09.829592+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:10.124521+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:10.125751+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:10.333767+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:10.832824+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:11.333832+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:11.808348+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:11.829654+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:12.009643+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:12.337499+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:12.829428+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:13.307892+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:13.309377+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:13.373346+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:13.833953+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:14.341540+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:14.836102+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:15.155807+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:15.333133+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:15.463629+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:15.844422+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:16.339041+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:16.778441+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:16.785131+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:16.849906+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:17.332928+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:17.829966+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:18.344166+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:18.837986+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:19.154819+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:19.334302+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:19.418827+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:19.830242+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:20.340285+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:20.836537+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:21.334965+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:21.690331+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:21.831385+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:21.952893+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:22.343751+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:22.843221+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:23.339740+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:23.836961+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:24.096039+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:24.333629+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:24.360583+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:24.839040+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:25.337934+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:25.843009+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:26.333055+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:26.717512+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:26.830738+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:26.979691+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:27.330707+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:27.834994+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:28.339142+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:28.838157+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:29.329087+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:29.408652+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:29.654741+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:29.830795+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:30.342407+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:30.835178+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:31.331071+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:31.900807+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:31.911608+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:32.184216+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:32.339363+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:32.829251+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:33.331072+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:33.833754+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:34.108814+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:34.331307+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:34.368231+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:34.831202+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:35.331237+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:35.831369+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:35.837856+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:35.839384+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:36.330362+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:36.833696+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:37.330266+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:37.835524+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:38.023022+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:38.307101+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:38.374184+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:38.834684+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:39.342913+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:39.567033+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:39.567909+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:36:39.832290+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:40.329410+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:40.830431+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:41.329453+00:00", "event": "operation", "action": "feishu_export_progress", "status": "success"}
+{"time": "2026-09-16T13:36:41.369988+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:36:41.587188+00:00", "event": "operation", "action": "feishu_export_targets", "status": "success"}
+{"time": "2026-09-16T13:44:18.127336+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T13:44:23.552593+00:00", "event": "operation", "action": "feishu_settings", "status": "success"}
+{"time": "2026-09-16T13:44:23.556594+00:00", "event": "network_attempt", "host": "open.feishu.cn", "external": true}
+{"time": "2026-09-16T13:44:23.772982+00:00", "event": "network_result", "host": "open.feishu.cn", "status": "connected", "external": true}
+{"time": "2026-09-16T13:44:23.773960+00:00", "event": "operation", "action": "feishu_test", "status": "success"}
+{"time": "2026-09-16T13:44:23.776172+00:00", "event": "operation", "action": "feishu_status", "status": "success"}
+{"time": "2026-09-16T14:09:11.258260+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-16T14:09:25.890674+00:00", "event": "operation", "action": "templates", "status": "success"}
+{"time": "2026-09-16T14:09:26.986654+00:00", "event": "operation", "action": "documents", "status": "success"}
+{"time": "2026-09-16T14:09:27.635837+00:00", "event": "operation", "action": "scenarios", "status": "success"}
+{"time": "2026-09-19T03:01:18.880495+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-19T03:18:20.986459+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-19T03:18:25.132280+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-19T03:36:26.740823+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-19T03:36:32.447414+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-19T06:26:15.647440+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:17.179336+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:17.226185+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:17.889557+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:18.248709+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:19.220555+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:19.221555+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:19.868506+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:20.265485+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:21.266393+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:21.267375+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:22.297461+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:22.780065+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:23.359352+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:23.360352+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:24.231409+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:24.659969+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:25.629166+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:25.630164+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:26.293560+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:26.646289+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:27.261123+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:27.262124+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:27.963663+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:28.324909+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:28.961529+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:28.962529+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:29.616731+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:29.913794+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:31.192333+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:31.193338+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:31.920713+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:32.217928+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:33.168708+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:33.169706+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:34.173745+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:34.532777+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:35.109878+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:35.111879+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:35.726621+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:36.101460+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:36.699532+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:36.700530+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:37.306794+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:37.636273+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:38.532360+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:38.533559+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:39.130121+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:39.436268+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:39.991831+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:39.993828+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:40.651454+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:40.985998+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:42.028204+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:42.029225+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:42.677304+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:42.974445+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:43.958135+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:43.959134+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:44.593498+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:44.874459+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:45.486264+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:45.487230+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:46.213298+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:46.718091+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:47.768266+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:47.770248+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:48.469720+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:48.793748+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:49.438336+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:49.439335+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:50.048592+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:50.414570+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:51.030895+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:51.031896+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:51.702920+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:52.023811+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:52.642515+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:52.643502+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:53.273815+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:53.572109+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:54.580792+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:54.582822+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:55.253137+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:55.623635+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:56.760728+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:56.761744+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:57.763221+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:58.103940+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:26:59.205289+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:26:59.206805+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:00.215246+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:00.912157+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:01.550201+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:01.551197+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:02.160183+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:02.420687+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:03.099404+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:03.100383+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:03.728710+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:04.028543+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:04.931497+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:04.932498+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:05.592401+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:05.890100+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:06.717246+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:06.718174+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:07.568591+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:07.867427+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:08.809652+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:08.811634+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:09.579679+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:09.857940+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:10.495138+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:10.496170+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:11.507603+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:12.129793+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:12.720351+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:12.721368+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:13.668398+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:14.210878+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:14.826118+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:14.827638+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:15.824265+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:16.157774+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:16.750903+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:16.752929+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:17.349575+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:17.694987+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:18.428390+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:18.429244+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:19.356695+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:19.656378+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:20.469114+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:20.470141+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:21.081074+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:21.351927+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:22.293363+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:22.294339+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:23.256208+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:23.554804+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:24.195487+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:24.196494+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:24.796517+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:25.093986+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:26.002637+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:26.004638+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:26.617562+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:26.953751+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:27.580246+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:27.582247+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:28.266831+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:28.743081+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:29.512419+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:29.526060+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:30.203295+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:30.552605+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:31.137942+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:31.139996+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:31.995486+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:32.266584+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:32.905824+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:32.906831+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:33.569030+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:33.832795+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:34.841261+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:34.842234+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:35.536598+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:35.868942+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:36.459684+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:36.460728+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:37.123238+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:37.417762+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:38.259780+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:38.260806+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:38.876380+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:39.180854+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:39.859729+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:39.860738+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:40.783345+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:41.474884+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:42.430377+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:42.431404+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:43.034718+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:43.308152+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:44.037733+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:44.039242+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:44.927331+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:45.239395+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:46.067936+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:46.067936+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:47.163420+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:48.064377+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:48.672513+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:48.674516+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:49.538263+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:49.993328+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:50.603481+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:50.604494+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:51.438299+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:51.989750+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:52.800081+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:52.801116+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:53.708080+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:54.317921+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:54.953561+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:54.954563+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:55.570024+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:55.871601+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:56.716567+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:56.717574+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:57.372354+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:57.679515+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:58.274896+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:58.276112+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:27:58.998383+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:27:59.360802+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:00.015034+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:00.016031+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:00.797245+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:01.319656+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:01.919519+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:01.920519+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:02.856523+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:03.476003+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:04.174025+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:04.175007+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:05.009990+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:05.497250+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:06.080802+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:06.081310+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:06.742685+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:07.422664+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:08.051744+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:08.051744+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:08.661876+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:08.969152+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:09.563906+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:09.566007+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:10.492723+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:10.798493+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:11.486315+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:11.487763+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:12.111188+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:12.416967+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:13.004464+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:13.005461+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:13.626897+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:13.933335+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:14.734310+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:14.735312+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:15.341819+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:15.677803+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:16.301845+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:16.302731+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:16.933903+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:17.285260+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:17.866812+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:17.867812+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:18.477239+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:18.788545+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:19.392949+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:19.393956+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:20.207340+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:20.513914+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:21.109064+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:21.110050+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:21.761772+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:22.014526+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:22.591691+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:22.592646+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:23.199002+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:23.506806+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:24.106562+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:24.107582+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:24.690644+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:24.997515+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:25.813487+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:25.814525+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:26.424088+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:26.679104+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:27.380805+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:27.383331+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:28.342266+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:28.849104+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:29.449564+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:29.450576+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:30.107945+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:30.426187+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:31.007462+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:31.009460+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:31.974619+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:32.616588+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:33.190477+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:33.191500+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:33.828034+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:34.237138+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:35.172403+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:35.172913+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:36.122709+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:36.382560+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:36.958020+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:36.959019+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:37.602823+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:38.828382+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:39.404200+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:39.405206+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:40.011874+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:40.273309+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:40.970314+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:40.971292+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:41.730204+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:42.551631+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:43.207917+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:43.210913+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:43.801520+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:44.055608+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:44.678365+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:44.679373+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:45.653825+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:45.906522+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:46.499614+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:46.500614+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:47.570740+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:47.883550+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:48.684944+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:48.685954+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:49.279135+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:49.618569+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:50.514531+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:50.515541+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:51.460598+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:51.776868+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:52.387269+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:52.388246+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:53.042610+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:53.535901+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:54.146968+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:54.147970+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:54.756966+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:55.175022+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:55.757883+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:55.758886+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:56.394464+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:56.699471+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:57.297908+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:57.298909+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:57.894676+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:58.148183+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:58.989562+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:58.990583+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:28:59.608670+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:28:59.915359+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:00.552710+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:00.554301+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:01.439498+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:01.762817+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:02.679422+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:02.680417+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:03.564514+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:04.128772+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:04.736235+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:04.737234+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:05.406115+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:05.802297+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:06.368452+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:06.369450+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:07.000952+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:07.256303+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:08.097080+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:08.098943+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:09.167805+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:09.695837+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:10.646436+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:10.647436+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:11.501262+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:11.784895+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:12.502617+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:12.503662+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:13.367374+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:13.673848+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:14.228839+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:14.229845+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:14.882116+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:15.188085+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:16.136268+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:16.137259+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:16.733016+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:17.039336+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:18.508986+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:18.509983+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:19.161048+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:19.467823+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:20.061939+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:20.063962+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:21.048758+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:21.316531+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:22.429677+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:22.430678+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:23.071687+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:23.376567+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:24.297723+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:24.298723+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:24.914026+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:25.234766+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:26.244787+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:26.245787+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:26.897666+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:27.254533+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:27.836874+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:27.837882+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:28.511734+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:28.874352+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:29.457810+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:29.494325+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:30.144593+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:30.470730+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:31.061388+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:31.063340+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:31.754834+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:32.234803+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:32.822504+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:32.824501+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:33.522100+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:33.930395+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:34.515754+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:34.516763+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:35.166257+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:36.104666+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:36.681100+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:36.682103+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:37.289291+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:37.551257+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:38.502541+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:38.503527+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:39.175269+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:39.608385+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:40.541007+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:40.542014+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:41.254780+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:42.178598+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:42.800141+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:42.802100+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:43.463927+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:43.778781+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:44.379344+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:44.381336+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:45.328757+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:45.819478+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:46.784140+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:46.785121+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:47.714950+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:48.078307+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:49.041063+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:49.042045+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:49.976204+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:50.281695+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:50.961438+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:50.962420+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:51.649835+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:51.956016+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:52.879379+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:52.880378+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:53.539183+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:53.792199+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:54.833331+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:54.834330+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:55.475701+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:55.785616+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:56.429579+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:56.430572+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:57.074654+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:57.381861+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:58.288264+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:58.289249+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:58.932236+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:59.237994+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:29:59.908996+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:29:59.910012+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:00.581289+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:00.846813+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:01.777798+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:01.778749+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:02.504930+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:02.837568+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:03.794788+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:03.795788+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:04.483364+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:05.072269+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:05.901366+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:05.902364+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:06.590133+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:06.901461+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:07.497006+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:07.498538+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:08.126292+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:08.456008+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:09.153436+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:09.155420+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:10.129804+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:10.389869+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:11.209275+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:11.210296+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:12.070735+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:12.413316+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:12.990301+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:12.991302+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:13.623426+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:13.930437+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:14.543408+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:14.544404+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:15.134550+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:15.441155+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:16.221522+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:16.222528+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:17.102121+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:17.401614+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:18.229901+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:18.230913+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:18.839417+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:19.182219+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:20.048467+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:20.048978+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:20.720843+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:20.974016+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:21.565567+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:21.566562+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:22.289396+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:22.595800+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:23.303300+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:23.304295+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:24.169034+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:24.475828+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:25.040559+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:25.041578+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:25.681332+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:25.987745+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:26.863349+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:26.864509+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:27.470769+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:27.743897+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:28.629340+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:28.629856+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:29.209830+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:29.480894+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:30.287719+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:30.287719+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:30.923585+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:31.229413+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:31.860769+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:31.861762+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:32.825989+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:33.175571+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:33.820052+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:33.821087+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:34.778727+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:35.083757+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:35.683899+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:35.684882+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:36.294914+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:36.548148+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:37.128764+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:37.129785+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:37.725385+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:38.072700+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:39.016394+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:39.024941+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:39.636997+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:39.944271+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:40.881784+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:40.883138+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:41.457795+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:41.742944+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:42.398882+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:42.400469+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-19T06:30:43.235988+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-19T06:30:43.237961+00:00", "event": "operation", "action": "target_refresh_preview", "status": "success"}

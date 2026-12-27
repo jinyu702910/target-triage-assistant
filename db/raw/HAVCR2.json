@@ -1,0 +1,411 @@
+{
+ "id": "ENSG00000135077",
+ "approvedSymbol": "HAVCR2",
+ "approvedName": "hepatitis A virus cellular receptor 2",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Cell surface receptor implicated in modulating innate and adaptive immune responses. Generally accepted to have an inhibiting function. Reports on stimulating functions suggest that the activity may be influenced by the cellular context and/or the respective ligand (PubMed:24825777). Regulates macrophage activation (PubMed:11823861). Inhibits T-helper type 1 lymphocyte (Th1)-mediated auto- and alloimmune responses and promotes immunological tolerance (PubMed:14556005). In CD8+ cells attenuates TCR-induced signaling, specifically by blocking NF-kappaB and NFAT promoter activities resulting in the loss of IL-2 secretion. The function may implicate its association with LCK proposed to impair phosphorylation of TCR subunits, and/or LGALS9-dependent recruitment of PTPRC to the immunological synapse (PubMed:24337741, PubMed:26492563). In contrast, shown to activate TCR-induced signaling in T-cells probably implicating ZAP70, LCP2, LCK and FYN (By similarity). Expressed on Treg cells can inhibit Th17 cell responses (PubMed:24838857). Receptor for LGALS9 (PubMed:16286920, PubMed:24337741). Binding to LGALS9 is believed to result in suppression of T-cell responses; the resulting apoptosis of antigen- specific cells may implicate HAVCR2 phosphorylation and disruption of its association with BAG6. Binding to LGALS9 is proposed to be involved in innate immune response to intracellular pathogens. Expressed on Th1 cells interacts with LGALS9 expressed on Mycobacterium tuberculosis- infected macrophages to stimulate antibactericidal activity including IL-1 beta secretion and to restrict intracellular bacterial growth (By similarity). However, the function as receptor for LGALS9 has been challenged (PubMed:23555261). Also reported to enhance CD8+ T-cell responses to an acute infection such as by Listeria monocytogenes (By similarity). Receptor for phosphatidylserine (PtSer); PtSer-binding is calcium-dependent. May recognize PtSer on apoptotic cells leading to their phagocytosis. Mediates the engulfment of apoptotic cells by dendritic cells. Expressed on T-cells, promotes conjugation but not engulfment of apoptotic cells. Expressed on dendritic cells (DCs) positively regulates innate immune response and in synergy with Toll- like receptors promotes secretion of TNF. In tumor-infiltrating DCs suppresses nucleic acid-mediated innate immune repsonse by interaction with HMGB1 and interfering with nucleic acid-sensing and trafficking of nucleid acids to endosomes (By similarity). Expressed on natural killer (NK) cells and acts as a coreceptor to enhance IFN-gamma production in response to LGALS9 (PubMed:22323453). In contrast, shown to suppress NK cell-mediated cytotoxicity (PubMed:22383801). Negatively regulates NK cell function in LPS-induced endotoxic shock (By similarity). {ECO:0000250|UniProtKB:Q8VIM0, ECO:0000269|PubMed:11823861, ECO:0000269|PubMed:14556005, ECO:0000269|PubMed:16286920, ECO:0000269|PubMed:22323453, ECO:0000269|PubMed:23555261, ECO:0000269|PubMed:24838857, ECO:0000269|PubMed:26492563, ECO:0000269|PubMed:30374066, ECO:0000305|PubMed:24825777}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Cell junction"
+  },
+  {
+   "location": "Cell membrane"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 3,
+  "rows": [
+   {
+    "id": "ad71bb3e93e8024da9b64e4541d59f212305ff3e38c33c1f10f0070d8023ae10",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "LOMVASTOMIG",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Programmed cell death protein 1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Hepatitis A virus cellular receptor 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "esophageal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "cf411a0d265117da51074e183a696cabd8cd2ab9373381fe7ffeb87e0a7332d5",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "COBOLIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Hepatitis A virus cellular receptor 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f33d5ccc00110f7af7577d953f8727d29e123d5cc8836d483c58c00aeab4718f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SABATOLIMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Hepatitis A virus cellular receptor 2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelomonocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "therapy related acute myeloid leukemia and myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "autoimmune disease"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 797,
+  "rows": [
+   {
+    "disease": {
+     "name": "subcutaneous panniculitis-like T-cell lymphoma"
+    },
+    "score": 0.7521399703839353
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.4013456185673833
+   },
+   {
+    "disease": {
+     "name": "myelodysplastic syndrome"
+    },
+    "score": 0.3694133325274481
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.2931091868120507
+   },
+   {
+    "disease": {
+     "name": "late-onset Alzheimers disease"
+    },
+    "score": 0.26161273186650014
+   },
+   {
+    "disease": {
+     "name": "chronic myelomonocytic leukemia"
+    },
+    "score": 0.2614789959414645
+   },
+   {
+    "disease": {
+     "name": "dementia"
+    },
+    "score": 0.2351085567853523
+   },
+   {
+    "disease": {
+     "name": "HAVCR2-related cancer predisposition"
+    },
+    "score": 0.1847899273423509
+   }
+  ]
+ }
+}

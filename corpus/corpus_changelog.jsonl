@@ -1,0 +1,752 @@
+{"time": "2026-09-12 23:26:21", "action": "add_auto_profile", "key": "nectin4", "symbol": "NECTIN4", "source": "Open Targets Platform GraphQL API", "fetched_at": "2026-09-12T15:26:21.147456+00:00", "verification": "数据库自动画像（未经人工 SOP 核验）", "note": "增量追加；不进入已冻结的评测题集"}
+{"time": "2026-09-13 13:39:02", "action": "rebuild_auto_profiles", "key": "*", "symbol": "*", "source": "db/raw 缓存离线重建（未联网）", "verification": "数据库自动画像（待深化）", "note": "F1/F2 缺陷修复后全量重建派生层：药物适应症改按 API 相关性顺序保留（不再字母序截断）；疾病关联按肿瘤/其他分层展示。raw 事实源与人工三靶点未动；不进入已冻结评测题集"}
+{"time": "2026-09-13 14:23:59", "action": "literature_candidate", "key": "kras_g12c", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-07", "query": "\"KRAS G12C\" OR \"g12c\" OR \"krasg12c\" OR \"格索雷塞\""}
+{"time": "2026-09-13 14:23:59", "action": "cutoff_roll", "key": "kras_g12c", "from": "2026-07", "to": "2026-09-13"}
+{"time": "2026-09-13 14:24:23", "action": "literature_ai_review", "key": "kras_g12c", "reviewed": 3, "approved": 0, "held": 0, "errors": 3}
+{"time": "2026-09-13 14:25:10", "action": "literature_update", "key": "kras_g12c", "entry_id": "E12", "cid": "cand_20260913_001", "pmid": "42397029", "via": "ai", "archived": "corpus/primary/42397029.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 14:25:23", "action": "literature_update", "key": "kras_g12c", "entry_id": "E13", "cid": "cand_20260913_002", "pmid": "42528143", "via": "ai", "archived": "corpus/primary/42528143.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 14:25:30", "action": "literature_update", "key": "kras_g12c", "entry_id": "E14", "cid": "cand_20260913_003", "pmid": "42617424", "via": "ai", "archived": "corpus/primary/42617424.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 14:25:30", "action": "literature_ai_review", "key": "kras_g12c", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 15:39:46", "action": "literature_candidate", "key": "kras_g12c", "count": 0, "found": 20, "source": "Europe PMC", "since": "2026-09-13", "query": "\"KRAS G12C\" OR \"g12c\" OR \"krasg12c\" OR \"格索雷塞\""}
+{"time": "2026-09-13 15:39:51", "action": "literature_candidate", "key": "shp2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08", "query": "\"SHP2（PTPN11）\" OR \"shp2\" OR \"ptpn11\" OR \"shp-2\""}
+{"time": "2026-09-13 15:39:51", "action": "cutoff_roll", "key": "shp2", "from": "2026-08", "to": "2026-09-13"}
+{"time": "2026-09-13 15:39:55", "action": "literature_candidate", "key": "cldn18_2", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08", "query": "\"CLDN18.2\" OR \"claudin 18.2\" OR \"claudin18.2\" OR \"佐妥昔单抗\""}
+{"time": "2026-09-13 15:39:55", "action": "cutoff_roll", "key": "cldn18_2", "from": "2026-08", "to": "2026-09-13"}
+{"time": "2026-09-13 15:39:59", "action": "literature_candidate", "key": "abl1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ABL1\" OR \"abl\" OR \"bcr-abl\""}
+{"time": "2026-09-13 15:39:59", "action": "cutoff_roll", "key": "abl1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:02", "action": "literature_candidate", "key": "adora2a", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ADORA2A\" OR \"a2ar\" OR \"腺苷a2a受体\""}
+{"time": "2026-09-13 15:40:02", "action": "cutoff_roll", "key": "adora2a", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:06", "action": "literature_candidate", "key": "akt1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"AKT1\" OR \"akt\""}
+{"time": "2026-09-13 15:40:06", "action": "cutoff_roll", "key": "akt1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:09", "action": "literature_candidate", "key": "akt2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"AKT2\""}
+{"time": "2026-09-13 15:40:09", "action": "cutoff_roll", "key": "akt2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:13", "action": "literature_candidate", "key": "alk", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ALK\""}
+{"time": "2026-09-13 15:40:13", "action": "cutoff_roll", "key": "alk", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:17", "action": "literature_candidate", "key": "ar", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"AR\" OR \"雄激素受体\""}
+{"time": "2026-09-13 15:40:17", "action": "cutoff_roll", "key": "ar", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:20", "action": "literature_candidate", "key": "arid1a", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ARID1A\""}
+{"time": "2026-09-13 15:40:20", "action": "cutoff_roll", "key": "arid1a", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:24", "action": "literature_candidate", "key": "atm", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ATM\""}
+{"time": "2026-09-13 15:40:24", "action": "cutoff_roll", "key": "atm", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:28", "action": "literature_candidate", "key": "atr", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ATR\""}
+{"time": "2026-09-13 15:40:28", "action": "cutoff_roll", "key": "atr", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:33", "action": "literature_candidate", "key": "aurka", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"AURKA\" OR \"aurora a\" OR \"极光激酶a\""}
+{"time": "2026-09-13 15:40:33", "action": "cutoff_roll", "key": "aurka", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:37", "action": "literature_candidate", "key": "aurkb", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"AURKB\" OR \"aurora b\" OR \"极光激酶b\""}
+{"time": "2026-09-13 15:40:37", "action": "cutoff_roll", "key": "aurkb", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:40", "action": "literature_candidate", "key": "axl", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"AXL\""}
+{"time": "2026-09-13 15:40:40", "action": "cutoff_roll", "key": "axl", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:44", "action": "literature_candidate", "key": "bcl2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"BCL2\" OR \"bcl-2\""}
+{"time": "2026-09-13 15:40:44", "action": "cutoff_roll", "key": "bcl2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:49", "action": "literature_candidate", "key": "bcl2l1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"BCL2L1\" OR \"bcl-xl\" OR \"bcl-x\""}
+{"time": "2026-09-13 15:40:49", "action": "cutoff_roll", "key": "bcl2l1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:53", "action": "literature_candidate", "key": "birc5", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"BIRC5\" OR \"survivin\" OR \"生存素\""}
+{"time": "2026-09-13 15:40:53", "action": "cutoff_roll", "key": "birc5", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:56", "action": "literature_candidate", "key": "braf", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"BRAF\" OR \"b-raf\" OR \"braf v600e\" OR \"v600e\""}
+{"time": "2026-09-13 15:40:56", "action": "cutoff_roll", "key": "braf", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:40:59", "action": "literature_candidate", "key": "brd4", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"BRD4\" OR \"bet\""}
+{"time": "2026-09-13 15:40:59", "action": "cutoff_roll", "key": "brd4", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:03", "action": "literature_candidate", "key": "btk", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"BTK\""}
+{"time": "2026-09-13 15:41:03", "action": "cutoff_roll", "key": "btk", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:07", "action": "literature_candidate", "key": "ccnd1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CCND1\" OR \"cyclin d1\" OR \"细胞周期蛋白d1\""}
+{"time": "2026-09-13 15:41:07", "action": "cutoff_roll", "key": "ccnd1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:10", "action": "literature_candidate", "key": "ccne1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CCNE1\" OR \"cyclin e1\" OR \"细胞周期蛋白e1\""}
+{"time": "2026-09-13 15:41:10", "action": "cutoff_roll", "key": "ccne1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:13", "action": "literature_candidate", "key": "cd19", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CD19\""}
+{"time": "2026-09-13 15:41:13", "action": "cutoff_roll", "key": "cd19", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:17", "action": "literature_candidate", "key": "cd22", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CD22\""}
+{"time": "2026-09-13 15:41:17", "action": "cutoff_roll", "key": "cd22", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:21", "action": "literature_candidate", "key": "cd274", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CD274\" OR \"pd-l1\" OR \"pdl1\" OR \"b7-h1\""}
+{"time": "2026-09-13 15:41:21", "action": "cutoff_roll", "key": "cd274", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:24", "action": "literature_candidate", "key": "cd276", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CD276\" OR \"b7-h3\""}
+{"time": "2026-09-13 15:41:24", "action": "cutoff_roll", "key": "cd276", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:29", "action": "literature_candidate", "key": "cd33", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CD33\""}
+{"time": "2026-09-13 15:41:29", "action": "cutoff_roll", "key": "cd33", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:33", "action": "literature_candidate", "key": "cd47", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CD47\""}
+{"time": "2026-09-13 15:41:33", "action": "cutoff_roll", "key": "cd47", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:36", "action": "literature_candidate", "key": "cdc7", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CDC7\""}
+{"time": "2026-09-13 15:41:36", "action": "cutoff_roll", "key": "cdc7", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:38", "action": "literature_candidate", "key": "cdk12", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CDK12\""}
+{"time": "2026-09-13 15:41:38", "action": "cutoff_roll", "key": "cdk12", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:42", "action": "literature_candidate", "key": "cdk4", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CDK4\""}
+{"time": "2026-09-13 15:41:42", "action": "cutoff_roll", "key": "cdk4", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:45", "action": "literature_candidate", "key": "cdk6", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CDK6\""}
+{"time": "2026-09-13 15:41:45", "action": "cutoff_roll", "key": "cdk6", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:48", "action": "literature_candidate", "key": "cdk7", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CDK7\""}
+{"time": "2026-09-13 15:41:48", "action": "cutoff_roll", "key": "cdk7", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:51", "action": "literature_candidate", "key": "cdk9", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CDK9\""}
+{"time": "2026-09-13 15:41:51", "action": "cutoff_roll", "key": "cdk9", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:55", "action": "literature_candidate", "key": "ceacam5", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CEACAM5\" OR \"cea\""}
+{"time": "2026-09-13 15:41:55", "action": "cutoff_roll", "key": "ceacam5", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:41:59", "action": "literature_candidate", "key": "chek1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CHEK1\" OR \"chk1\""}
+{"time": "2026-09-13 15:41:59", "action": "cutoff_roll", "key": "chek1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:04", "action": "literature_candidate", "key": "chek2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CHEK2\" OR \"chk2\""}
+{"time": "2026-09-13 15:42:04", "action": "cutoff_roll", "key": "chek2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:07", "action": "literature_candidate", "key": "cldn6", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CLDN6\" OR \"claudin 6\""}
+{"time": "2026-09-13 15:42:07", "action": "cutoff_roll", "key": "cldn6", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:11", "action": "literature_candidate", "key": "csf1r", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CSF1R\" OR \"csf-1r\""}
+{"time": "2026-09-13 15:42:11", "action": "cutoff_roll", "key": "csf1r", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:17", "action": "literature_candidate", "key": "ctla4", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"CTLA4\" OR \"ctla-4\""}
+{"time": "2026-09-13 15:42:17", "action": "cutoff_roll", "key": "ctla4", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:22", "action": "literature_candidate", "key": "ddr2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"DDR2\""}
+{"time": "2026-09-13 15:42:22", "action": "cutoff_roll", "key": "ddr2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:27", "action": "literature_candidate", "key": "dll3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"DLL3\""}
+{"time": "2026-09-13 15:42:27", "action": "cutoff_roll", "key": "dll3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:30", "action": "literature_candidate", "key": "dnmt1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"DNMT1\""}
+{"time": "2026-09-13 15:42:30", "action": "cutoff_roll", "key": "dnmt1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:33", "action": "literature_candidate", "key": "dnmt3a", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"DNMT3A\""}
+{"time": "2026-09-13 15:42:33", "action": "cutoff_roll", "key": "dnmt3a", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:43", "action": "literature_candidate", "key": "dot1l", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"DOT1L\""}
+{"time": "2026-09-13 15:42:44", "action": "cutoff_roll", "key": "dot1l", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:47", "action": "literature_candidate", "key": "egfr", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"EGFR\" OR \"her1\" OR \"erb-b\""}
+{"time": "2026-09-13 15:42:47", "action": "cutoff_roll", "key": "egfr", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:42:49", "action": "literature_candidate", "key": "enpp3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ENPP3\" OR \"cd203c\""}
+{"time": "2026-09-13 15:42:49", "action": "cutoff_roll", "key": "enpp3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:43:43", "action": "literature_candidate", "key": "entpd1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ENTPD1\" OR \"cd73\""}
+{"time": "2026-09-13 15:43:44", "action": "cutoff_roll", "key": "entpd1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:43:48", "action": "literature_candidate", "key": "erbb2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ERBB2\" OR \"her2\" OR \"her-2\" OR \"her2/neu\""}
+{"time": "2026-09-13 15:43:48", "action": "cutoff_roll", "key": "erbb2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:43:51", "action": "literature_candidate", "key": "erbb3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ERBB3\" OR \"her3\""}
+{"time": "2026-09-13 15:43:51", "action": "cutoff_roll", "key": "erbb3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:43:55", "action": "literature_candidate", "key": "erbb4", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ERBB4\" OR \"her4\""}
+{"time": "2026-09-13 15:43:55", "action": "cutoff_roll", "key": "erbb4", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:01", "action": "literature_candidate", "key": "esr1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ESR1\" OR \"erα\" OR \"雌激素受体\""}
+{"time": "2026-09-13 15:44:01", "action": "cutoff_roll", "key": "esr1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:05", "action": "literature_candidate", "key": "ezh2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"EZH2\""}
+{"time": "2026-09-13 15:44:05", "action": "cutoff_roll", "key": "ezh2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:08", "action": "literature_candidate", "key": "fasn", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"FASN\""}
+{"time": "2026-09-13 15:44:08", "action": "cutoff_roll", "key": "fasn", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:13", "action": "literature_candidate", "key": "fgfr1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"FGFR1\""}
+{"time": "2026-09-13 15:44:13", "action": "cutoff_roll", "key": "fgfr1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:18", "action": "literature_candidate", "key": "fgfr2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"FGFR2\""}
+{"time": "2026-09-13 15:44:18", "action": "cutoff_roll", "key": "fgfr2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:21", "action": "literature_candidate", "key": "fgfr3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"FGFR3\""}
+{"time": "2026-09-13 15:44:21", "action": "cutoff_roll", "key": "fgfr3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:25", "action": "literature_candidate", "key": "fgfr4", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"FGFR4\""}
+{"time": "2026-09-13 15:44:25", "action": "cutoff_roll", "key": "fgfr4", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:29", "action": "literature_candidate", "key": "flt3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"FLT3\""}
+{"time": "2026-09-13 15:44:29", "action": "cutoff_roll", "key": "flt3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:32", "action": "literature_candidate", "key": "folr1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"FOLR1\" OR \"frα\" OR \"叶酸受体α\""}
+{"time": "2026-09-13 15:44:32", "action": "cutoff_roll", "key": "folr1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:39", "action": "literature_candidate", "key": "gls", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"GLS\" OR \"glutaminase\" OR \"谷氨酰胺酶\""}
+{"time": "2026-09-13 15:44:39", "action": "cutoff_roll", "key": "gls", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:43", "action": "literature_candidate", "key": "gpc3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"GPC3\""}
+{"time": "2026-09-13 15:44:43", "action": "cutoff_roll", "key": "gpc3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:46", "action": "literature_candidate", "key": "gprc5d", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"GPRC5D\""}
+{"time": "2026-09-13 15:44:46", "action": "cutoff_roll", "key": "gprc5d", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:50", "action": "literature_candidate", "key": "havcr2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"HAVCR2\" OR \"tim-3\" OR \"tim3\""}
+{"time": "2026-09-13 15:44:50", "action": "cutoff_roll", "key": "havcr2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:54", "action": "literature_candidate", "key": "hdac1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"HDAC1\" OR \"hdac\""}
+{"time": "2026-09-13 15:44:54", "action": "cutoff_roll", "key": "hdac1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:44:59", "action": "literature_candidate", "key": "hdac6", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"HDAC6\""}
+{"time": "2026-09-13 15:44:59", "action": "cutoff_roll", "key": "hdac6", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:02", "action": "literature_candidate", "key": "hif1a", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"HIF1A\" OR \"hif-1α\""}
+{"time": "2026-09-13 15:45:02", "action": "cutoff_roll", "key": "hif1a", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:06", "action": "literature_candidate", "key": "hras", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"HRAS\" OR \"h-ras\""}
+{"time": "2026-09-13 15:45:06", "action": "cutoff_roll", "key": "hras", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:11", "action": "literature_candidate", "key": "idh1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"IDH1\""}
+{"time": "2026-09-13 15:45:11", "action": "cutoff_roll", "key": "idh1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:15", "action": "literature_candidate", "key": "idh2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"IDH2\""}
+{"time": "2026-09-13 15:45:15", "action": "cutoff_roll", "key": "idh2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:19", "action": "literature_candidate", "key": "ido1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"IDO1\" OR \"ido\""}
+{"time": "2026-09-13 15:45:19", "action": "cutoff_roll", "key": "ido1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:23", "action": "literature_candidate", "key": "igf1r", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"IGF1R\" OR \"igf-1r\""}
+{"time": "2026-09-13 15:45:23", "action": "cutoff_roll", "key": "igf1r", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:26", "action": "literature_candidate", "key": "il3ra", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"IL3RA\" OR \"cd123\""}
+{"time": "2026-09-13 15:45:26", "action": "cutoff_roll", "key": "il3ra", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:29", "action": "literature_candidate", "key": "jak1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"JAK1\""}
+{"time": "2026-09-13 15:45:29", "action": "cutoff_roll", "key": "jak1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:33", "action": "literature_candidate", "key": "jak2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"JAK2\""}
+{"time": "2026-09-13 15:45:33", "action": "cutoff_roll", "key": "jak2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:37", "action": "literature_candidate", "key": "kdm1a", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"KDM1A\" OR \"lsd1\""}
+{"time": "2026-09-13 15:45:37", "action": "cutoff_roll", "key": "kdm1a", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:42", "action": "literature_candidate", "key": "kdr", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"KDR\" OR \"vegfr2\" OR \"vegfr-2\""}
+{"time": "2026-09-13 15:45:42", "action": "cutoff_roll", "key": "kdr", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:47", "action": "literature_candidate", "key": "keap1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"KEAP1\""}
+{"time": "2026-09-13 15:45:47", "action": "cutoff_roll", "key": "keap1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:50", "action": "literature_candidate", "key": "kit", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"KIT\" OR \"c-kit\" OR \"cd117\""}
+{"time": "2026-09-13 15:45:50", "action": "cutoff_roll", "key": "kit", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:45:56", "action": "literature_candidate", "key": "klrc1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"KLRC1\" OR \"nkg2a\""}
+{"time": "2026-09-13 15:45:56", "action": "cutoff_roll", "key": "klrc1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:02", "action": "literature_candidate", "key": "kmt2a", "count": 18, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"KMT2A\" OR \"mll1\" OR \"mll\""}
+{"time": "2026-09-13 15:46:02", "action": "cutoff_roll", "key": "kmt2a", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:05", "action": "literature_candidate", "key": "lag3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"LAG3\" OR \"lag-3\""}
+{"time": "2026-09-13 15:46:05", "action": "cutoff_roll", "key": "lag3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:10", "action": "literature_candidate", "key": "ldha", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"LDHA\""}
+{"time": "2026-09-13 15:46:10", "action": "cutoff_roll", "key": "ldha", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:13", "action": "literature_candidate", "key": "map2k1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MAP2K1\" OR \"mek1\""}
+{"time": "2026-09-13 15:46:13", "action": "cutoff_roll", "key": "map2k1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:17", "action": "literature_candidate", "key": "map2k2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MAP2K2\" OR \"mek2\""}
+{"time": "2026-09-13 15:46:17", "action": "cutoff_roll", "key": "map2k2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:21", "action": "literature_candidate", "key": "map4k1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MAP4K1\" OR \"hpk1\""}
+{"time": "2026-09-13 15:46:21", "action": "cutoff_roll", "key": "map4k1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:24", "action": "literature_candidate", "key": "mat2a", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MAT2A\""}
+{"time": "2026-09-13 15:46:24", "action": "cutoff_roll", "key": "mat2a", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:28", "action": "literature_candidate", "key": "mcl1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MCL1\" OR \"mcl-1\""}
+{"time": "2026-09-13 15:46:28", "action": "cutoff_roll", "key": "mcl1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:37", "action": "literature_candidate", "key": "mdm2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MDM2\""}
+{"time": "2026-09-13 15:46:37", "action": "cutoff_roll", "key": "mdm2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:40", "action": "literature_candidate", "key": "met", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MET\" OR \"c-met\" OR \"hgfr\""}
+{"time": "2026-09-13 15:46:40", "action": "cutoff_roll", "key": "met", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:43", "action": "literature_candidate", "key": "ms4a1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MS4A1\" OR \"cd20\""}
+{"time": "2026-09-13 15:46:43", "action": "cutoff_roll", "key": "ms4a1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:46", "action": "literature_candidate", "key": "msln", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MSLN\" OR \"mesothelin\" OR \"间皮素\""}
+{"time": "2026-09-13 15:46:46", "action": "cutoff_roll", "key": "msln", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:50", "action": "literature_candidate", "key": "mtor", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MTOR\" OR \"m-tor\""}
+{"time": "2026-09-13 15:46:50", "action": "cutoff_roll", "key": "mtor", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:54", "action": "literature_candidate", "key": "muc1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MUC1\""}
+{"time": "2026-09-13 15:46:54", "action": "cutoff_roll", "key": "muc1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:46:58", "action": "literature_candidate", "key": "myc", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MYC\" OR \"c-myc\""}
+{"time": "2026-09-13 15:46:58", "action": "cutoff_roll", "key": "myc", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:11", "action": "literature_candidate", "key": "mycn", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"MYCN\" OR \"n-myc\""}
+{"time": "2026-09-13 15:47:11", "action": "cutoff_roll", "key": "mycn", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:16", "action": "literature_candidate", "key": "nectin4", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-09-12", "query": "\"NECTIN4\""}
+{"time": "2026-09-13 15:47:16", "action": "cutoff_roll", "key": "nectin4", "from": "2026-09-12", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:22", "action": "literature_candidate", "key": "nf1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"NF1\" OR \"神经纤维瘤病1型\""}
+{"time": "2026-09-13 15:47:22", "action": "cutoff_roll", "key": "nf1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:26", "action": "literature_candidate", "key": "nfe2l2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"NFE2L2\" OR \"nrf2\""}
+{"time": "2026-09-13 15:47:26", "action": "cutoff_roll", "key": "nfe2l2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:29", "action": "literature_candidate", "key": "notch1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"NOTCH1\""}
+{"time": "2026-09-13 15:47:29", "action": "cutoff_roll", "key": "notch1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:32", "action": "literature_candidate", "key": "nras", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"NRAS\" OR \"n-ras\""}
+{"time": "2026-09-13 15:47:32", "action": "cutoff_roll", "key": "nras", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:39", "action": "literature_candidate", "key": "ntrk1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"NTRK1\" OR \"trka\""}
+{"time": "2026-09-13 15:47:39", "action": "cutoff_roll", "key": "ntrk1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:42", "action": "literature_candidate", "key": "ntrk2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"NTRK2\" OR \"trkb\""}
+{"time": "2026-09-13 15:47:42", "action": "cutoff_roll", "key": "ntrk2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:45", "action": "literature_candidate", "key": "ntrk3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"NTRK3\" OR \"trkc\""}
+{"time": "2026-09-13 15:47:45", "action": "cutoff_roll", "key": "ntrk3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:48", "action": "literature_candidate", "key": "parp1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PARP1\" OR \"parp\""}
+{"time": "2026-09-13 15:47:48", "action": "cutoff_roll", "key": "parp1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:52", "action": "literature_candidate", "key": "parp2", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PARP2\""}
+{"time": "2026-09-13 15:47:52", "action": "cutoff_roll", "key": "parp2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:47:56", "action": "literature_candidate", "key": "pdcd1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PDCD1\" OR \"pd-1\" OR \"pd1\""}
+{"time": "2026-09-13 15:47:56", "action": "cutoff_roll", "key": "pdcd1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:01", "action": "literature_candidate", "key": "pdcd1lg2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PDCD1LG2\" OR \"pd-l2\""}
+{"time": "2026-09-13 15:48:01", "action": "cutoff_roll", "key": "pdcd1lg2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:05", "action": "literature_candidate", "key": "pdgfra", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PDGFRA\" OR \"pdgfr-a\""}
+{"time": "2026-09-13 15:48:05", "action": "cutoff_roll", "key": "pdgfra", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:08", "action": "literature_candidate", "key": "pdgfrb", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PDGFRB\" OR \"pdgfr-b\""}
+{"time": "2026-09-13 15:48:08", "action": "cutoff_roll", "key": "pdgfrb", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:11", "action": "literature_candidate", "key": "pik3ca", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PIK3CA\" OR \"pi3kα\" OR \"pi3ka\" OR \"pi3k\""}
+{"time": "2026-09-13 15:48:12", "action": "cutoff_roll", "key": "pik3ca", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:14", "action": "literature_candidate", "key": "pik3cb", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PIK3CB\" OR \"pi3kβ\""}
+{"time": "2026-09-13 15:48:14", "action": "cutoff_roll", "key": "pik3cb", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:17", "action": "literature_candidate", "key": "plk1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PLK1\""}
+{"time": "2026-09-13 15:48:17", "action": "cutoff_roll", "key": "plk1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:21", "action": "literature_candidate", "key": "plk4", "count": 19, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PLK4\""}
+{"time": "2026-09-13 15:48:21", "action": "cutoff_roll", "key": "plk4", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:27", "action": "literature_candidate", "key": "polq", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"POLQ\" OR \"polθ\" OR \"pol theta\""}
+{"time": "2026-09-13 15:48:28", "action": "cutoff_roll", "key": "polq", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:31", "action": "literature_candidate", "key": "porcn", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PORCN\""}
+{"time": "2026-09-13 15:48:31", "action": "cutoff_roll", "key": "porcn", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:34", "action": "literature_candidate", "key": "prkdc", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PRKDC\" OR \"dna-pk\" OR \"dna-pkcs\""}
+{"time": "2026-09-13 15:48:34", "action": "cutoff_roll", "key": "prkdc", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:37", "action": "literature_candidate", "key": "prmt5", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PRMT5\""}
+{"time": "2026-09-13 15:48:37", "action": "cutoff_roll", "key": "prmt5", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:41", "action": "literature_candidate", "key": "pten", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"PTEN\""}
+{"time": "2026-09-13 15:48:41", "action": "cutoff_roll", "key": "pten", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:46", "action": "literature_candidate", "key": "raf1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"RAF1\" OR \"c-raf\""}
+{"time": "2026-09-13 15:48:46", "action": "cutoff_roll", "key": "raf1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:52", "action": "literature_candidate", "key": "ret", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"RET\""}
+{"time": "2026-09-13 15:48:52", "action": "cutoff_roll", "key": "ret", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:56", "action": "literature_candidate", "key": "ror1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ROR1\""}
+{"time": "2026-09-13 15:48:56", "action": "cutoff_roll", "key": "ror1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:48:58", "action": "literature_candidate", "key": "ros1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"ROS1\""}
+{"time": "2026-09-13 15:48:58", "action": "cutoff_roll", "key": "ros1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:01", "action": "literature_candidate", "key": "sez6", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SEZ6\""}
+{"time": "2026-09-13 15:49:01", "action": "cutoff_roll", "key": "sez6", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:04", "action": "literature_candidate", "key": "sirpa", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SIRPA\" OR \"sirpα\""}
+{"time": "2026-09-13 15:49:04", "action": "cutoff_roll", "key": "sirpa", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:07", "action": "literature_candidate", "key": "slc34a2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SLC34A2\" OR \"napi2b\""}
+{"time": "2026-09-13 15:49:07", "action": "cutoff_roll", "key": "slc34a2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:10", "action": "literature_candidate", "key": "smarca2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SMARCA2\" OR \"brm\""}
+{"time": "2026-09-13 15:49:10", "action": "cutoff_roll", "key": "smarca2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:15", "action": "literature_candidate", "key": "smarca4", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SMARCA4\" OR \"brg1\""}
+{"time": "2026-09-13 15:49:15", "action": "cutoff_roll", "key": "smarca4", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:19", "action": "literature_candidate", "key": "smo", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SMO\" OR \"smoothened\""}
+{"time": "2026-09-13 15:49:19", "action": "cutoff_roll", "key": "smo", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:22", "action": "literature_candidate", "key": "sos1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SOS1\""}
+{"time": "2026-09-13 15:49:22", "action": "cutoff_roll", "key": "sos1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:24", "action": "literature_candidate", "key": "src", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"SRC\" OR \"c-src\""}
+{"time": "2026-09-13 15:49:24", "action": "cutoff_roll", "key": "src", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:27", "action": "literature_candidate", "key": "stat3", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"STAT3\""}
+{"time": "2026-09-13 15:49:27", "action": "cutoff_roll", "key": "stat3", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:30", "action": "literature_candidate", "key": "sting1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"STING1\" OR \"sting\" OR \"tmem173\""}
+{"time": "2026-09-13 15:49:30", "action": "cutoff_roll", "key": "sting1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:35", "action": "literature_candidate", "key": "tacstd2", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"TACSTD2\" OR \"trop2\" OR \"trop-2\""}
+{"time": "2026-09-13 15:49:35", "action": "cutoff_roll", "key": "tacstd2", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:50", "action": "literature_candidate", "key": "tigit", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"TIGIT\""}
+{"time": "2026-09-13 15:49:50", "action": "cutoff_roll", "key": "tigit", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:54", "action": "literature_candidate", "key": "tnfrsf17", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"TNFRSF17\" OR \"bcma\""}
+{"time": "2026-09-13 15:49:54", "action": "cutoff_roll", "key": "tnfrsf17", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:49:57", "action": "literature_candidate", "key": "tp53", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"TP53\" OR \"p53\""}
+{"time": "2026-09-13 15:49:57", "action": "cutoff_roll", "key": "tp53", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:50:00", "action": "literature_candidate", "key": "usp1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"USP1\""}
+{"time": "2026-09-13 15:50:00", "action": "cutoff_roll", "key": "usp1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:50:03", "action": "literature_candidate", "key": "vsir", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"VSIR\" OR \"vista\""}
+{"time": "2026-09-13 15:50:03", "action": "cutoff_roll", "key": "vsir", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:50:08", "action": "literature_candidate", "key": "vtcn1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"VTCN1\" OR \"b7-h4\""}
+{"time": "2026-09-13 15:50:08", "action": "cutoff_roll", "key": "vtcn1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:50:11", "action": "literature_candidate", "key": "wee1", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"WEE1\""}
+{"time": "2026-09-13 15:50:11", "action": "cutoff_roll", "key": "wee1", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:50:15", "action": "literature_candidate", "key": "wrn", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"WRN\""}
+{"time": "2026-09-13 15:50:15", "action": "cutoff_roll", "key": "wrn", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 15:50:19", "action": "literature_candidate", "key": "xiap", "count": 20, "found": 20, "source": "Europe PMC", "since": "2026-08-04", "query": "\"XIAP\""}
+{"time": "2026-09-13 15:50:19", "action": "cutoff_roll", "key": "xiap", "from": "2026-08-04", "to": "2026-09-13"}
+{"time": "2026-09-13 16:04:24", "action": "literature_update", "key": "kras_g12c", "entry_id": "E15", "cid": "cand_20260913_004", "pmid": "42607542", "via": "ai", "archived": "corpus/primary/42607542.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:04:34", "action": "literature_update", "key": "kras_g12c", "entry_id": "E16", "cid": "cand_20260913_005", "pmid": "42720810", "via": "ai", "archived": "corpus/primary/42720810.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:04:38", "action": "literature_update", "key": "kras_g12c", "entry_id": "E17", "cid": "cand_20260913_006", "pmid": "42726935", "via": "ai", "archived": "corpus/primary/42726935.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:04:55", "action": "literature_update", "key": "kras_g12c", "entry_id": "E18", "cid": "cand_20260913_008", "pmid": "42329099", "via": "ai", "archived": "corpus/primary/42329099.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:05:10", "action": "literature_update", "key": "kras_g12c", "entry_id": "E19", "cid": "cand_20260913_009", "pmid": "42593915", "via": "ai", "archived": "corpus/primary/42593915.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:05:22", "action": "literature_update", "key": "kras_g12c", "entry_id": "E20", "cid": "cand_20260913_011", "pmid": "42082482", "via": "ai", "archived": "corpus/primary/42082482.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:05:31", "action": "literature_update", "key": "kras_g12c", "entry_id": "E21", "cid": "cand_20260913_012", "pmid": "42258763", "via": "ai", "archived": "corpus/primary/42258763.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:05:35", "action": "literature_update", "key": "kras_g12c", "entry_id": "E22", "cid": "cand_20260913_013", "pmid": "41735640", "via": "ai", "archived": "corpus/primary/41735640.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:05:39", "action": "literature_update", "key": "kras_g12c", "entry_id": "E23", "cid": "cand_20260913_014", "pmid": "42688109", "via": "ai", "archived": "corpus/primary/42688109.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:05:49", "action": "literature_update", "key": "kras_g12c", "entry_id": "E24", "cid": "cand_20260913_015", "pmid": "41670434", "via": "ai", "archived": "corpus/primary/41670434.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:05:57", "action": "literature_update", "key": "kras_g12c", "entry_id": "E25", "cid": "cand_20260913_016", "pmid": "42500683", "via": "ai", "archived": "corpus/primary/42500683.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:06:07", "action": "literature_update", "key": "kras_g12c", "entry_id": "E26", "cid": "cand_20260913_017", "pmid": "42022579", "via": "ai", "archived": "corpus/primary/42022579.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:06:18", "action": "literature_update", "key": "kras_g12c", "entry_id": "E27", "cid": "cand_20260913_018", "pmid": "41786688", "via": "ai", "archived": "corpus/primary/41786688.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:06:27", "action": "literature_update", "key": "kras_g12c", "entry_id": "E28", "cid": "cand_20260913_019", "pmid": "42641173", "via": "ai", "archived": "corpus/primary/42641173.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:06:31", "action": "literature_ai_review", "key": "kras_g12c", "reviewed": 17, "approved": 14, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:07:02", "action": "literature_update", "key": "shp2", "entry_id": "E22", "cid": "cand_20260913_002", "pmid": "42466850", "via": "ai", "archived": "corpus/primary/42466850.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:07:04", "action": "literature_ai_review", "key": "shp2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:07:15", "action": "literature_update", "key": "cldn18_2", "entry_id": "E15", "cid": "cand_20260913_001", "pmid": "42645365", "via": "ai", "archived": "corpus/primary/42645365.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:07:25", "action": "literature_update", "key": "cldn18_2", "entry_id": "E16", "cid": "cand_20260913_002", "pmid": "41821611", "via": "ai", "archived": "corpus/primary/41821611.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:07:32", "action": "literature_update", "key": "cldn18_2", "entry_id": "E17", "cid": "cand_20260913_003", "pmid": "41734398", "via": "ai", "archived": "corpus/primary/41734398.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:07:32", "action": "literature_ai_review", "key": "cldn18_2", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:07:40", "action": "literature_update", "key": "abl1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42707602", "via": "ai", "archived": "corpus/primary/42707602.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:07:52", "action": "literature_ai_review", "key": "abl1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:08:04", "action": "literature_update", "key": "adora2a", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42666453", "via": "ai", "archived": "corpus/primary/42666453.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:08:04", "action": "literature_ai_review", "key": "adora2a", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:08:11", "action": "literature_update", "key": "akt1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42474152", "via": "ai", "archived": "corpus/primary/42474152.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:08:26", "action": "literature_ai_review", "key": "akt1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:08:43", "action": "literature_update", "key": "akt2", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42531596", "via": "ai", "archived": "corpus/primary/42531596.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:08:43", "action": "literature_ai_review", "key": "akt2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:08:47", "action": "literature_update", "key": "alk", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:09:09", "action": "literature_ai_review", "key": "alk", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:09:15", "action": "literature_ai_review", "key": "ar", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:09:18", "action": "literature_update", "key": "arid1a", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42694877", "via": "ai", "archived": "corpus/primary/42694877.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:09:25", "action": "literature_ai_review", "key": "arid1a", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:09:31", "action": "literature_update", "key": "atm", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42725421", "via": "ai", "archived": "corpus/primary/42725421.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:09:35", "action": "literature_ai_review", "key": "atm", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:09:44", "action": "literature_update", "key": "atr", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42606126", "via": "ai", "archived": "corpus/primary/42606126.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:09:54", "action": "literature_ai_review", "key": "atr", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:10:21", "action": "literature_update", "key": "aurka", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42678049", "via": "ai", "archived": "corpus/primary/42678049.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:10:22", "action": "literature_ai_review", "key": "aurka", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:10:43", "action": "literature_update", "key": "aurkb", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42579797", "via": "ai", "archived": "corpus/primary/42579797.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:10:51", "action": "literature_ai_review", "key": "aurkb", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:11:01", "action": "literature_update", "key": "axl", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42704216", "via": "ai", "archived": "corpus/primary/42704216.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:11:03", "action": "literature_ai_review", "key": "axl", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:11:15", "action": "literature_update", "key": "bcl2", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42704559", "via": "ai", "archived": "corpus/primary/42704559.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:11:24", "action": "literature_ai_review", "key": "bcl2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:11:36", "action": "literature_update", "key": "bcl2l1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42710618", "via": "ai", "archived": "corpus/primary/42710618.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:11:38", "action": "literature_ai_review", "key": "bcl2l1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:11:46", "action": "literature_update", "key": "birc5", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42638483", "via": "ai", "archived": "corpus/primary/42638483.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:11:50", "action": "literature_ai_review", "key": "birc5", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:11:55", "action": "literature_update", "key": "braf", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42671662", "via": "ai", "archived": "corpus/primary/42671662.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:12:12", "action": "literature_ai_review", "key": "braf", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:12:20", "action": "literature_update", "key": "brd4", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:12:29", "action": "literature_ai_review", "key": "brd4", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:12:36", "action": "literature_update", "key": "btk", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42678527", "via": "ai", "archived": "corpus/primary/42678527.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:13:00", "action": "literature_ai_review", "key": "btk", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:13:15", "action": "literature_update", "key": "ccnd1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42055230", "via": "ai", "archived": "corpus/primary/42055230.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:13:24", "action": "literature_ai_review", "key": "ccnd1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:13:43", "action": "literature_update", "key": "ccne1", "entry_id": "E4", "cid": "cand_20260913_003", "pmid": "42086671", "via": "ai", "archived": "corpus/primary/42086671.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:13:43", "action": "literature_ai_review", "key": "ccne1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:13:51", "action": "literature_update", "key": "cd19", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42699253", "via": "ai", "archived": "corpus/primary/42699253.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:13:51", "action": "literature_ai_review", "key": "cd19", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:14:03", "action": "literature_update", "key": "cd22", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42613350", "via": "ai", "archived": "corpus/primary/42613350.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:14:03", "action": "literature_ai_review", "key": "cd22", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "abl1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42575681", "via": "ai", "archived": "corpus/primary/42575681.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "abl1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42403636", "via": "ai", "archived": "corpus/primary/42403636.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "akt1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42721895", "via": "ai", "archived": "corpus/primary/42721895.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "alk", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42698585", "via": "ai", "archived": "corpus/primary/42698585.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "alk", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42616237", "via": "ai", "archived": "corpus/primary/42616237.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "arid1a", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "atr", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42705047", "via": "ai", "archived": "corpus/primary/42705047.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "aurkb", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42504587", "via": "ai", "archived": "corpus/primary/42504587.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "bcl2", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42556024", "via": "ai", "archived": "corpus/primary/42556024.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "birc5", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42451651", "via": "ai", "archived": "corpus/primary/42451651.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "braf", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42692535", "via": "ai", "archived": "corpus/primary/42692535.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "braf", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42689560", "via": "ai", "archived": "corpus/primary/42689560.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "brd4", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42695248", "via": "ai", "archived": "corpus/primary/42695248.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "btk", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42678624", "via": "ai", "archived": "corpus/primary/42678624.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:17:46", "action": "literature_update", "key": "ccnd1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42302909", "via": "ai", "archived": "corpus/primary/42302909.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:18:02", "action": "literature_update", "key": "cd274", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42616478", "via": "ai", "archived": "corpus/primary/42616478.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:18:14", "action": "literature_update", "key": "cd274", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42636443", "via": "ai", "archived": "corpus/primary/42636443.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:18:28", "action": "literature_update", "key": "cd274", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42701943", "via": "ai", "archived": "corpus/primary/42701943.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:18:28", "action": "literature_ai_review", "key": "cd274", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:18:35", "action": "literature_update", "key": "cd276", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42566245", "via": "ai", "archived": "corpus/primary/42566245.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:18:56", "action": "literature_ai_review", "key": "cd276", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:19:04", "action": "literature_update", "key": "cd33", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42680202", "via": "ai", "archived": "corpus/primary/42680202.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:19:17", "action": "literature_update", "key": "cd33", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42688360", "via": "ai", "archived": "corpus/primary/42688360.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:19:22", "action": "literature_update", "key": "cd33", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42613350", "via": "ai", "archived": "corpus/primary/42613350.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:19:22", "action": "literature_ai_review", "key": "cd33", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:19:29", "action": "literature_update", "key": "cd47", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42649927", "via": "ai", "archived": "corpus/primary/42649927.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:19:34", "action": "literature_update", "key": "cd47", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42667153", "via": "ai", "archived": "corpus/primary/42667153.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:19:38", "action": "literature_update", "key": "cd47", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:19:38", "action": "literature_ai_review", "key": "cd47", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:19:51", "action": "literature_ai_review", "key": "cdc7", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:19:56", "action": "literature_update", "key": "cdk12", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "41814851", "via": "ai", "archived": "corpus/primary/41814851.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:20:04", "action": "literature_update", "key": "cdk12", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42625328", "via": "ai", "archived": "corpus/primary/42625328.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:20:05", "action": "literature_ai_review", "key": "cdk12", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:20:31", "action": "literature_ai_review", "key": "cdk4", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:20:42", "action": "literature_update", "key": "cdk6", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:20:49", "action": "literature_update", "key": "cdk6", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42667598", "via": "ai", "archived": "corpus/primary/42667598.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:20:49", "action": "literature_ai_review", "key": "cdk6", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:20:57", "action": "literature_update", "key": "cdk7", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42635915", "via": "ai", "archived": "corpus/primary/42635915.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:21:05", "action": "literature_update", "key": "cdk7", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42500561", "via": "ai", "archived": "corpus/primary/42500561.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:21:05", "action": "literature_ai_review", "key": "cdk7", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:21:10", "action": "literature_update", "key": "cdk9", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42627861", "via": "ai", "archived": "corpus/primary/42627861.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:21:17", "action": "literature_update", "key": "cdk9", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:21:25", "action": "literature_update", "key": "cdk9", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42542216", "via": "ai", "archived": "corpus/primary/42542216.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:21:25", "action": "literature_ai_review", "key": "cdk9", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:22:06", "action": "literature_update", "key": "ceacam5", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42614083", "via": "ai", "archived": "corpus/primary/42614083.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:22:06", "action": "literature_ai_review", "key": "ceacam5", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:22:14", "action": "literature_update", "key": "chek1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42083788", "via": "ai", "archived": "corpus/primary/42083788.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:22:21", "action": "literature_update", "key": "chek1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42457651", "via": "ai", "archived": "corpus/primary/42457651.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:22:27", "action": "literature_ai_review", "key": "chek1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:22:57", "action": "literature_update", "key": "cd274", "entry_id": "E8", "cid": "cand_20260913_004", "pmid": "42715365", "via": "ai", "archived": "corpus/primary/42715365.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:23:06", "action": "literature_update", "key": "cd274", "entry_id": "E9", "cid": "cand_20260913_005", "pmid": "42716706", "via": "ai", "archived": "corpus/primary/42716706.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:23:10", "action": "literature_update", "key": "cd274", "entry_id": "E10", "cid": "cand_20260913_006", "pmid": "42724816", "via": "ai", "archived": "corpus/primary/42724816.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:23:10", "action": "literature_ai_review", "key": "cd274", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:23:38", "action": "literature_update", "key": "cd276", "entry_id": "E6", "cid": "cand_20260913_004", "pmid": "42525538", "via": "ai", "archived": "corpus/primary/42525538.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:23:38", "action": "literature_ai_review", "key": "cd276", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:23:48", "action": "literature_update", "key": "cd33", "entry_id": "E8", "cid": "cand_20260913_004", "pmid": "42592083", "via": "ai", "archived": "corpus/primary/42592083.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:24:04", "action": "literature_update", "key": "cd33", "entry_id": "E9", "cid": "cand_20260913_006", "pmid": "42643310", "via": "ai", "archived": "corpus/primary/42643310.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:24:04", "action": "literature_ai_review", "key": "cd33", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:24:09", "action": "literature_ai_review", "key": "cd47", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:24:20", "action": "literature_update", "key": "cdc7", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42642404", "via": "ai", "archived": "corpus/primary/42642404.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:24:24", "action": "literature_ai_review", "key": "cdc7", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:24:34", "action": "literature_update", "key": "cdk12", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "42686681", "via": "ai", "archived": "corpus/primary/42686681.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:24:36", "action": "literature_ai_review", "key": "cdk12", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:24:43", "action": "literature_update", "key": "cdk4", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42667265", "via": "ai", "archived": "corpus/primary/42667265.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:24:50", "action": "literature_ai_review", "key": "cdk4", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:24:57", "action": "literature_update", "key": "cdk6", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "42700291", "via": "ai", "archived": "corpus/primary/42700291.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:25:02", "action": "literature_update", "key": "cdk6", "entry_id": "E8", "cid": "cand_20260913_005", "pmid": "42532287", "via": "ai", "archived": "corpus/primary/42532287.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:25:02", "action": "literature_ai_review", "key": "cdk6", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:25:12", "action": "literature_update", "key": "cdk7", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "42624930", "via": "ai", "archived": "corpus/primary/42624930.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:25:14", "action": "literature_ai_review", "key": "cdk7", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:25:39", "action": "literature_update", "key": "cdk9", "entry_id": "E8", "cid": "cand_20260913_006", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:25:39", "action": "literature_ai_review", "key": "cdk9", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:26:06", "action": "literature_ai_review", "key": "ceacam5", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:26:17", "action": "literature_update", "key": "chek1", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "42314651", "via": "ai", "archived": "corpus/primary/42314651.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:26:21", "action": "literature_update", "key": "chek1", "entry_id": "E8", "cid": "cand_20260913_005", "pmid": "42330574", "via": "ai", "archived": "corpus/primary/42330574.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:26:21", "action": "literature_ai_review", "key": "chek1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:27:04", "action": "literature_update", "key": "chek2", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:27:04", "action": "literature_ai_review", "key": "chek2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:27:10", "action": "literature_update", "key": "cldn6", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42145029", "via": "ai", "archived": "corpus/primary/42145029.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:27:17", "action": "literature_update", "key": "cldn6", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42259433", "via": "ai", "archived": "corpus/primary/42259433.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:27:24", "action": "literature_update", "key": "cldn6", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42072801", "via": "ai", "archived": "corpus/primary/42072801.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:27:24", "action": "literature_ai_review", "key": "cldn6", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:27:45", "action": "literature_update", "key": "csf1r", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "41770790", "via": "ai", "archived": "corpus/primary/41770790.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:27:47", "action": "literature_ai_review", "key": "csf1r", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:28:04", "action": "literature_ai_review", "key": "ctla4", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:28:13", "action": "literature_update", "key": "ddr2", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42722254", "via": "ai", "archived": "corpus/primary/42722254.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:28:14", "action": "literature_ai_review", "key": "ddr2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:28:28", "action": "literature_update", "key": "dll3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:28:31", "action": "literature_update", "key": "dll3", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42722443", "via": "ai", "archived": "corpus/primary/42722443.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:28:39", "action": "literature_update", "key": "dll3", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42656227", "via": "ai", "archived": "corpus/primary/42656227.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:28:39", "action": "literature_ai_review", "key": "dll3", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:28:48", "action": "literature_update", "key": "dnmt1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42667153", "via": "ai", "archived": "corpus/primary/42667153.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:28:58", "action": "literature_ai_review", "key": "dnmt1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:29:09", "action": "literature_update", "key": "dnmt3a", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42640801", "via": "ai", "archived": "corpus/primary/42640801.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:29:16", "action": "literature_ai_review", "key": "dnmt3a", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:29:22", "action": "literature_update", "key": "dot1l", "entry_id": "E4", "cid": "cand_20260913_002", "pmid": "42587807", "via": "ai", "archived": "corpus/primary/42587807.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:29:24", "action": "literature_ai_review", "key": "dot1l", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:29:32", "action": "literature_update", "key": "egfr", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42327455", "via": "ai", "archived": "corpus/primary/42327455.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:29:45", "action": "literature_update", "key": "egfr", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42575475", "via": "ai", "archived": "corpus/primary/42575475.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:29:52", "action": "literature_update", "key": "egfr", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42656146", "via": "ai", "archived": "corpus/primary/42656146.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:29:52", "action": "literature_ai_review", "key": "egfr", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:30:02", "action": "literature_update", "key": "enpp3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:30:07", "action": "literature_ai_review", "key": "enpp3", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:30:18", "action": "literature_ai_review", "key": "entpd1", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:30:38", "action": "literature_update", "key": "erbb2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42634843", "via": "ai", "archived": "corpus/primary/42634843.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:30:44", "action": "literature_update", "key": "erbb2", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42415319", "via": "ai", "archived": "corpus/primary/42415319.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:30:52", "action": "literature_update", "key": "erbb2", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42199180", "via": "ai", "archived": "corpus/primary/42199180.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:30:52", "action": "literature_ai_review", "key": "erbb2", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:30:59", "action": "literature_update", "key": "erbb3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42667756", "via": "ai", "archived": "corpus/primary/42667756.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:31:08", "action": "literature_update", "key": "erbb3", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "41945392", "via": "ai", "archived": "corpus/primary/41945392.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:31:08", "action": "literature_ai_review", "key": "erbb3", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:31:17", "action": "literature_update", "key": "erbb4", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42481500", "via": "ai", "archived": "corpus/primary/42481500.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:31:19", "action": "literature_ai_review", "key": "erbb4", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:31:26", "action": "literature_ai_review", "key": "esr1", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:31:35", "action": "literature_update", "key": "ezh2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42725405", "via": "ai", "archived": "corpus/primary/42725405.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:31:41", "action": "literature_update", "key": "ezh2", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42547267", "via": "ai", "archived": "corpus/primary/42547267.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:31:49", "action": "literature_update", "key": "ezh2", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42647107", "via": "ai", "archived": "corpus/primary/42647107.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:31:49", "action": "literature_ai_review", "key": "ezh2", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:31:58", "action": "literature_update", "key": "fasn", "entry_id": "E4", "cid": "cand_20260913_003", "pmid": "42710241", "via": "ai", "archived": "corpus/primary/42710241.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:31:58", "action": "literature_ai_review", "key": "fasn", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:32:09", "action": "literature_update", "key": "fgfr1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42713707", "via": "ai", "archived": "corpus/primary/42713707.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:32:22", "action": "literature_update", "key": "fgfr1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42721551", "via": "ai", "archived": "corpus/primary/42721551.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:32:22", "action": "literature_ai_review", "key": "fgfr1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:32:33", "action": "literature_update", "key": "fgfr2", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42675086", "via": "ai", "archived": "corpus/primary/42675086.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:32:42", "action": "literature_update", "key": "fgfr2", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42579931", "via": "ai", "archived": "corpus/primary/42579931.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:32:42", "action": "literature_ai_review", "key": "fgfr2", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:32:53", "action": "literature_update", "key": "fgfr3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42717171", "via": "ai", "archived": "corpus/primary/42717171.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:33:03", "action": "literature_update", "key": "fgfr3", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42653475", "via": "ai", "archived": "corpus/primary/42653475.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:33:03", "action": "literature_ai_review", "key": "fgfr3", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:33:08", "action": "literature_update", "key": "fgfr4", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42603241", "via": "ai", "archived": "corpus/primary/42603241.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:33:13", "action": "literature_update", "key": "fgfr4", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42510988", "via": "ai", "archived": "corpus/primary/42510988.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:33:17", "action": "literature_update", "key": "fgfr4", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42617725", "via": "ai", "archived": "corpus/primary/42617725.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:33:17", "action": "literature_ai_review", "key": "fgfr4", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:33:22", "action": "literature_update", "key": "flt3", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42696088", "via": "ai", "archived": "corpus/primary/42696088.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:33:29", "action": "literature_ai_review", "key": "flt3", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:33:48", "action": "literature_update", "key": "folr1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42565327", "via": "ai", "archived": "corpus/primary/42565327.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:33:58", "action": "literature_update", "key": "folr1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42550590", "via": "ai", "archived": "corpus/primary/42550590.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:34:11", "action": "literature_update", "key": "folr1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42598557", "via": "ai", "archived": "corpus/primary/42598557.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:34:11", "action": "literature_ai_review", "key": "folr1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:34:31", "action": "literature_update", "key": "gls", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42678191", "via": "ai", "archived": "corpus/primary/42678191.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:34:44", "action": "literature_update", "key": "gls", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42646313", "via": "ai", "archived": "corpus/primary/42646313.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:34:44", "action": "literature_ai_review", "key": "gls", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:34:55", "action": "literature_update", "key": "gpc3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42704127", "via": "ai", "archived": "corpus/primary/42704127.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:35:04", "action": "literature_update", "key": "gpc3", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42714869", "via": "ai", "archived": "corpus/primary/42714869.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:35:15", "action": "literature_update", "key": "gpc3", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42575980", "via": "ai", "archived": "corpus/primary/42575980.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:35:15", "action": "literature_ai_review", "key": "gpc3", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:35:20", "action": "literature_update", "key": "gprc5d", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42675812", "via": "ai", "archived": "corpus/primary/42675812.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:35:41", "action": "literature_update", "key": "gprc5d", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42679119", "via": "ai", "archived": "corpus/primary/42679119.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:35:41", "action": "literature_ai_review", "key": "gprc5d", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:35:48", "action": "literature_update", "key": "havcr2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42358835", "via": "ai", "archived": "corpus/primary/42358835.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:35:57", "action": "literature_update", "key": "havcr2", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:35:59", "action": "literature_ai_review", "key": "havcr2", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:36:14", "action": "literature_update", "key": "hdac1", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42582886", "via": "ai", "archived": "corpus/primary/42582886.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:36:14", "action": "literature_ai_review", "key": "hdac1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:36:20", "action": "literature_ai_review", "key": "hdac6", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:36:25", "action": "literature_ai_review", "key": "hif1a", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:36:55", "action": "literature_ai_review", "key": "hras", "reviewed": 3, "approved": 0, "held": 2, "errors": 1}
+{"time": "2026-09-13 16:37:02", "action": "literature_update", "key": "idh1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42717521", "via": "ai", "archived": "corpus/primary/42717521.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:37:07", "action": "literature_update", "key": "idh1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:37:16", "action": "literature_update", "key": "idh1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42605414", "via": "ai", "archived": "corpus/primary/42605414.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:37:16", "action": "literature_ai_review", "key": "idh1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:37:24", "action": "literature_update", "key": "idh2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42611707", "via": "ai", "archived": "corpus/primary/42611707.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:37:27", "action": "literature_ai_review", "key": "idh2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:37:41", "action": "literature_update", "key": "ido1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42534262", "via": "ai", "archived": "corpus/primary/42534262.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:37:46", "action": "literature_update", "key": "ido1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42713131", "via": "ai", "archived": "corpus/primary/42713131.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:37:46", "action": "literature_ai_review", "key": "ido1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:37:53", "action": "literature_update", "key": "igf1r", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42664786", "via": "ai", "archived": "corpus/primary/42664786.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:38:00", "action": "literature_update", "key": "igf1r", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42095258", "via": "ai", "archived": "corpus/primary/42095258.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:38:03", "action": "literature_ai_review", "key": "igf1r", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:38:21", "action": "literature_update", "key": "il3ra", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:38:32", "action": "literature_update", "key": "il3ra", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42257293", "via": "ai", "archived": "corpus/primary/42257293.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:38:34", "action": "literature_ai_review", "key": "il3ra", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:38:39", "action": "literature_ai_review", "key": "jak1", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:38:45", "action": "literature_update", "key": "jak2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42633541", "via": "ai", "archived": "corpus/primary/42633541.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:38:55", "action": "literature_update", "key": "jak2", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42725405", "via": "ai", "archived": "corpus/primary/42725405.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:39:04", "action": "literature_update", "key": "jak2", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:39:04", "action": "literature_ai_review", "key": "jak2", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:39:11", "action": "literature_update", "key": "kdm1a", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42635814", "via": "ai", "archived": "corpus/primary/42635814.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:39:19", "action": "literature_update", "key": "kdm1a", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42612269", "via": "ai", "archived": "corpus/primary/42612269.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:39:19", "action": "literature_ai_review", "key": "kdm1a", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:39:24", "action": "literature_update", "key": "kdr", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42462521", "via": "ai", "archived": "corpus/primary/42462521.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:39:29", "action": "literature_ai_review", "key": "kdr", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:39:49", "action": "literature_update", "key": "keap1", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42696914", "via": "ai", "archived": "corpus/primary/42696914.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:39:49", "action": "literature_ai_review", "key": "keap1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:39:55", "action": "literature_update", "key": "kit", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42482712", "via": "ai", "archived": "corpus/primary/42482712.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:40:18", "action": "literature_update", "key": "kit", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42041590", "via": "ai", "archived": "corpus/primary/42041590.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:40:18", "action": "literature_ai_review", "key": "kit", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:40:30", "action": "literature_update", "key": "klrc1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42507293", "via": "ai", "archived": "corpus/primary/42507293.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:40:35", "action": "literature_update", "key": "klrc1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:40:41", "action": "literature_update", "key": "klrc1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42244014", "via": "ai", "archived": "corpus/primary/42244014.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:40:41", "action": "literature_ai_review", "key": "klrc1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:40:47", "action": "literature_update", "key": "kmt2a", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42371796", "via": "ai", "archived": "corpus/primary/42371796.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:40:57", "action": "literature_update", "key": "kmt2a", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:41:00", "action": "literature_ai_review", "key": "kmt2a", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:41:07", "action": "literature_update", "key": "lag3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42193083", "via": "ai", "archived": "corpus/primary/42193083.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:41:14", "action": "literature_ai_review", "key": "lag3", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:41:20", "action": "literature_update", "key": "ldha", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42687432", "via": "ai", "archived": "corpus/primary/42687432.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:41:24", "action": "literature_update", "key": "ldha", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42665803", "via": "ai", "archived": "corpus/primary/42665803.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:41:26", "action": "literature_ai_review", "key": "ldha", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:41:37", "action": "literature_update", "key": "map2k1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42720827", "via": "ai", "archived": "corpus/primary/42720827.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:41:48", "action": "literature_ai_review", "key": "map2k1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:42:09", "action": "literature_update", "key": "map2k2", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42450261", "via": "ai", "archived": "corpus/primary/42450261.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:42:09", "action": "literature_ai_review", "key": "map2k2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:42:23", "action": "literature_ai_review", "key": "map4k1", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:42:28", "action": "literature_update", "key": "mat2a", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42685449", "via": "ai", "archived": "corpus/primary/42685449.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:42:35", "action": "literature_update", "key": "mat2a", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42593918", "via": "ai", "archived": "corpus/primary/42593918.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:42:42", "action": "literature_ai_review", "key": "mat2a", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:42:49", "action": "literature_update", "key": "mcl1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42236666", "via": "ai", "archived": "corpus/primary/42236666.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:42:55", "action": "literature_update", "key": "mcl1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42456857", "via": "ai", "archived": "corpus/primary/42456857.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:42:57", "action": "literature_ai_review", "key": "mcl1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:43:23", "action": "literature_update", "key": "mdm2", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42678985", "via": "ai", "archived": "corpus/primary/42678985.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:43:32", "action": "literature_update", "key": "mdm2", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:43:32", "action": "literature_ai_review", "key": "mdm2", "reviewed": 3, "approved": 2, "held": 0, "errors": 1}
+{"time": "2026-09-13 16:43:39", "action": "literature_update", "key": "met", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42334874", "via": "ai", "archived": "corpus/primary/42334874.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:43:48", "action": "literature_update", "key": "met", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42286848", "via": "ai", "archived": "corpus/primary/42286848.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:43:59", "action": "literature_update", "key": "met", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42098960", "via": "ai", "archived": "corpus/primary/42098960.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:43:59", "action": "literature_ai_review", "key": "met", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:44:12", "action": "literature_update", "key": "ms4a1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42375167", "via": "ai", "archived": "corpus/primary/42375167.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:44:23", "action": "literature_update", "key": "ms4a1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42421753", "via": "ai", "archived": "corpus/primary/42421753.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:44:23", "action": "literature_ai_review", "key": "ms4a1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:44:32", "action": "literature_update", "key": "msln", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42459653", "via": "ai", "archived": "corpus/primary/42459653.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:44:44", "action": "literature_update", "key": "msln", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42595793", "via": "ai", "archived": "corpus/primary/42595793.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:44:53", "action": "literature_update", "key": "msln", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42623414", "via": "ai", "archived": "corpus/primary/42623414.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:44:53", "action": "literature_ai_review", "key": "msln", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:45:04", "action": "literature_ai_review", "key": "mtor", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:45:13", "action": "literature_update", "key": "muc1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42726297", "via": "ai", "archived": "corpus/primary/42726297.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:45:22", "action": "literature_update", "key": "muc1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42690947", "via": "ai", "archived": "corpus/primary/42690947.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:45:30", "action": "literature_update", "key": "muc1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:45:30", "action": "literature_ai_review", "key": "muc1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:45:36", "action": "literature_update", "key": "myc", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42698291", "via": "ai", "archived": "corpus/primary/42698291.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:45:45", "action": "literature_update", "key": "myc", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42703635", "via": "ai", "archived": "corpus/primary/42703635.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:45:54", "action": "literature_update", "key": "myc", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42614922", "via": "ai", "archived": "corpus/primary/42614922.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:45:54", "action": "literature_ai_review", "key": "myc", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:46:00", "action": "literature_update", "key": "mycn", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42615797", "via": "ai", "archived": "corpus/primary/42615797.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:46:05", "action": "literature_update", "key": "mycn", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "41979602", "via": "ai", "archived": "corpus/primary/41979602.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:46:12", "action": "literature_update", "key": "mycn", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42527374", "via": "ai", "archived": "corpus/primary/42527374.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:46:12", "action": "literature_ai_review", "key": "mycn", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:46:35", "action": "literature_update", "key": "nectin4", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42714834", "via": "ai", "archived": "corpus/primary/42714834.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:46:44", "action": "literature_update", "key": "nectin4", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42567085", "via": "ai", "archived": "corpus/primary/42567085.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:46:46", "action": "literature_ai_review", "key": "nectin4", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:46:52", "action": "literature_ai_review", "key": "nf1", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:47:07", "action": "literature_ai_review", "key": "nfe2l2", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:47:21", "action": "literature_update", "key": "notch1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42684989", "via": "ai", "archived": "corpus/primary/42684989.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:47:26", "action": "literature_update", "key": "notch1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42436626", "via": "ai", "archived": "corpus/primary/42436626.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:47:26", "action": "literature_ai_review", "key": "notch1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:47:41", "action": "literature_ai_review", "key": "nras", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:47:54", "action": "literature_update", "key": "ntrk1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42145038", "via": "ai", "archived": "corpus/primary/42145038.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:48:04", "action": "literature_update", "key": "ntrk1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42242330", "via": "ai", "archived": "corpus/primary/42242330.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:48:04", "action": "literature_ai_review", "key": "ntrk1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:48:18", "action": "literature_update", "key": "ntrk2", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42480609", "via": "ai", "archived": "corpus/primary/42480609.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:48:20", "action": "literature_ai_review", "key": "ntrk2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:48:33", "action": "literature_update", "key": "ntrk3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42674723", "via": "ai", "archived": "corpus/primary/42674723.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:48:46", "action": "literature_update", "key": "ntrk3", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42420027", "via": "ai", "archived": "corpus/primary/42420027.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:48:46", "action": "literature_ai_review", "key": "ntrk3", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:48:52", "action": "literature_update", "key": "parp1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:49:00", "action": "literature_update", "key": "parp1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42574757", "via": "ai", "archived": "corpus/primary/42574757.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:49:11", "action": "literature_update", "key": "parp1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42568603", "via": "ai", "archived": "corpus/primary/42568603.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:49:11", "action": "literature_ai_review", "key": "parp1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:49:22", "action": "literature_update", "key": "parp2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42568603", "via": "ai", "archived": "corpus/primary/42568603.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:49:30", "action": "literature_update", "key": "parp2", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42479900", "via": "ai", "archived": "corpus/primary/42479900.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:49:35", "action": "literature_ai_review", "key": "parp2", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:49:44", "action": "literature_update", "key": "pdcd1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:49:52", "action": "literature_update", "key": "pdcd1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42585696", "via": "ai", "archived": "corpus/primary/42585696.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:49:55", "action": "literature_ai_review", "key": "pdcd1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:50:05", "action": "literature_update", "key": "pdcd1lg2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42386908", "via": "ai", "archived": "corpus/primary/42386908.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:50:13", "action": "literature_update", "key": "pdcd1lg2", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42616478", "via": "ai", "archived": "corpus/primary/42616478.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:50:25", "action": "literature_update", "key": "pdcd1lg2", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42721719", "via": "ai", "archived": "corpus/primary/42721719.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:50:25", "action": "literature_ai_review", "key": "pdcd1lg2", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:50:46", "action": "literature_update", "key": "pdgfra", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:50:48", "action": "literature_ai_review", "key": "pdgfra", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:51:10", "action": "literature_update", "key": "pdgfrb", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42549531", "via": "ai", "archived": "corpus/primary/42549531.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:51:16", "action": "literature_ai_review", "key": "pdgfrb", "reviewed": 3, "approved": 1, "held": 1, "errors": 1}
+{"time": "2026-09-13 16:51:24", "action": "literature_update", "key": "pik3ca", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "41976288", "via": "ai", "archived": "corpus/primary/41976288.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:51:39", "action": "literature_update", "key": "pik3ca", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42518131", "via": "ai", "archived": "corpus/primary/42518131.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:51:39", "action": "literature_ai_review", "key": "pik3ca", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:51:51", "action": "literature_update", "key": "pik3cb", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "41916029", "via": "ai", "archived": "corpus/primary/41916029.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:51:59", "action": "literature_update", "key": "pik3cb", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "41237375", "via": "ai", "archived": "corpus/primary/41237375.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:51:59", "action": "literature_ai_review", "key": "pik3cb", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:52:05", "action": "literature_update", "key": "plk1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42719140", "via": "ai", "archived": "corpus/primary/42719140.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:52:14", "action": "literature_update", "key": "plk1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42708287", "via": "ai", "archived": "corpus/primary/42708287.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:52:24", "action": "literature_update", "key": "plk1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:52:24", "action": "literature_ai_review", "key": "plk1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:53:28", "action": "literature_update", "key": "plk4", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42463132", "via": "ai", "archived": "corpus/primary/42463132.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:53:39", "action": "literature_ai_review", "key": "plk4", "reviewed": 3, "approved": 1, "held": 1, "errors": 1}
+{"time": "2026-09-13 16:53:45", "action": "literature_update", "key": "polq", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42522093", "via": "ai", "archived": "corpus/primary/42522093.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:54:03", "action": "literature_update", "key": "polq", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42600026", "via": "ai", "archived": "corpus/primary/42600026.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:54:13", "action": "literature_update", "key": "polq", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42480518", "via": "ai", "archived": "corpus/primary/42480518.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:54:13", "action": "literature_ai_review", "key": "polq", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:54:19", "action": "literature_ai_review", "key": "porcn", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:54:27", "action": "literature_update", "key": "prkdc", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42087285", "via": "ai", "archived": "corpus/primary/42087285.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:54:32", "action": "literature_update", "key": "prkdc", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42266865", "via": "ai", "archived": "corpus/primary/42266865.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:54:32", "action": "literature_ai_review", "key": "prkdc", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:54:38", "action": "literature_update", "key": "prmt5", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42710907", "via": "ai", "archived": "corpus/primary/42710907.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:54:47", "action": "literature_ai_review", "key": "prmt5", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:54:56", "action": "literature_update", "key": "pten", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42691629", "via": "ai", "archived": "corpus/primary/42691629.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:55:01", "action": "literature_ai_review", "key": "pten", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:55:32", "action": "literature_ai_review", "key": "pdgfra", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:55:37", "action": "literature_update", "key": "pdgfrb", "entry_id": "E6", "cid": "cand_20260913_001", "pmid": "42602180", "via": "ai", "archived": "corpus/primary/42602180.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:55:50", "action": "literature_update", "key": "pdgfrb", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "42421957", "via": "ai", "archived": "corpus/primary/42421957.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:55:50", "action": "literature_ai_review", "key": "pdgfrb", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 16:55:58", "action": "literature_update", "key": "pik3ca", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "42204977", "via": "ai", "archived": "corpus/primary/42204977.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:56:04", "action": "literature_ai_review", "key": "pik3ca", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:56:12", "action": "literature_update", "key": "pik3cb", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:56:23", "action": "literature_ai_review", "key": "pik3cb", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:56:33", "action": "literature_update", "key": "plk1", "entry_id": "E8", "cid": "cand_20260913_004", "pmid": "42715328", "via": "ai", "archived": "corpus/primary/42715328.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:56:43", "action": "literature_update", "key": "plk1", "entry_id": "E9", "cid": "cand_20260913_005", "pmid": "42494171", "via": "ai", "archived": "corpus/primary/42494171.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:56:53", "action": "literature_update", "key": "plk1", "entry_id": "E10", "cid": "cand_20260913_006", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:56:53", "action": "literature_ai_review", "key": "plk1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:56:58", "action": "literature_update", "key": "plk4", "entry_id": "E6", "cid": "cand_20260913_001", "pmid": "42652193", "via": "ai", "archived": "corpus/primary/42652193.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:57:13", "action": "literature_update", "key": "plk4", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42633651", "via": "ai", "archived": "corpus/primary/42633651.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:57:20", "action": "literature_update", "key": "plk4", "entry_id": "E8", "cid": "cand_20260913_004", "pmid": "42555824", "via": "ai", "archived": "corpus/primary/42555824.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:57:20", "action": "literature_ai_review", "key": "plk4", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:57:25", "action": "literature_update", "key": "polq", "entry_id": "E7", "cid": "cand_20260913_004", "pmid": "42578367", "via": "ai", "archived": "corpus/primary/42578367.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:57:34", "action": "literature_update", "key": "polq", "entry_id": "E8", "cid": "cand_20260913_005", "pmid": "41982723", "via": "ai", "archived": "corpus/primary/41982723.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:57:45", "action": "literature_update", "key": "polq", "entry_id": "E9", "cid": "cand_20260913_006", "pmid": "41785316", "via": "ai", "archived": "corpus/primary/41785316.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:57:45", "action": "literature_ai_review", "key": "polq", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:57:52", "action": "literature_ai_review", "key": "porcn", "reviewed": 3, "approved": 0, "held": 3, "errors": 0}
+{"time": "2026-09-13 16:58:38", "action": "literature_update", "key": "prkdc", "entry_id": "E7", "cid": "cand_20260913_005", "pmid": "42440809", "via": "ai", "archived": "corpus/primary/42440809.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:58:38", "action": "literature_ai_review", "key": "prkdc", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:58:45", "action": "literature_update", "key": "prmt5", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42012942", "via": "ai", "archived": "corpus/primary/42012942.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:58:49", "action": "literature_ai_review", "key": "prmt5", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:59:04", "action": "literature_update", "key": "pten", "entry_id": "E5", "cid": "cand_20260913_004", "pmid": "42615105", "via": "ai", "archived": "corpus/primary/42615105.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:59:04", "action": "literature_ai_review", "key": "pten", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 16:59:14", "action": "literature_update", "key": "raf1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42467343", "via": "ai", "archived": "corpus/primary/42467343.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:59:21", "action": "literature_update", "key": "raf1", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42337222", "via": "ai", "archived": "corpus/primary/42337222.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:59:34", "action": "literature_update", "key": "raf1", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42643275", "via": "ai", "archived": "corpus/primary/42643275.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 16:59:34", "action": "literature_ai_review", "key": "raf1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 16:59:55", "action": "literature_update", "key": "ret", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42649436", "via": "ai", "archived": "corpus/primary/42649436.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:00:03", "action": "literature_update", "key": "ret", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42607442", "via": "ai", "archived": "corpus/primary/42607442.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:00:03", "action": "literature_ai_review", "key": "ret", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:00:13", "action": "literature_update", "key": "ror1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42538452", "via": "ai", "archived": "corpus/primary/42538452.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:00:27", "action": "literature_update", "key": "ror1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:00:27", "action": "literature_ai_review", "key": "ror1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:00:32", "action": "literature_update", "key": "ros1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42611059", "via": "ai", "archived": "corpus/primary/42611059.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:01:00", "action": "literature_update", "key": "ros1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42444983", "via": "ai", "archived": "corpus/primary/42444983.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:01:00", "action": "literature_ai_review", "key": "ros1", "reviewed": 3, "approved": 2, "held": 0, "errors": 1}
+{"time": "2026-09-13 17:01:08", "action": "literature_update", "key": "sez6", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42526052", "via": "ai", "archived": "corpus/primary/42526052.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:01:16", "action": "literature_update", "key": "sez6", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:01:18", "action": "literature_ai_review", "key": "sez6", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:01:34", "action": "literature_update", "key": "sirpa", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42291136", "via": "ai", "archived": "corpus/primary/42291136.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:01:38", "action": "literature_ai_review", "key": "sirpa", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:01:53", "action": "literature_update", "key": "slc34a2", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:01:57", "action": "literature_ai_review", "key": "slc34a2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:02:14", "action": "literature_update", "key": "smarca2", "entry_id": "E4", "cid": "cand_20260913_003", "pmid": "42621530", "via": "ai", "archived": "corpus/primary/42621530.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:02:14", "action": "literature_ai_review", "key": "smarca2", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:02:36", "action": "literature_update", "key": "smarca4", "entry_id": "E4", "cid": "cand_20260913_003", "pmid": "42528114", "via": "ai", "archived": "corpus/primary/42528114.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:02:36", "action": "literature_ai_review", "key": "smarca4", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:02:52", "action": "literature_update", "key": "smo", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42696892", "via": "ai", "archived": "corpus/primary/42696892.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:02:59", "action": "literature_update", "key": "smo", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42372143", "via": "ai", "archived": "corpus/primary/42372143.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:02:59", "action": "literature_ai_review", "key": "smo", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:03:12", "action": "literature_update", "key": "sos1", "entry_id": "E4", "cid": "cand_20260913_002", "pmid": "42621470", "via": "ai", "archived": "corpus/primary/42621470.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:03:15", "action": "literature_ai_review", "key": "sos1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:03:32", "action": "literature_update", "key": "src", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42524277", "via": "ai", "archived": "corpus/primary/42524277.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:03:32", "action": "literature_ai_review", "key": "src", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:03:35", "action": "literature_update", "key": "stat3", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42633541", "via": "ai", "archived": "corpus/primary/42633541.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:03:38", "action": "literature_ai_review", "key": "stat3", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:03:49", "action": "literature_update", "key": "sting1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "41408831", "via": "ai", "archived": "corpus/primary/41408831.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:03:54", "action": "literature_ai_review", "key": "sting1", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:04:01", "action": "literature_update", "key": "tacstd2", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42651823", "via": "ai", "archived": "corpus/primary/42651823.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:04:10", "action": "literature_update", "key": "tacstd2", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42656367", "via": "ai", "archived": "corpus/primary/42656367.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:04:22", "action": "literature_update", "key": "tacstd2", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42653662", "via": "ai", "archived": "corpus/primary/42653662.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:04:22", "action": "literature_ai_review", "key": "tacstd2", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 17:04:32", "action": "literature_update", "key": "tigit", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:04:36", "action": "literature_update", "key": "tigit", "entry_id": "E6", "cid": "cand_20260913_002", "pmid": "42694449", "via": "ai", "archived": "corpus/primary/42694449.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:04:49", "action": "literature_update", "key": "tigit", "entry_id": "E7", "cid": "cand_20260913_003", "pmid": "42654087", "via": "ai", "archived": "corpus/primary/42654087.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:04:49", "action": "literature_ai_review", "key": "tigit", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 17:04:58", "action": "literature_update", "key": "tnfrsf17", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42434875", "via": "ai", "archived": "corpus/primary/42434875.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:05:13", "action": "literature_ai_review", "key": "tnfrsf17", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:05:33", "action": "literature_update", "key": "tp53", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42643310", "via": "ai", "archived": "corpus/primary/42643310.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:05:41", "action": "literature_update", "key": "tp53", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42149089", "via": "ai", "archived": "corpus/primary/42149089.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:05:41", "action": "literature_ai_review", "key": "tp53", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:05:47", "action": "literature_update", "key": "usp1", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42638028", "via": "ai", "archived": "corpus/primary/42638028.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:05:53", "action": "literature_update", "key": "usp1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42573051", "via": "ai", "archived": "corpus/primary/42573051.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:06:04", "action": "literature_update", "key": "usp1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "42720480", "via": "ai", "archived": "corpus/primary/42720480.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:06:04", "action": "literature_ai_review", "key": "usp1", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-13 17:06:13", "action": "literature_update", "key": "vsir", "entry_id": "E4", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:06:13", "action": "literature_ai_review", "key": "vsir", "reviewed": 3, "approved": 1, "held": 2, "errors": 0}
+{"time": "2026-09-13 17:06:21", "action": "literature_update", "key": "vtcn1", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:06:28", "action": "literature_update", "key": "vtcn1", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42437863", "via": "ai", "archived": "corpus/primary/42437863.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:06:32", "action": "literature_ai_review", "key": "vtcn1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:06:47", "action": "literature_update", "key": "wee1", "entry_id": "E5", "cid": "cand_20260913_001", "pmid": "42522751", "via": "ai", "archived": "corpus/primary/42522751.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:06:59", "action": "literature_update", "key": "wee1", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "", "via": "ai", "archived": "", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:06:59", "action": "literature_ai_review", "key": "wee1", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:07:08", "action": "literature_update", "key": "wrn", "entry_id": "E4", "cid": "cand_20260913_002", "pmid": "41656870", "via": "ai", "archived": "corpus/primary/41656870.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:07:15", "action": "literature_update", "key": "wrn", "entry_id": "E5", "cid": "cand_20260913_003", "pmid": "42612455", "via": "ai", "archived": "corpus/primary/42612455.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:07:15", "action": "literature_ai_review", "key": "wrn", "reviewed": 3, "approved": 2, "held": 1, "errors": 0}
+{"time": "2026-09-13 17:07:20", "action": "literature_update", "key": "xiap", "entry_id": "E4", "cid": "cand_20260913_001", "pmid": "42688150", "via": "ai", "archived": "corpus/primary/42688150.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:07:31", "action": "literature_update", "key": "xiap", "entry_id": "E5", "cid": "cand_20260913_002", "pmid": "42591312", "via": "ai", "archived": "corpus/primary/42591312.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:07:40", "action": "literature_update", "key": "xiap", "entry_id": "E6", "cid": "cand_20260913_003", "pmid": "41842907", "via": "ai", "archived": "corpus/primary/41842907.json", "verification": "AI 流程生成（未经人工核验）"}
+{"time": "2026-09-13 17:07:40", "action": "literature_ai_review", "key": "xiap", "reviewed": 3, "approved": 3, "held": 0, "errors": 0}
+{"time": "2026-09-16 20:40:26", "action": "literature_candidate", "key": "kras_g12c", "count": 1, "found": 20, "source": "Europe PMC", "since": "2026-09-13", "query": "\"KRAS G12C\" OR \"g12c\" OR \"krasg12c\" OR \"格索雷塞\""}
+{"time": "2026-09-16 20:40:26", "action": "cutoff_roll", "key": "kras_g12c", "from": "2026-09-13", "to": "2026-09-16"}

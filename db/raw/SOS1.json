@@ -1,0 +1,213 @@
+{
+ "id": "ENSG00000115904",
+ "approvedSymbol": "SOS1",
+ "approvedName": "SOS Ras/Rac guanine nucleotide exchange factor 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Promotes the exchange of Ras-bound GDP by GTP (PubMed:8493579). Probably by promoting Ras activation, regulates phosphorylation of MAP kinase MAPK3/ERK1 in response to EGF (PubMed:17339331). Catalytic component of a trimeric complex that participates in transduction of signals from Ras to Rac by promoting the Rac-specific guanine nucleotide exchange factor (GEF) activity (By similarity). {ECO:0000250|UniProtKB:Q62245, ECO:0000269|PubMed:17339331, ECO:0000269|PubMed:8493579}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 2010,
+  "rows": [
+   {
+    "disease": {
+     "name": "Noonan syndrome"
+    },
+    "score": 0.8712937160061575
+   },
+   {
+    "disease": {
+     "name": "hereditary gingival fibromatosis"
+    },
+    "score": 0.7175799859253111
+   },
+   {
+    "disease": {
+     "name": "RASopathy"
+    },
+    "score": 0.6731869223784469
+   },
+   {
+    "disease": {
+     "name": "cancer"
+    },
+    "score": 0.6037990138953284
+   },
+   {
+    "disease": {
+     "name": "Noonan syndrome and Noonan-related syndrome"
+    },
+    "score": 0.5650774755563699
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the cardiovascular system"
+    },
+    "score": 0.5428914263511547
+   },
+   {
+    "disease": {
+     "name": "bone development disease"
+    },
+    "score": 0.5261379875719714
+   },
+   {
+    "disease": {
+     "name": "Noonan syndrome 3"
+    },
+    "score": 0.4208030835733801
+   }
+  ]
+ }
+}

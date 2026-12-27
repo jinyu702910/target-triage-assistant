@@ -1,0 +1,2281 @@
+{
+ "id": "ENSG00000198793",
+ "approvedSymbol": "MTOR",
+ "approvedName": "mechanistic target of rapamycin kinase",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Serine/threonine protein kinase which is a central regulator of cellular metabolism, growth and survival in response to hormones, growth factors, nutrients, energy and stress signals (PubMed:12087098, PubMed:12150925, PubMed:12150926, PubMed:12231510, PubMed:12718876, PubMed:14651849, PubMed:15268862, PubMed:15467718, PubMed:15545625, PubMed:15718470, PubMed:18497260, PubMed:18762023, PubMed:18925875, PubMed:20516213, PubMed:20537536, PubMed:21659604, PubMed:23429703, PubMed:23429704, PubMed:25799227, PubMed:26018084, PubMed:29150432, PubMed:29236692, PubMed:31112131, PubMed:31601708, PubMed:32561715, PubMed:34519269, PubMed:37751742). MTOR directly or indirectly regulates the phosphorylation of at least 800 proteins (PubMed:15268862, PubMed:15467718, PubMed:17517883, PubMed:18372248, PubMed:18497260, PubMed:18925875, PubMed:20516213, PubMed:21576368, PubMed:21659604, PubMed:23429704, PubMed:30171069, PubMed:29236692, PubMed:37751742). Functions as part of 2 structurally and functionally distinct signaling complexes mTORC1 and mTORC2 (mTOR complex 1 and 2) (PubMed:15268862, PubMed:15467718, PubMed:18497260, PubMed:18925875, PubMed:20516213, PubMed:21576368, PubMed:21659604, PubMed:23429704, PubMed:29424687, PubMed:29567957, PubMed:35926713). In response to nutrients, growth factors or amino acids, mTORC1 is recruited to the lysosome membrane and promotes protein, lipid and nucleotide synthesis by phosphorylating key regulators of mRNA translation and ribosome synthesis (PubMed:12087098, PubMed:12150925, PubMed:12150926, PubMed:12231510, PubMed:12718876, PubMed:14651849, PubMed:15268862, PubMed:15467718, PubMed:15545625, PubMed:15718470, PubMed:18497260, PubMed:18762023, PubMed:18925875, PubMed:20516213, PubMed:20537536, PubMed:21659604, PubMed:23429703, PubMed:23429704, PubMed:25799227, PubMed:26018084, PubMed:29150432, PubMed:29236692, PubMed:31112131, PubMed:34519269). This includes phosphorylation of EIF4EBP1 and release of its inhibition toward the elongation initiation factor 4E (eiF4E) (PubMed:24403073, PubMed:29236692). Moreover, phosphorylates and activates RPS6KB1 and RPS6KB2 that promote protein synthesis by modulating the activity of their downstream targets including ribosomal protein S6, eukaryotic translation initiation factor EIF4B, and the inhibitor of translation initiation PDCD4 (PubMed:12087098, PubMed:12150925, PubMed:18925875, PubMed:29150432, PubMed:29236692). Stimulates the pyrimidine biosynthesis pathway, both by acute regulation through RPS6KB1-mediated phosphorylation of the biosynthetic enzyme CAD, and delayed regulation, through transcriptional enhancement of the pentose phosphate pathway which produces 5-phosphoribosyl-1- pyrophosphate (PRPP), an allosteric activator of CAD at a later step in synthesis, this function is dependent on the mTORC1 complex (PubMed:23429703, PubMed:23429704). Regulates ribosome synthesis by activating RNA polymerase III-dependent transcription through phosphorylation and inhibition of MAF1 an RNA polymerase III-repressor (PubMed:20516213). Activates dormant ribosomes by mediating phosphorylation of SERBP1, leading to SERBP1 inactivation and reactivation of translation (PubMed:36691768). In parallel to protein synthesis, also regulates lipid synthesis through SREBF1/SREBP1 and LPIN1 (PubMed:23426360). To maintain energy homeostasis mTORC1 may also regulate mitochondrial biogenesis through regulation of PPARGC1A (By similarity). In the same time, mTORC1 inhibits catabolic pathways: negatively regulates autophagy through phosphorylation of ULK1 (PubMed:32561715). Under nutrient sufficiency, phosphorylates ULK1 at 'Ser-758', disrupting the interaction with AMPK and preventing activation of ULK1 (PubMed:32561715). Also prevents autophagy through phosphorylation of the autophagy inhibitor DAP (PubMed:20537536). Also prevents autophagy by phosphorylating RUBCNL/Pacer under nutrient-rich conditions (PubMed:30704899). Prevents autophagy by mediating phosphorylation of AMBRA1, thereby inhibiting AMBRA1 ability to mediate ubiquitination of ULK1 and interaction between AMBRA1 and PPP2CA (PubMed:23524951, PubMed:25438055). mTORC1 exerts a feedback control on upstream growth factor signaling that includes phosphorylation and activation of GRB10 a INSR-dependent signaling suppressor (PubMed:21659604). Among other potential targets mTORC1 may phosphorylate CLIP1 and regulate microtubules (PubMed:12231510). The mTORC1 complex is inhibited in response to starvation and amino acid depletion (PubMed:12150925, PubMed:12150926, PubMed:24403073, PubMed:31695197). The non-canonical mTORC1 complex, which acts independently of RHEB, specifically mediates phosphorylation of MiT/TFE factors MITF, TFEB and TFE3 in the presence of nutrients, promoting their cytosolic retention and inactivation (PubMed:22343943, PubMed:22576015, PubMed:22692423, PubMed:24448649, PubMed:32612235, PubMed:36608670, PubMed:36697823). Upon starvation or lysosomal stress, inhibition of mTORC1 induces dephosphorylation and nuclear translocation of TFEB and TFE3, promoting their transcription factor activity (PubMed:22343943, PubMed:22576015, PubMed:22692423, PubMed:24448649, PubMed:32612235, PubMed:36608670). The mTORC1 complex regulates pyroptosis in macrophages by promoting GSDMD oligomerization (PubMed:34289345). MTOR phosphorylates RPTOR which in turn inhibits mTORC1 (By similarity). As part of the mTORC2 complex, MTOR transduces signals from growth factors to pathways involved in proliferation, cytoskeletal organization, lipogenesis and anabolic output (PubMed:15268862, PubMed:15467718, PubMed:24670654, PubMed:29424687, PubMed:29567957, PubMed:35926713). In response to growth factors, mTORC2 phosphorylates and activates AGC protein kinase family members, including AKT (AKT1, AKT2 and AKT3), PKC (PRKCA, PRKCB and PRKCE) and SGK1 (PubMed:15268862, PubMed:15467718, PubMed:21376236, PubMed:24670654, PubMed:29424687, PubMed:29567957, PubMed:35926713). In contrast to mTORC1, mTORC2 is nutrient-insensitive (PubMed:15467718). mTORC2 plays a critical role in AKT1 activation by mediating phosphorylation of different sites depending on the context, such as 'Thr-450', 'Ser-473', 'Ser-477' or 'Thr-479', facilitating the phosphorylation of the activation loop of AKT1 on 'Thr-308' by PDPK1/PDK1 which is a prerequisite for full activation (PubMed:15718470, PubMed:21376236, PubMed:24670654, PubMed:29424687, PubMed:29567957). mTORC2 also regulates the phosphorylation of SGK1 at 'Ser-422' (PubMed:18925875). mTORC2 may regulate the actin cytoskeleton, through phosphorylation of PRKCA, PXN and activation of the Rho-type guanine nucleotide exchange factors RHOA and RAC1A or RAC1B (PubMed:15268862). The mTORC2 complex also phosphorylates various proteins involved in insulin signaling, such as FBXW8 and IGF2BP1 (By similarity). May also regulate insulin signaling by acting as a tyrosine protein kinase that catalyzes phosphorylation of IGF1R and INSR; additional evidence are however required to confirm this result in vivo (PubMed:26584640). Regulates osteoclastogenesis by adjusting the expression of CEBPB isoforms (By similarity). Plays an important regulatory role in the circadian clock function; regulates period length and rhythm amplitude of the suprachiasmatic nucleus (SCN) and liver clocks (By similarity). {ECO:0000250|UniProtKB:Q9JLN9, ECO:0000269|PubMed:12087098, ECO:0000269|PubMed:12150925, ECO:0000269|PubMed:12150926, ECO:0000269|PubMed:12231510, ECO:0000269|PubMed:12718876, ECO:0000269|PubMed:14651849, ECO:0000269|PubMed:15268862, ECO:0000269|PubMed:15467718, ECO:0000269|PubMed:15545625, ECO:0000269|PubMed:15718470, ECO:0000269|PubMed:17517883, ECO:0000269|PubMed:18372248, ECO:0000269|PubMed:18497260, ECO:0000269|PubMed:18762023, ECO:0000269|PubMed:18925875, ECO:0000269|PubMed:20516213, ECO:0000269|PubMed:20537536, ECO:0000269|PubMed:21376236, ECO:0000269|PubMed:21576368, ECO:0000269|PubMed:21659604, ECO:0000269|PubMed:22343943, ECO:0000269|PubMed:22576015, ECO:0000269|PubMed:22692423, ECO:0000269|PubMed:23426360, ECO:0000269|PubMed:23429703, ECO:0000269|PubMed:23429704, ECO:0000269|PubMed:23524951, ECO:0000269|PubMed:24403073, ECO:0000269|PubMed:24448649, ECO:0000269|PubMed:24670654, ECO:0000269|PubMed:25438055, ECO:0000269|PubMed:25799227, ECO:0000269|PubMed:26018084, ECO:0000269|PubMed:26584640, ECO:0000269|PubMed:29150432, ECO:0000269|PubMed:29236692, ECO:0000269|PubMed:29424687, ECO:0000269|PubMed:29567957, ECO:0000269|PubMed:30171069, ECO:0000269|PubMed:30704899, ECO:0000269|PubMed:31112131, ECO:0000269|PubMed:31601708, ECO:0000269|PubMed:31695197, ECO:0000269|PubMed:32561715, ECO:0000269|PubMed:32612235, ECO:0000269|PubMed:34289345, ECO:0000269|PubMed:34519269, ECO:0000269|PubMed:35926713, ECO:0000269|PubMed:36608670, ECO:0000269|PubMed:36691768, ECO:0000269|PubMed:36697823, ECO:0000269|PubMed:37751742}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Lysosome membrane ; Peripheral membrane protein ; Cytoplasmic side"
+  },
+  {
+   "location": "Endoplasmic reticulum membrane ; Peripheral membrane protein ; Cytoplasmic side"
+  },
+  {
+   "location": "Golgi apparatus membrane ; Peripheral membrane protein ; Cytoplasmic side"
+  },
+  {
+   "location": "Cell membrane ; Peripheral membrane protein"
+  },
+  {
+   "location": "Mitochondrion outer membrane ; Peripheral membrane protein ; Cytoplasmic side"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Nucleus, PML body"
+  },
+  {
+   "location": "Microsome membrane"
+  },
+  {
+   "location": "Cytoplasmic vesicle, phagosome"
+  },
+  {
+   "location": "Cytosol"
+  },
+  {
+   "location": "Golgi apparatus"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 26,
+  "rows": [
+   {
+    "id": "2d8ea069134c1ba5f8306ed428b91f14d46a9fb789d8db0becc00d9080c8083f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "PERHEXILINE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Carnitine O-palmitoyltransferase 1, muscle isoform inhibitor"
+       },
+       {
+        "mechanismOfAction": "Carnitine palmitoyltransferase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "angina pectoris"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "left ventricular hypertrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypertrophic cardiomyopathy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "heart failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetes mellitus"
+      }
+     }
+    ]
+   },
+   {
+    "id": "31a19ca47c80d94c89b79d9726107759e18d1057969306d91d3805fb8ace1394",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "DS-7423",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       },
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3369a1d0f3f7cafee0a1ee3a3b9da7e822dc719a4bbd19738742c50dd19667f6",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CC-115",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "DNA-dependent protein kinase inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3b82e95b76b050d5ae236d0cc9d577a8b3f37f9f0abee9aefde1b522c7e39d01",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "GEDATOLISIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "myeloid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "3befc477b49881659513b251f07018ca391516f274c3ca3698ce15be33483de4",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PANULISIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase receptor R3 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "42d352a883292c8555c2e87f4bd59188f5e3fea0529ea36b70844bf885fcbd06",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "AZD-8055",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4864e4df8943bc156a122fcf630bfa1631c193d85d4e333669fefb815d7ae577",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "BGT-226",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "4ad29a878e0ca85c62f2a0eae7ae74f1dfddfd59c984098abcb872dddbc1b603",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SAMOTOLISIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6944fe4ed4488ab9d7e8b5edd1913ed04df7357469557f37356bad538ffb69aa",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "OMIPALISIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "idiopathic pulmonary fibrosis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6a5df59252db96a0ceb802921f4844701580bcac4119f014367416dde180ebf3",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "OSI-027",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphatic malformation"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "709f79af020e1162f4043e77acbcd23d30c3dcf0da45028f9a422c11337a49c1",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RG-7603",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "725092d695d8892251d9790ced14d74437a03116f21c9c34b91f18379fac9f08",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "VISTUSERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "meningioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrium adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "72bf58b712243aea3050f668302b22a6d736920ea6dd62dba88c32eb99f7c0f9",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "DACTOLISIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Respiratory tract infection"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "blast phase chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7cdacceb259eb8553bb177f8312924e2abf1b9b8f4fda991ecfdedd48c35fca5",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SAPANISERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Merkel cell skin cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Waldenstrom macroglobulinemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "urachus cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "classic Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "8f4f932163d25db2ded08b720e234f5ef2893e90460aeffabee6434cc613269c",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PALOMID-529",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "wet macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "age-related macular degeneration"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9988297afd14df2241d6bb1cd1eb022504b9b3e643d4ab942d2e347096014fef",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "VOXTALISIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       },
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "borderline ovarian serous tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "grade III glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic astrocytoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ba7adc9e24e524f9ee0b82b45addd201a06ab88fa196093baa130481834b4d29",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "PERHEXILINE MALEATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Carnitine O-palmitoyltransferase 1, muscle isoform inhibitor"
+       },
+       {
+        "mechanismOfAction": "Carnitine palmitoyltransferase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "heart failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypertrophic cardiomyopathy"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "bb12bae352626bc56030dfca866309162ce84acfb15fa3f372fd40ce6231573f",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "APITOLISIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "bc67fb971ed42d8f563439a7248d8485219894e84f5192d112dae8c6ab623a47",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "PF-04691502",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c2f4e66b27385e025915af55dbedac980a0bf3866aaac8325bee773a016a5722",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "RIDAFOROLIMUS",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "bone sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute lymphoblastic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     },
+     {
+      "disease": {
+       "name": "mantle cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary myelofibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "undifferentiated pleomorphic sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "spindle cell sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "angiosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant colon neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Ewing sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute coronary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ST Elevation Myocardial Infarction"
+      }
+     },
+     {
+      "disease": {
+       "name": "angina pectoris"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary stenosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Non-ST Elevation Myocardial Infarction"
+      }
+     }
+    ]
+   },
+   {
+    "id": "d9a9821f15cf2fef58f8c9524db72eb587d0b73bd0f742886ead11be98fe4c59",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PKI-179",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase p110-alpha subunit inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "dfccb42b6d7ffda02aa534aaebe606bfd3817c90645456e3a5ff44a2cbd56100",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SF-1126",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroblastoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e0076fbb0c4a06a067c88dcb730d85f9e99a1640a29b1ff17c43a96df894c87b",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "DS-3078A",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e0110929a001dcd53d316c38d64fff648976d44b6bf1352284eec20c8729699b",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ONATASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "follicular lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ec4bda3bb99df2e27185a3d711c752b8ca04ec93529eb8700ff56aa01efbcedd",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "VS-5584",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase mTOR inhibitor"
+       },
+       {
+        "mechanismOfAction": "PI3-kinase class I inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "malignant mesothelioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fc6691db61cfc028035860da816c0e5d755cead65e7528d0028dde14a4000f40",
+    "maxClinicalStage": "PHASE_2_3",
+    "drug": {
+     "name": "INDOXIMOD",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "mTORC1 activator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse intrinsic pontine glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ependymoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 2599,
+  "rows": [
+   {
+    "disease": {
+     "name": "Macrocephaly-intellectual disability-neurodevelopmental disorder-small thorax syndrome"
+    },
+    "score": 0.8288438417738374
+   },
+   {
+    "disease": {
+     "name": "isolated focal cortical dysplasia type II"
+    },
+    "score": 0.824007822653755
+   },
+   {
+    "disease": {
+     "name": "overgrowth syndrome and/or cerebral malformations due to abnormalities in MTOR pathway genes"
+    },
+    "score": 0.6930613687447515
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.559322671440345
+   },
+   {
+    "disease": {
+     "name": "clear cell renal carcinoma"
+    },
+    "score": 0.5248919394036019
+   },
+   {
+    "disease": {
+     "name": "CEBALID syndrome"
+    },
+    "score": 0.5241279996927086
+   },
+   {
+    "disease": {
+     "name": "Intellectual disability"
+    },
+    "score": 0.5132242206624508
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.5073041423476042
+   }
+  ]
+ }
+}

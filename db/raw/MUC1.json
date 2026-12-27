@@ -1,0 +1,618 @@
+{
+ "id": "ENSG00000185499",
+ "approvedSymbol": "MUC1",
+ "approvedName": "mucin 1, cell surface associated",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "The alpha subunit has cell adhesive properties. Can act both as an adhesion and an anti-adhesion protein. May provide a protective layer on epithelial cells against bacterial and enzyme attack.",
+  "The beta subunit contains a C-terminal domain which is involved in cell signaling, through phosphorylations and protein- protein interactions. Modulates signaling in ERK, SRC and NF-kappa-B pathways. In activated T-cells, influences directly or indirectly the Ras/MAPK pathway. Promotes tumor progression. Regulates TP53-mediated transcription and determines cell fate in the genotoxic stress response. Binds, together with KLF4, the PE21 promoter element of TP53 and represses TP53 activity."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Apical cell membrane ; Single-pass type I membrane protein"
+  },
+  {
+   "location": "Secreted"
+  },
+  {
+   "location": "Secreted"
+  },
+  {
+   "location": "Secreted"
+  },
+  {
+   "location": "Cell membrane"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Plasma membrane"
+  },
+  {
+   "location": "Predicted to be secreted"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 12,
+  "rows": [
+   {
+    "id": "222ee6d4b720efddb261173f818850151414bee391fd6ed6685c288daf6be65b",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CANTUZUMAB MERTANSINE",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       },
+       {
+        "mechanismOfAction": "Mucin-1 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "76877b7d1bc6a12f4e911b466e8a137f13dbb56755a89f38e4c2f05881edcf1a",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "GATIPOTUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "770e4f414d5894d0ee7caa17c9eb1044e0516ece773ce8df1fc6e06624d96be1",
+    "maxClinicalStage": "UNKNOWN",
+    "drug": {
+     "name": "NACOLOMAB TAFENATOX",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "UNKNOWN",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7f28429f1266f00951a501bd5103d62a6949fbdcaee9b7e69f86ad5fc33f76dc",
+    "maxClinicalStage": "UNKNOWN",
+    "drug": {
+     "name": "CMB-401",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "UNKNOWN",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "80dba72db9c9c77dd2fd32ff552985dadaff3036fa20f3371c921523233843a0",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "TECEMOTIDE",
+     "drugType": "Protein",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 vaccine antigen"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "rectal cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "87927a3dfc8cb5717009e5b7e9d432289319b00cf6ffc4527d3afa258f5f3537",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "HUHMFG1",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 other"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8e3266c8155dc0d642a7370d790da00a1aeb95f93c34919317a90caf23847ee1",
+    "maxClinicalStage": "PHASE_1_2",
+    "drug": {
+     "name": "AR-20.5",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 other"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "969a30bde1f0069bb01b6b3a9c55432b6dd7eb91d22c64ee1bcd0368ba2ba8e6",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "CANTUZUMAB RAVTANSINE",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 binding agent"
+       },
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "9adbdc73b02177f81122919386e7ec9958bb761561dee1249a6a2ed8b3fc9e7a",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "M170",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "metastatic prostate carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast adenocarcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "a82254d9142e4d6faed0bd9fb304392d13b833b16e0daebb7319e55fe0462bd4",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SONTUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 other"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ac29b504302d6901e38a4fa12e2224b70a423f6162572e05b425a079646ed8f3",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SAR-566658",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       },
+       {
+        "mechanismOfAction": "Mucin-1 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "acb23d866c0e58e56b2c798e751a56ae4df8ed3a32025ae0ea42707048666ba7",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AS-1403",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Mucin-1 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1471,
+  "rows": [
+   {
+    "disease": {
+     "name": "tubulointerstitial kidney disease, autosomal dominant, 2"
+    },
+    "score": 0.6808291241678436
+   },
+   {
+    "disease": {
+     "name": "autosomal dominant medullary cystic kidney disease with or without hyperuricemia"
+    },
+    "score": 0.567432792154806
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.4224043820580847
+   },
+   {
+    "disease": {
+     "name": "gout"
+    },
+    "score": 0.42087240883393534
+   },
+   {
+    "disease": {
+     "name": "breast cancer"
+    },
+    "score": 0.36763642786064943
+   },
+   {
+    "disease": {
+     "name": "dentures"
+    },
+    "score": 0.3633475908936386
+   },
+   {
+    "disease": {
+     "name": "Abnormality of the skeletal system"
+    },
+    "score": 0.3441567196909792
+   },
+   {
+    "disease": {
+     "name": "COVID-19"
+    },
+    "score": 0.3416036329286951
+   }
+  ]
+ }
+}

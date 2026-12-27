@@ -1,0 +1,91 @@
+{"time": "2026-09-12T15:25:54.473572+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-12T15:25:54.516582+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-12T15:25:57.574360+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-12T15:25:57.611853+00:00", "event": "operation", "action": "target_search", "status": "success"}
+{"time": "2026-09-12T15:26:18.652130+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-12T15:26:19.561254+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-12T15:26:19.579891+00:00", "event": "network_attempt", "host": "api.platform.opentargets.org", "external": true}
+{"time": "2026-09-12T15:26:20.826480+00:00", "event": "network_result", "host": "api.platform.opentargets.org", "status": "connected", "external": true}
+{"time": "2026-09-12T15:26:21.357452+00:00", "event": "operation", "action": "target_create", "status": "success"}
+{"time": "2026-09-12T15:26:21.497876+00:00", "event": "operation", "action": "target_precheck", "status": "success"}
+{"time": "2026-09-12T15:27:43.590589+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-12T15:28:31.115283+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-12T15:29:00.184112+00:00", "event": "fixed_target_qa", "llm": false, "external": false}
+{"time": "2026-09-13T03:21:52.817330+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T03:21:52.843854+00:00", "event": "operation", "action": "upload", "status": "success"}
+{"time": "2026-09-13T03:21:52.846858+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:21:52.848381+00:00", "event": "llm_dispatch", "stage": "answer", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 701, "max_output_tokens": 2000}
+{"time": "2026-09-13T03:21:52.848381+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:21:53.092169+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:21:54.777800+00:00", "event": "llm_result", "status": "success", "stage": "answer", "model": "deepseek-flash", "usage": {"prompt_tokens": 375, "completion_tokens": 359, "total_tokens": 734}}
+{"time": "2026-09-13T03:21:54.821598+00:00", "event": "operation", "action": "ask", "status": "success"}
+{"time": "2026-09-13T03:23:24.528063+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T03:23:24.556605+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:23:24.573137+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:23:24.586746+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:23:24.586746+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 1200}
+{"time": "2026-09-13T03:23:24.588253+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:23:24.813711+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:23:31.556822+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 1200, "total_tokens": 1471}}
+{"time": "2026-09-13T03:23:31.556822+00:00", "event": "operation", "action": "agent_clarify", "status": "error"}
+{"time": "2026-09-13T03:23:49.455890+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T03:23:49.462951+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:23:49.470957+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:23:49.473953+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:23:49.474955+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 1200}
+{"time": "2026-09-13T03:23:49.474955+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:23:49.711201+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:23:56.495949+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 1173, "total_tokens": 1444}}
+{"time": "2026-09-13T03:23:56.497947+00:00", "event": "operation", "action": "agent_clarify", "status": "success"}
+{"time": "2026-09-13T03:24:14.850828+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T03:24:14.890988+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:24:14.896000+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:24:14.912001+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:24:14.912001+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 1200}
+{"time": "2026-09-13T03:24:14.913005+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:24:15.176478+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:24:22.394611+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 1201, "total_tokens": 1472}}
+{"time": "2026-09-13T03:24:22.396612+00:00", "event": "operation", "action": "agent_clarify", "status": "error"}
+{"time": "2026-09-13T03:24:44.064463+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T03:24:44.068462+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:24:44.109406+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:24:44.112419+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:24:44.112419+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 1200}
+{"time": "2026-09-13T03:24:44.113418+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:24:44.323467+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:24:49.558559+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 808, "total_tokens": 1079}}
+{"time": "2026-09-13T03:24:49.561532+00:00", "event": "operation", "action": "agent_clarify", "status": "success"}
+{"time": "2026-09-13T03:25:19.593399+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T03:25:19.621401+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:25:19.637407+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:25:19.651924+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:25:19.651924+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 1200}
+{"time": "2026-09-13T03:25:19.652927+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:25:19.893590+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:25:27.351391+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 1200, "total_tokens": 1471}}
+{"time": "2026-09-13T03:25:27.352389+00:00", "event": "operation", "action": "agent_clarify", "status": "error"}
+{"time": "2026-09-13T03:25:27.376366+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:25:27.391369+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:25:27.394367+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:25:27.394367+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 1200}
+{"time": "2026-09-13T03:25:27.395371+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:25:27.610751+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:25:35.029876+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 1200, "total_tokens": 1471}}
+{"time": "2026-09-13T03:25:35.029876+00:00", "event": "operation", "action": "agent_clarify", "status": "error"}
+{"time": "2026-09-13T03:25:35.044877+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:25:35.049878+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:25:35.074845+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:25:35.074845+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 1200}
+{"time": "2026-09-13T03:25:35.075847+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:25:35.289111+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:25:42.320297+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 1200, "total_tokens": 1471}}
+{"time": "2026-09-13T03:25:42.321304+00:00", "event": "operation", "action": "agent_clarify", "status": "error"}
+{"time": "2026-09-13T03:26:14.703628+00:00", "event": "operation", "action": "settings", "status": "success"}
+{"time": "2026-09-13T03:26:14.708624+00:00", "event": "operation", "action": "agent_start", "status": "success"}
+{"time": "2026-09-13T03:26:14.713152+00:00", "event": "operation", "action": "agent_requirements", "status": "success"}
+{"time": "2026-09-13T03:26:14.731152+00:00", "event": "llm_attempt"}
+{"time": "2026-09-13T03:26:14.731152+00:00", "event": "llm_dispatch", "stage": "clarify", "model": "deepseek-flash", "host": "api.deepseek.com", "input_chars": 514, "max_output_tokens": 4000}
+{"time": "2026-09-13T03:26:14.732150+00:00", "event": "network_attempt", "host": "api.deepseek.com", "external": true}
+{"time": "2026-09-13T03:26:14.987465+00:00", "event": "network_result", "host": "api.deepseek.com", "status": "connected", "external": true}
+{"time": "2026-09-13T03:26:27.532324+00:00", "event": "llm_result", "status": "success", "stage": "clarify", "model": "deepseek-flash", "usage": {"prompt_tokens": 271, "completion_tokens": 2374, "total_tokens": 2645}}
+{"time": "2026-09-13T03:26:27.535331+00:00", "event": "operation", "action": "agent_clarify", "status": "success"}

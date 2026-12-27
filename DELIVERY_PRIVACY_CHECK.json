@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "text_files_scanned": 297,
+  "runtime_data_excluded": true,
+  "limits": "Allowlisted source/public examples and pattern checks; arbitrary business privacy is not automatically detectable."
+}

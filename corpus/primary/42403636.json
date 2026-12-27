@@ -1,0 +1,10 @@
+{
+ "pmid": "42403636",
+ "doi": "10.1016/j.isci.2026.116415",
+ "title": "Repurposing primaquine diphosphate for imatinib-resistant chronic myeloid leukemia via targeting BCR-ABL and Wnt/β-catenin pathway.",
+ "abstract": "Chronic myeloid leukemia (CML) is defined by the Philadelphia chromosome-derived  BCR::ABL1  fusion gene. Imatinib, a first-line treatment targeting the BCR-ABL protein, has markedly improved clinical outcomes in patients with  BCR::ABL1   +  CML. However, drug resistance remains a critical therapeutic challenge in the management of CML. In this study, we uncovered that low concentrations of antimalarial drug primaquine diphosphate (PRQ) induced the differentiation of imatinib-resistant CML cells, while high concentrations triggered their apoptosis. Mechanistically, PRQ inhibited the Wnt/β-catenin pathway and promoted the degradation of both wild-type and multiple imatinib-resistant  BCR::ABL1  mutants. Furthermore, PRQ effectively induced differentiation, inhibited colony formation of primary CML blasts, and suppressed the neoplastic growth of imatinib-resistant CML cells in a murine xenograft model. These findings suggest that the antimalarial drug PRQ may have potential for overcoming imatinib resistance in CML, warranting further evaluation as a repurposed candidate.",
+ "retrieved_at": "2026-09-13T16:17:46",
+ "url": "https://europepmc.org/article/MED/42403636",
+ "corrections": [],
+ "sha256": "4f8da285a81ae86ae4c65b00b7f4275bb3f4026a6a46b33069d3a62f752e546b"
+}

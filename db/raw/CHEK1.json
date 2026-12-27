@@ -1,0 +1,780 @@
+{
+ "id": "ENSG00000149554",
+ "approvedSymbol": "CHEK1",
+ "approvedName": "checkpoint kinase 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Serine/threonine-protein kinase which is required for checkpoint-mediated cell cycle arrest and activation of DNA repair in response to the presence of DNA damage or unreplicated DNA (PubMed:11535615, PubMed:12399544, PubMed:12446774, PubMed:14559997, PubMed:14988723, PubMed:15311285, PubMed:15650047, PubMed:15665856, PubMed:32357935). May also negatively regulate cell cycle progression during unperturbed cell cycles (PubMed:11535615, PubMed:12399544, PubMed:12446774, PubMed:14559997, PubMed:14988723, PubMed:15311285, PubMed:15650047, PubMed:15665856). This regulation is achieved by a number of mechanisms that together help to preserve the integrity of the genome (PubMed:11535615, PubMed:12399544, PubMed:12446774, PubMed:14559997, PubMed:14988723, PubMed:15311285, PubMed:15650047, PubMed:15665856). Recognizes the substrate consensus sequence [R-X-X- S/T] (PubMed:11535615, PubMed:12399544, PubMed:12446774, PubMed:14559997, PubMed:14988723, PubMed:15311285, PubMed:15650047, PubMed:15665856). Binds to and phosphorylates CDC25A, CDC25B and CDC25C (PubMed:12676583, PubMed:12676925, PubMed:12759351, PubMed:14559997, PubMed:14681206, PubMed:19734889, PubMed:9278511). Phosphorylation of CDC25A at 'Ser-178' and 'Thr-507' and phosphorylation of CDC25C at 'Ser-216' creates binding sites for 14-3-3 proteins which inhibit CDC25A and CDC25C (PubMed:9278511). Phosphorylation of CDC25A at 'Ser- 76', 'Ser-124', 'Ser-178', 'Ser-279' and 'Ser-293' promotes proteolysis of CDC25A (PubMed:12676583, PubMed:12676925, PubMed:12759351, PubMed:14681206, PubMed:19734889, PubMed:9278511). Phosphorylation of CDC25A at 'Ser-76' primes the protein for subsequent phosphorylation at 'Ser-79', 'Ser-82' and 'Ser-88' by NEK11, which is required for polyubiquitination and degradation of CDCD25A (PubMed:19734889, PubMed:20090422, PubMed:9278511). Inhibition of CDC25 leads to increased inhibitory tyrosine phosphorylation of CDK-cyclin complexes and blocks cell cycle progression (PubMed:9278511). Also phosphorylates NEK6 (PubMed:18728393). Binds to and phosphorylates RAD51 at 'Thr-309', which promotes the release of RAD51 from BRCA2 and enhances the association of RAD51 with chromatin, thereby promoting DNA repair by homologous recombination (PubMed:15665856). Phosphorylates multiple sites within the C-terminus of TP53, which promotes activation of TP53 by acetylation and promotes cell cycle arrest and suppression of cellular proliferation (PubMed:10673501, PubMed:15659650, PubMed:16511572). Also promotes repair of DNA cross-links through phosphorylation of FANCE (PubMed:17296736). Binds to and phosphorylates TLK1 at 'Ser-743', which prevents the TLK1-dependent phosphorylation of the chromatin assembly factor ASF1A (PubMed:12660173, PubMed:12955071). This may enhance chromatin assembly both in the presence or absence of DNA damage (PubMed:12660173, PubMed:12955071). May also play a role in replication fork maintenance through regulation of PCNA (PubMed:18451105). May regulate the transcription of genes that regulate cell-cycle progression through the phosphorylation of histones (By similarity). Phosphorylates histone H3.1 (to form H3T11ph), which leads to epigenetic inhibition of a subset of genes (By similarity). May also phosphorylate RB1 to promote its interaction with the E2F family of transcription factors and subsequent cell cycle arrest (PubMed:17380128). Phosphorylates SPRTN, promoting SPRTN recruitment to chromatin (PubMed:31316063). Reduces replication stress and activates the G2/M checkpoint, by phosphorylating and inactivating PABIR1/FAM122A and promoting the serine/threonine-protein phosphatase 2A-mediated dephosphorylation and stabilization of WEE1 levels and activity (PubMed:33108758). {ECO:0000250|UniProtKB:O35280, ECO:0000269|PubMed:10673501, ECO:0000269|PubMed:11535615, ECO:0000269|PubMed:12399544, ECO:0000269|PubMed:12446774, ECO:0000269|PubMed:12660173, ECO:0000269|PubMed:12676583, ECO:0000269|PubMed:12676925, ECO:0000269|PubMed:12759351, ECO:0000269|PubMed:12955071, ECO:0000269|PubMed:14559997, ECO:0000269|PubMed:14681206, ECO:0000269|PubMed:14988723, ECO:0000269|PubMed:15311285, ECO:0000269|PubMed:15650047, ECO:0000269|PubMed:15659650, ECO:0000269|PubMed:15665856, ECO:0000269|PubMed:16511572, ECO:0000269|PubMed:17296736, ECO:0000269|PubMed:17380128, ECO:0000269|PubMed:18451105, ECO:0000269|PubMed:18728393, ECO:0000269|PubMed:19734889, ECO:0000269|PubMed:20090422, ECO:0000269|PubMed:31316063, ECO:0000269|PubMed:32357935, ECO:0000269|PubMed:33108758, ECO:0000269|PubMed:9278511}.",
+  "[Isoform 2]: Endogenous repressor of isoform 1, interacts with, and antagonizes CHK1 to promote the S to G2/M phase transition. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Chromosome"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Vesicles"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 9,
+  "rows": [
+   {
+    "id": "092728a59866d7db4980e91037c314e41dd05e1f5688df753655e593d4d7a332",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "PF-00477736",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "32f934e5ffc5552b632d4eca17bce26b493199078dadb0816ce23eba7977af5d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "RABUSERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "52490da439bc1670d5b2b79710ba04077c1e28b20d34f1d7c99b7699d474f038",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RG-7602",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "9ab829d296de6c7772890471cde72e72e59e8ee919f4915f3dfa1e335693a7f6",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "RG-7741",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "ab0983bd040daf6e8df614862b84802af34573e3f777a3f872f8898455815fc5",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "PREXASERTIB",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "desmoplastic small round cell tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "rhabdomyosarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "anal squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "central nervous system neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "medulloblastoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "bcd8f998f4ad3670bc66c198ba163e914724bc5a9845e8c879050b47cb5ee0c4",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "XL-844",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "d7521c928aad24a4c3edef6e2ca714b0ba0e57e69d440988b9e58f3080358243",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "SCH-900776",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hodgkins lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f1a7919540d4cf7a4d6e015b62a39048e035a5da17b9e5feb12c4c9793c92794",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "UCN-01",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "3-phosphoinositide dependent protein kinase-1 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 6 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Protein kinase C (PKC) inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Cyclin-dependent kinase 4 inhibitor"
+       },
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "kidney cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "anaplastic large cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "peritoneum cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic myelogenous leukemia, BCR-ABL1 positive"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fc824c72c99b70e23dd742b89a57c4ca4c608341da57741a64c64c569378107d",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "AZD-7762",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 472,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.541715499733852
+   },
+   {
+    "disease": {
+     "name": "oocyte/zygote/embryo maturation arrest 21"
+    },
+    "score": 0.4782548109547383
+   },
+   {
+    "disease": {
+     "name": "Male infertility due to gonadal dysgenesis or sperm disorder"
+    },
+    "score": 0.26609749537298527
+   },
+   {
+    "disease": {
+     "name": "alopecia areata"
+    },
+    "score": 0.2514039605401736
+   },
+   {
+    "disease": {
+     "name": "Inherited cancer-predisposing syndrome"
+    },
+    "score": 0.1478319418738807
+   },
+   {
+    "disease": {
+     "name": "hereditary neoplastic syndrome"
+    },
+    "score": 0.1478319418738807
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.13723126068943714
+   },
+   {
+    "disease": {
+     "name": "breast cancer"
+    },
+    "score": 0.13298929250207087
+   }
+  ]
+ }
+}

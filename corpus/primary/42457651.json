@@ -1,0 +1,10 @@
+{
+ "pmid": "42457651",
+ "doi": "10.1021/acs.jmedchem.6c00822",
+ "title": "Discovery of BBI-355, a Potent, Selective, and Orally Available Checkpoint Kinase 1 Inhibitor for the Treatment of Extrachromosomal DNA Oncogene-Amplified Cancers.",
+ "abstract": "Checkpoint kinase 1 (CHK1), a master regulator of replication stress, has been investigated as a potential therapeutic target for over two decades. More recently, CHK1 has been implicated as a target for the treatment of ecDNA-driven, oncogene-amplified cancers. However, clinical-stage CHK1 inhibitors have historically faced challenges related to dosing schedule, tolerability, and clinical efficacy, although recent studies suggest that biomarker-driven approaches and alternative dosing strategies may address some of these limitations. Structure-guided optimization led to the discovery of BBI-355, a potent, selective, and orally available CHK1 inhibitor. BBI-355 demonstrates strong antitumor activity when dosed orally in mouse xenograft models, achieving regressions both as a single agent and in combination with targeted therapies. BBI-355 also displays favorable ADMET and PK properties and has been advanced to a clinical trial for patients with oncogene amplified cancers.",
+ "retrieved_at": "2026-09-13T16:22:21",
+ "url": "https://europepmc.org/article/MED/42457651",
+ "corrections": [],
+ "sha256": "72f83b558057fd03488b98e48c464dd72ae7adb587d9f0fe7d577de9614e4c8f"
+}

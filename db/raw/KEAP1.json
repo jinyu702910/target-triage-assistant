@@ -1,0 +1,597 @@
+{
+ "id": "ENSG00000079999",
+ "approvedSymbol": "KEAP1",
+ "approvedName": "kelch like ECH associated protein 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Substrate-specific adapter of a BCR (BTB-CUL3-RBX1) E3 ubiquitin ligase complex that regulates the response to oxidative stress by targeting NFE2L2/NRF2 for ubiquitination (PubMed:14585973, PubMed:15379550, PubMed:15572695, PubMed:15601839, PubMed:15983046, PubMed:37339955). KEAP1 acts as a key sensor of oxidative and electrophilic stress: in normal conditions, the BCR(KEAP1) complex mediates ubiquitination and degradation of NFE2L2/NRF2, a transcription factor regulating expression of many cytoprotective genes (PubMed:15601839, PubMed:16006525). In response to oxidative stress, different electrophile metabolites trigger non-enzymatic covalent modifications of highly reactive cysteine residues in KEAP1, leading to inactivate the ubiquitin ligase activity of the BCR(KEAP1) complex, promoting NFE2L2/NRF2 nuclear accumulation and expression of phase II detoxifying enzymes (PubMed:16006525, PubMed:17127771, PubMed:18251510, PubMed:19489739, PubMed:29590092). In response to selective autophagy, KEAP1 is sequestered in inclusion bodies following its interaction with SQSTM1/p62, leading to inactivation of the BCR(KEAP1) complex and activation of NFE2L2/NRF2 (PubMed:20452972). The BCR(KEAP1) complex also mediates ubiquitination of SQSTM1/p62, increasing SQSTM1/p62 sequestering activity and degradation (PubMed:28380357). The BCR(KEAP1) complex also targets BPTF and PGAM5 for ubiquitination and degradation by the proteasome (PubMed:15379550, PubMed:17046835). {ECO:0000269|PubMed:14585973, ECO:0000269|PubMed:15379550, ECO:0000269|PubMed:15572695, ECO:0000269|PubMed:15601839, ECO:0000269|PubMed:15983046, ECO:0000269|PubMed:16006525, ECO:0000269|PubMed:17046835, ECO:0000269|PubMed:17127771, ECO:0000269|PubMed:18251510, ECO:0000269|PubMed:19489739, ECO:0000269|PubMed:20452972, ECO:0000269|PubMed:28380357, ECO:0000269|PubMed:29590092, ECO:0000269|PubMed:37339955}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Centriolar satellite"
+  },
+  {
+   "location": "Nucleoplasm"
+  },
+  {
+   "location": "Cytosol"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 4,
+  "rows": [
+   {
+    "id": "2956e364b1a00820c929a5332fd4d556cb89b168ee567bb3fa1311210d7623a1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DIMETHYL FUMARATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Kelch-like ECH-associated protein 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "relapsing-remitting multiple sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "immune system disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenomyeloneuropathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rheumatoid arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "obstructive sleep apnea syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "psoriatic arthritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary cutaneous T-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "atrophic macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "age-related macular degeneration"
+      }
+     },
+     {
+      "disease": {
+       "name": "intracerebral hemorrhage"
+      }
+     },
+     {
+      "disease": {
+       "name": "ischemic stroke"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "B-cell chronic lymphocytic leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "relapsing-remitting multiple sclerosis"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7a34d7afdf9497adab7cebf38df61211c4f9b50ba365371602ac5366a55eefdc",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DIROXIMEL FUMARATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Kelch-like ECH-associated protein 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "relapsing-remitting multiple sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "immune system disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peripheral arterial disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "schizophrenia"
+      }
+     }
+    ]
+   },
+   {
+    "id": "99b038cca5488d85f11ed24f1d43fd95abae8de78ba18246f2149dd071347768",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MONOMETHYL FUMARATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Kelch-like ECH-associated protein 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "B-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "relapsing-remitting multiple sclerosis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "eee9b666915fe2d351c0f4f673f845606b810ca6511933f526b7232b367d1b96",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "BARDOXOLONE METHYL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma antagonist"
+       },
+       {
+        "mechanismOfAction": "Inhibitor of nuclear factor kappa B kinase beta subunit inhibitor"
+       },
+       {
+        "mechanismOfAction": "Keap1/Nrf2 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "mixed connective tissue disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "autosomal dominant polycystic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alport syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "diabetic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic kidney disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "IgA glomerulonephritis"
+      }
+     },
+     {
+      "disease": {
+       "name": "focal segmental glomerulosclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "lymphoid neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1010,
+  "rows": [
+   {
+    "disease": {
+     "name": "multiple sclerosis"
+    },
+    "score": 0.6361613214823261
+   },
+   {
+    "disease": {
+     "name": "lung adenocarcinoma"
+    },
+    "score": 0.61331566786036
+   },
+   {
+    "disease": {
+     "name": "relapsing-remitting multiple sclerosis"
+    },
+    "score": 0.5571617028060595
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.5493541158438605
+   },
+   {
+    "disease": {
+     "name": "squamous cell lung carcinoma"
+    },
+    "score": 0.5146378234053925
+   },
+   {
+    "disease": {
+     "name": "psoriasis"
+    },
+    "score": 0.4757098361341419
+   },
+   {
+    "disease": {
+     "name": "hepatocellular carcinoma"
+    },
+    "score": 0.4686869430770564
+   },
+   {
+    "disease": {
+     "name": "immune system disorder"
+    },
+    "score": 0.46243679317423314
+   }
+  ]
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "id": "ENSG00000105388",
+ "approvedSymbol": "CEACAM5",
+ "approvedName": "CEA cell adhesion molecule 5",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Cell surface glycoprotein that plays a role in cell adhesion, intracellular signaling and tumor progression (PubMed:10864933, PubMed:10910050, PubMed:2803308). Mediates homophilic and heterophilic cell adhesion with other carcinoembryonic antigen-related cell adhesion molecules, such as CEACAM6 (PubMed:2803308). Plays a role as an oncogene by promoting tumor progression; induces resistance to anoikis of colorectal carcinoma cells (PubMed:10910050). {ECO:0000269|PubMed:10864933, ECO:0000269|PubMed:10910050, ECO:0000269|PubMed:2803308}.",
+  "(Microbial infection) Receptor for E.coli Dr adhesins. Binding of E.coli Dr adhesins leads to dissociation of the homodimer. ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Lipid-anchor, GPI-anchor ; Extracellular side"
+  },
+  {
+   "location": "Apical cell membrane"
+  },
+  {
+   "location": "Cell surface"
+  },
+  {
+   "location": "Plasma membrane"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 5,
+  "rows": [
+   {
+    "id": "1c2e3680b6afcc6ee49c8f2a4a04065af8cec3196572fb49d1e5ef82a09a3f7c",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ARCITUMOMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Carcinoembryonic antigen-related cell adhesion molecule 5 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "radiologic finding"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "67d760855cbb5ddf5737a0e920467f89a524532ebcf6f6661195e74fe038a63d",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "LABETUZUMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Carcinoembryonic antigen-related cell adhesion molecule 5 other"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "exocrine pancreatic carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast carcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c0466857cfbc5ba5a0bb9f945c17afb0afb2f8adecebeccb75c9cea434031660",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "LABETUZUMAB GOVITECAN",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Carcinoembryonic antigen-related cell adhesion molecule 5 binding agent"
+       },
+       {
+        "mechanismOfAction": "DNA topoisomerase 1 inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ebfcaf2241c059676b935381a10b732e0ca8043b2a18421cb4c8570c08dca461",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "MEDI-565",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T-cell surface glycoprotein CD3 epsilon chain cross-linking agent"
+       },
+       {
+        "mechanismOfAction": "Carcinoembryonic antigen-related cell adhesion molecule 5 cross-linking agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "f9af0e28df7c745551aeb181035b6f77a176e7375d9226e043ecf9d246d401cf",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "TUSAMITAMAB RAVTANSINE",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Carcinoembryonic antigen-related cell adhesion molecule 5 binding agent"
+       },
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastroesophageal junction adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 1373,
+  "rows": [
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.45193086660426607
+   },
+   {
+    "disease": {
+     "name": "breast cancer"
+    },
+    "score": 0.42573017230987065
+   },
+   {
+    "disease": {
+     "name": "non-small cell lung carcinoma"
+    },
+    "score": 0.39878801430476707
+   },
+   {
+    "disease": {
+     "name": "colorectal neoplasm"
+    },
+    "score": 0.3793466323705328
+   },
+   {
+    "disease": {
+     "name": "gonorrhea"
+    },
+    "score": 0.3792344876005168
+   },
+   {
+    "disease": {
+     "name": "radiologic finding"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "autoimmune disorder of central nervous system"
+    },
+    "score": 0.21792379030145242
+   },
+   {
+    "disease": {
+     "name": "dementia"
+    },
+    "score": 0.1452780896025584
+   }
+  ]
+ }
+}

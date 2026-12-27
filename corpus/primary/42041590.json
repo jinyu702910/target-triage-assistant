@@ -1,0 +1,10 @@
+{
+ "pmid": "42041590",
+ "doi": "10.3390/cells15080721",
+ "title": "Stemness and Survival: CD117<sup>+</sup>/CD133<sup>+</sup> Subpopulations Sustain PI3K Signaling and Drive Imatinib Resistance in Head and Neck Mucosal Melanoma.",
+ "abstract": "Head and neck mucosal melanoma (HNMM) arises in the nasal and oral cavities and has the propensity to metastasize to local and distant body sites. HNMM is also notable for its resistance to available therapeutics. The rarity of this disease makes it difficult to conduct large-scale clinical studies to develop standard treatment protocols. In contrast to cutaneous melanoma, c-Kit-dependent pathways are well studied in HNNMM and provide a potential therapeutic target. We identified and isolated genetically distinct subpopulations with stem cell characteristics in HNMM samples bearing Kit wild-type and mutations. Functional analysis of these subpopulations reveals that, in addition to expressing the stem cell marker proteins CD20, CD117, CD133, and CD166, these subpopulations are characterized by self-renewal potential, migratory capacity, and resistance to Kit inhibitors such as Imatinib. Immunofluorescence staining and inhibition experiments demonstrate that the maintenance and resistance of HHMM subpopulations to Kit inhibitors is mediated by the Kit signal to the PI3K signaling pathway. The KIT signal to the PI3K signaling pathway does not result exclusively from a KIT mutation localized to Exon 17, but can also be triggered by mutations localized to Exons 11 and 13. In the present study, we identify and characterize an HNMM subpopulation with stemness properties in patients with c-Kit wild-type and mutation, and demonstrate for the first time the mechanisms by which the CD117 + /CD133 +  HNMM subpopulations survive and confer resistance to the specific inhibitor of c-Kit mutation.",
+ "retrieved_at": "2026-09-13T16:40:18",
+ "url": "https://europepmc.org/article/MED/42041590",
+ "corrections": [],
+ "sha256": "6f5878172f49b63af7facf53b07cf4a87e4d65734da1ee3cf5164c5973714a77"
+}

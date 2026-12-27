@@ -1,0 +1,10 @@
+{
+ "pmid": "42082482",
+ "doi": "10.1038/s41467-026-72650-y",
+ "title": "Characterization of KRAS<sup>G12C</sup> inhibitor olomorasib single-agent and combination with activity in KRAS<sup>G12C</sup>-mutant models.",
+ "abstract": "The impact of first-generation covalent KRAS G12C  inhibitors has been reduced due to the development of drug resistance, tolerability and challenges combining with immunotherapy. We designed olomorasib, a next-generation GDP-binding KRAS G12C  inhibitor, for nanomolar potency as well as selectivity over wild-type inhibition. In both in vitro and in vivo models of KRAS G12C  -mutant cancers, olomorasib reduces RAS activity and pERK levels, leading to substantial and significant tumor growth inhibition. Additionally, olomorasib combined with immune checkpoint inhibitors demonstrates greater anti-tumor activity compared to monotherapy. Furthermore, we demonstrate that olomorasib binds tightly to KRAS G12C  even in the presence of clinically relevant second site mutations, a known mechanism of resistance and limitation to currently approved KRAS G12C  inhibitors. These findings suggest that olomorasib could be effective for patients with KRAS G12C  mutant cancers either as monotherapy or in combination with immunotherapy. Olomorasib monotherapy and combination treatments are currently being investigated clinically.",
+ "retrieved_at": "2026-09-13T16:05:22",
+ "url": "https://europepmc.org/article/MED/42082482",
+ "corrections": [],
+ "sha256": "619bc84c22d14ee437ac2d49c805db5fef36e256e3956bb20f02f60b02848437"
+}

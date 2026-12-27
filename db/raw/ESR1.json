@@ -1,0 +1,5292 @@
+{
+ "id": "ENSG00000091831",
+ "approvedSymbol": "ESR1",
+ "approvedName": "estrogen receptor 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE- independent signaling. Ligand binding induces a conformational change allowing subsequent or combinatorial association with multiprotein coactivator complexes through LXXLL motifs of their respective components. Mutual transrepression occurs between the estrogen receptor (ER) and NF-kappa-B in a cell-type specific manner. Decreases NF-kappa- B DNA-binding activity and inhibits NF-kappa-B-mediated transcription from the IL6 promoter and displace RELA/p65 and associated coregulators from the promoter. Recruited to the NF-kappa-B response element of the CCL2 and IL8 promoters and can displace CREBBP. Present with NF-kappa-B components RELA/p65 and NFKB1/p50 on ERE sequences. Can also act synergistically with NF-kappa-B to activate transcription involving respective recruitment adjacent response elements; the function involves CREBBP. Can activate the transcriptional activity of TFF1. Also mediates membrane-initiated estrogen signaling involving various kinase cascades. Essential for MTA1-mediated transcriptional regulation of BRCA1 and BCAS3 (PubMed:17922032). Maintains neuronal survival in response to ischemic reperfusion injury when in the presence of circulating estradiol (17-beta-estradiol/E2) (By similarity). {ECO:0000250|UniProtKB:P06211, ECO:0000269|PubMed:10681512, ECO:0000269|PubMed:10816575, ECO:0000269|PubMed:11477071, ECO:0000269|PubMed:11682626, ECO:0000269|PubMed:14764652, ECO:0000269|PubMed:15078875, ECO:0000269|PubMed:15891768, ECO:0000269|PubMed:16043358, ECO:0000269|PubMed:16617102, ECO:0000269|PubMed:16684779, ECO:0000269|PubMed:17922032, ECO:0000269|PubMed:17932106, ECO:0000269|PubMed:18247370, ECO:0000269|PubMed:19350539, ECO:0000269|PubMed:20074560, ECO:0000269|PubMed:20705611, ECO:0000269|PubMed:21330404, ECO:0000269|PubMed:22083956, ECO:0000269|PubMed:37478846, ECO:0000269|PubMed:7651415, ECO:0000269|PubMed:9328340}.",
+  "[Isoform 3]: Involved in activation of NOS3 and endothelial nitric oxide production (PubMed:21937726). Isoforms lacking one or several functional domains are thought to modulate transcriptional activity by competitive ligand or DNA binding and/or heterodimerization with the full-length receptor (PubMed:10970861). Binds to ERE and inhibits isoform 1 (PubMed:10970861). {ECO:0000269|PubMed:10970861, ECO:0000269|PubMed:21937726}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cytoplasm"
+  },
+  {
+   "location": "Cell membrane ; Peripheral membrane protein ; Cytoplasmic side"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Cell membrane; Peripheral membrane protein; Cytoplasmic side"
+  },
+  {
+   "location": "Cell membrane; Single- pass type I membrane protein"
+  },
+  {
+   "location": "Nucleus"
+  },
+  {
+   "location": "Golgi apparatus"
+  },
+  {
+   "location": "Cell membrane"
+  },
+  {
+   "location": "Vesicles"
+  },
+  {
+   "location": "Nucleoplasm"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 51,
+  "rows": [
+   {
+    "id": "0783115c125cbf96321c585bf7cb6d6a2dbf8553de10966dd7e1851cc439c53f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "MESTRANOL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "contraception"
+      }
+     }
+    ]
+   },
+   {
+    "id": "07f7c9d5ac3d2a9b0449b46329f7bb7db1c892fcf91310b258bfc131530a8869",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ARZOXIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "0e2f048fe32e361f3d0c282383c351195bc9363ac7f5c247616895050bc3df4a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "SYNTHETIC CONJUGATED ESTROGENS, B",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "11bf5a62d39ff62a357240aa75b6c8638c90e2cf0eb6d9abb07c877492f9f006",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "GTX-758",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "16a205eeebb1dce88735da2b088edf31e362708f79f28301be04bb753f066cd7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTRIOL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urgency urinary incontinence"
+      }
+     },
+     {
+      "disease": {
+       "name": "pelvic organ prolapse"
+      }
+     },
+     {
+      "disease": {
+       "name": "Stress urinary incontinence"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "overactive bladder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "relapsing-remitting multiple sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "hereditary hemorrhagic telangiectasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "epistaxis"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Dyspareunia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovulation"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "1c8739e017b65d2a7af1e95c8e5253116c7a7b5433ca2df04fc36bafcc6bf149",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTRADIOL ACETATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "200560568c8c33d9c3b2deb15275c30f3bf2e87afdee2d0e7f5901841bff8803",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CLOMIPHENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "female infertility"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "male infertility"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     }
+    ]
+   },
+   {
+    "id": "2367ced5bda7673feb6de574387e59799b5f7622fe34625cf58f4a627dc88dbb",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TOREMIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "mastodynia"
+      }
+     },
+     {
+      "disease": {
+       "name": "mastodynia"
+      }
+     },
+     {
+      "disease": {
+       "name": "desmoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian serous surface papillary adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "desmoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     }
+    ]
+   },
+   {
+    "id": "26535ea2bbce71a1f6ab1802a21d9196b1ac4c0fc6ebc8687489cab255ab89a2",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTROGENS, ESTERIFIED",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary ovarian failure"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "27e53000a1d8eb9cad19225f0caa336566937b86ebbd9fb6f7c0cceffeb83b0d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TOREMIFENE CITRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "27ea7291526551a5e85e86617254cc381458a5eb2c9bb051fb2de862fb722113",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "IDOXIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "289eb1ad02166cb0bef488a5ac0eee64f74af36721649cc1c73d33e59bdb0956",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DIENESTROL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "squamous cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "gastric neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "tumor of salivary gland"
+      }
+     },
+     {
+      "disease": {
+       "name": "urothelial carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "2dfaa23a6257e282cc67e004e4be36456056e3ec788c12fef05bc115df98ee7c",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTETROL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "pregnancy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "contraception"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hot flashes"
+      }
+     },
+     {
+      "disease": {
+       "name": "vulvovaginitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "blood pressure trait"
+      }
+     },
+     {
+      "disease": {
+       "name": "heart rate"
+      }
+     }
+    ]
+   },
+   {
+    "id": "302729d9fe4ca9da0650b99391f56ff138a2db8c6f1978a5847c5cf670b2efa1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTRADIOL CYPIONATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute respiratory distress syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "contraception"
+      }
+     }
+    ]
+   },
+   {
+    "id": "31007757f60737a0a1eebefb4d721e08b619e58cadd5e9c6ec6a64783f9a3608",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "AMCENESTRANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "319d652bf8f4fdbe366ad79a353d4064521e085504761fb69f8e8149dfe994e5",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TAMOXIFEN CITRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "adrenal gland cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "soft tissue sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "mesothelioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "thyroid cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "inflammatory breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain stem glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ocular melanoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "melanoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cystic fibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "3a4804fd1c2aa47bf3a9aeecb8e95532e3d785249e69c376ee4de02e746d026a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTRADIOL VALERATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Menorrhagia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "Premature ovarian insufficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary ovarian failure"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "mood disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Headache"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dysmenorrhea"
+      }
+     },
+     {
+      "disease": {
+       "name": "infertility disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "contraception"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "metabolic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Insulin resistance"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "anovulation"
+      }
+     },
+     {
+      "disease": {
+       "name": "overactive bladder"
+      }
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "3a5cc9ae1704048ecff55baead695af3dec30009ae25e364de4b83fca844dc5d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "QUINESTROL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "440233864e9ff0ec260b62e913c922b390916eb12d72741e5870b2496588883c",
+    "maxClinicalStage": "UNKNOWN",
+    "drug": {
+     "name": "ESTETROL ANHYDROUS",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "UNKNOWN",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Hot flashes"
+      }
+     },
+     {
+      "disease": {
+       "name": "contraception"
+      }
+     },
+     {
+      "disease": {
+       "name": "vulvovaginitis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "46d073c018f087f5033b600f0c78d8047aaf98a0465aa7c7f85d5468450c4900",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "FULVESTRANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha antagonist"
+       },
+       {
+        "mechanismOfAction": "Estrogen receptor degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "precocious puberty"
+      }
+     },
+     {
+      "disease": {
+       "name": "McCune-Albright syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "invasive lobular breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pulmonary arterial hypertension"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "progesterone-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hereditary diffuse gastric adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Familial gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Familial gastric cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrium adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bone metastasis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "female reproductive organ cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "lung cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-small cell squamous lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "cervical cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "biliary tract cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast tumor luminal A or B"
+      }
+     },
+     {
+      "disease": {
+       "name": "salivary gland carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "head and neck squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "colorectal cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "small cell lung carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "HER2 positive breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pancreatic ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "female reproductive organ cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic neuroendocrine tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "Inguinal hernia"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "4f32b43d1d8f4b009259df636da3d6983a1b5cab614d2e6f16cd5787be8ffc2c",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTRONE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "premenstrual tension"
+      }
+     }
+    ]
+   },
+   {
+    "id": "507e6b6e7fe76633031bc9147b0736d61f9c201e8032de5ec6d1639d80c02144",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTROPIPATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary ovarian failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "52edd08ce589fb3337fb36d5a1a9efc75dcffea3bed25bae91d05e3276642caa",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "BAZEDOXIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteopetrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "postmenopausal osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "postmenopausal osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "oxidative stress"
+      }
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "prediabetes syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Anxiety"
+      }
+     },
+     {
+      "disease": {
+       "name": "Hot flashes"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteoarthritis, hand"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "pancreatic adenocarcinoma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "5cd29d028009f0745e6b6490e8c74ad1f59b2de56855bd2be26ade084bc3f3fb",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "LASOFOXIFENE TARTRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "postmenopausal osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "6176b33bb02a79e96c2089062a3100d60c7e3fa0b70a763ed94cdf3cd956dc74",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ETHINYL ESTRADIOL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dysmenorrhea"
+      }
+     },
+     {
+      "disease": {
+       "name": "contraception"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "pregnancy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Dysmenorrhea"
+      }
+     },
+     {
+      "disease": {
+       "name": "acne"
+      }
+     },
+     {
+      "disease": {
+       "name": "hyperandrogenism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "amenorrhea"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "premenstrual tension"
+      }
+     },
+     {
+      "disease": {
+       "name": "Premature ovarian insufficiency"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemorrhage"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "migraine disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hirsutism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Dyspareunia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Short stature"
+      }
+     },
+     {
+      "disease": {
+       "name": "Ovarian Hyperandrogenism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "acromegaly"
+      }
+     },
+     {
+      "disease": {
+       "name": "anorexia nervosa"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hidradenitis suppurativa"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovulation"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "bipolar disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Menorrhagia"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": {
+       "name": "cystic fibrosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "HIV-1 infection"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "myocardial ischemia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Myalgia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Arthralgia"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Impaired glucose tolerance"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 2 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "abortion"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "HIV infectious disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "premature menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Premature ovarian insufficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Miscarriage"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "adenomyosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Insulin resistance"
+      }
+     },
+     {
+      "disease": {
+       "name": "Anxiety"
+      }
+     },
+     {
+      "disease": {
+       "name": "periodontal disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "gingivitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "blood pressure trait"
+      }
+     },
+     {
+      "disease": {
+       "name": "heart rate"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Irregular menstruation"
+      }
+     }
+    ]
+   },
+   {
+    "id": "68747c21fad31d1109cb56b3dfdf401169f6540fe7f5b2f349b0359c4d6360e0",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "GIREDESTRANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fallopian tube neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian epithelial tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "6924bf6d0797583817109f842f10f794f9e2be29ee1221bb622eca8a360d37bb",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "OSPEMIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dyspareunia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "postmenopausal atrophic vaginitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "6d5c02c930989ada9cece3fb32fb3c19f093b9b3a5f9a3f0ae44a8eccdb90230",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ELACESTRANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha degrader"
+       },
+       {
+        "mechanismOfAction": "Estrogen receptor alpha degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hot flashes"
+      }
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine corpus sarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "71aef5adc6fc95f1c818ce8e3b7eda97d9f80cdd6a5e21e29db3262f7b1e3696",
+    "maxClinicalStage": "PREAPPROVAL",
+    "drug": {
+     "name": "CAMIZESTRANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PREAPPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "72a8c387c86da5eb74af6b1ad644bfef7ae6428261b5fd77ff94740c6ce2d8b1",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TAMOXIFEN",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast adenocarcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "hepatocellular carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "liver cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "invasive ductal breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bipolar disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor negative breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Duchenne muscular dystrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "mastodynia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "peritoneum cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "diffuse large B-cell lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "desmoid tumor"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain stem glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fallopian tube carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bipolar disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "schizoaffective disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "amyotrophic lateral sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "hereditary hemorrhagic telangiectasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "epistaxis"
+      }
+     },
+     {
+      "disease": {
+       "name": "IgG4-related retroperitoneal fibrosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "malignant glioma"
+      }
+     },
+     {
+      "disease": {
+       "name": "transitional cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "urinary bladder carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant epithelial tumor of ovary"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "fallopian tube cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary peritoneal carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "bladder papillary urothelial carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "invasive lobular breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cervical squamous cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Cryptococcal meningitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypertensive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "bone metastasis"
+      }
+     },
+     {
+      "disease": {
+       "name": "mastodynia"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "neuroendocrine neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "sarcoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "malignant pancreatic neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "centronuclear myopathy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteosarcoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Duchenne muscular dystrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "glioblastoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Barrett esophagus"
+      }
+     },
+     {
+      "disease": {
+       "name": "Barrett esophagus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "renal cell carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "734db709c7395352db2fd474da04f39cb73856032a411d98d7dd07617c5cac95",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTROGENS, CONJUGATED",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary ovarian failure"
+      }
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dyspareunia"
+      }
+     },
+     {
+      "disease": {
+       "name": "postmenopausal atrophic vaginitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "postmenopausal osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrium adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "interstitial cystitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "interstitial cystitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "coronary atherosclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Shock"
+      }
+     },
+     {
+      "disease": {
+       "name": "brain injury"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ischemia reperfusion injury"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hot flashes"
+      }
+     },
+     {
+      "disease": {
+       "name": "ovarian dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "pelvic organ prolapse"
+      }
+     },
+     {
+      "disease": {
+       "name": "Urinary incontinence"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "7a63d2152f9f195b70e6e3fb63bf6127280fb8c2f9896e231c9f5b6baf87e1ed",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "FISPEMIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "erectile dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "chronic obstructive pulmonary disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     }
+    ]
+   },
+   {
+    "id": "7f380e1f50e23cb9e3dee60f725d2013da6a2bb317a43fea9650ce9c594e96d6",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "TAS-108",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha antagonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "82c4b856a7b0cd2dbda25615ae9b837c137d633775dd4cb51f35609b9b64a5b8",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DIETHYLSTILBESTROL DIPHOSPHATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8521f36cf50832aedc1e9dc206c0bc3a7aa97409d7cbe02d2a0f50e1e98fcdae",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "BRILANESTRANT",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "96c4c55763eeda38b1e685f8b567f687ab98f3515c9f2bbef0529a1687d1dc3a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CYCLOFENIL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "988e0518f4a8088dea506b0c59599c3bb1354225eec45a25be46906e07bddafb",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "MK-6913",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "a4f378cb2f527d71cfcea3e79ff4fcb380cc6b0e46a0c0d05f85401dc65bb281",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "ENCLOMIPHENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b2030581810a89d58a221978fffa7ad0adedd2556f72952d2e62f64d43776483",
+    "maxClinicalStage": "PHASE_3",
+    "drug": {
+     "name": "ACOLBIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_3",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "c04edf0eda054c9323e01e17537d99b1d4269f195c0443b79cad7327bac1ea74",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "POLYESTRADIOL PHOSPHATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c62cb5f9069e6884fdc3e4c855dfbf61de54cae86e0bcf560a3fd4c5e9c55b41",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "DROLOXIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "d04a8c80800b04c656f65ee33cf56e608146fe7362c3fc35a311c245a07e3f34",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "LASOFOXIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       },
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "viral infectious disease"
+      }
+     }
+    ]
+   },
+   {
+    "id": "d077c5daea2de898d5b85c2acd6fd8d873302bfc6acbf5237c6e07b5a6fc1a7d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CLOMIPHENE CITRATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "infertility disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemorrhage"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "female infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "anovulation"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadotropic hypogonadism"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "acromegaly"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "hyperprolactinemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "erectile dysfunction"
+      }
+     },
+     {
+      "disease": {
+       "name": "rotator cuff syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "female infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Azoospermia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "e2085cfe8bd9c80001b9662ea0d7552fe0cc790ea13767d56344d3b0f4409d4f",
+    "maxClinicalStage": "PHASE_1",
+    "drug": {
+     "name": "CHF4227",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_1",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "e9c42a15dc68ae58c3fc1b820bd7fb8b8b9d668152c469bd11d14aed405bb102",
+    "maxClinicalStage": "PHASE_2",
+    "drug": {
+     "name": "AFIMOXIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "PHASE_2",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen-related receptor gamma antagonist"
+       },
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast ductal adenocarcinoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ductal breast carcinoma in situ"
+      }
+     },
+     {
+      "disease": {
+       "name": "estrogen-receptor positive breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "eb9ffead2ff56cb6772a287dba3c0f7097fc8eab88eab44bf704daca2dfac12a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "DIETHYLSTILBESTROL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f08e0bb0c5b56378cb96c0160dbc110fca84e42549b307ba6e3fa190b019217a",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTRADIOL",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": {
+       "name": "hypogonadism"
+      }
+     },
+     {
+      "disease": {
+       "name": "Premature ovarian insufficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dyspareunia"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "primary ovarian failure"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "postmenopausal atrophic vaginitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "postmenopausal osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "contraception"
+      }
+     },
+     {
+      "disease": {
+       "name": "leiomyoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "coronary artery disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "essential hypertension"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hot flashes"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "amenorrhea"
+      }
+     },
+     {
+      "disease": {
+       "name": "anorexia nervosa"
+      }
+     },
+     {
+      "disease": {
+       "name": "Turner syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hemorrhage"
+      }
+     },
+     {
+      "disease": {
+       "name": "Uterine leiomyoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "uterine corpus leiomyoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "Dysmenorrhea"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophic Vaginitis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Infertility"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "schizophrenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "schizoaffective disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "adenomyosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "pregnancy"
+      }
+     },
+     {
+      "disease": {
+       "name": "post-traumatic stress disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "metabolic dysfunction-associated steatohepatitis"
+      }
+     },
+     {
+      "disease": {
+       "name": "premature menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Premature ovarian insufficiency"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Miscarriage"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "atherosclerosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "postpartum depression"
+      }
+     },
+     {
+      "disease": {
+       "name": "Mental deterioration"
+      }
+     },
+     {
+      "disease": {
+       "name": "psychotic symptoms"
+      }
+     },
+     {
+      "disease": {
+       "name": "mood disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovulation"
+      }
+     },
+     {
+      "disease": {
+       "name": "wound healing"
+      }
+     },
+     {
+      "disease": {
+       "name": "Anxiety"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Pruritus"
+      }
+     },
+     {
+      "disease": {
+       "name": "Recurrent urinary tract infections"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Hypercalciuria"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "pelvic organ prolapse"
+      }
+     },
+     {
+      "disease": {
+       "name": "vaginal discharge"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Osteopenia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "eating disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "triple-negative breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "bulimia nervosa"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "cerebral small vessel disease"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "suicidal ideation"
+      }
+     },
+     {
+      "disease": {
+       "name": "sexual dysfunction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Pain"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "rotator cuff syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "Obesity"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "premenstrual tension"
+      }
+     },
+     {
+      "disease": {
+       "name": "type 1 diabetes mellitus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "bacterial vaginosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian dysfunction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hypertensive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "heart disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Urinary incontinence"
+      }
+     },
+     {
+      "disease": {
+       "name": "systemic lupus erythematosus"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "skin aging"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fecal incontinence"
+      }
+     },
+     {
+      "disease": {
+       "name": "Bowel incontinence"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Urinary urgency"
+      }
+     },
+     {
+      "disease": {
+       "name": "overactive bladder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "arterial stiffness measurement"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "ovarian dysfunction"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "fibromyalgia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "major depressive episode"
+      }
+     },
+     {
+      "disease": {
+       "name": "polycystic ovary syndrome"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "sleep disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "insomnia"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Tall stature"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "urinary tract infection"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "f119ad33abe123d0c7b528c22d176cd6efc995a0c5f41fb6893152b43128bab4",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ELACESTRANT HYDROCHLORIDE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor alpha degrader"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "breast neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "male breast carcinoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "cancer"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     }
+    ]
+   },
+   {
+    "id": "f61da1202aeafead5c45feb7c6d1e42de78430e764e9d8f861279530cd811d3d",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "RALOXIFENE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor beta modulator"
+       },
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "postmenopausal osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "schizophrenia"
+      }
+     },
+     {
+      "disease": {
+       "name": "schizoaffective disorder"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "psychotic symptoms"
+      }
+     },
+     {
+      "disease": {
+       "name": "Cognitive impairment"
+      }
+     },
+     {
+      "disease": {
+       "name": "dementia"
+      }
+     },
+     {
+      "disease": {
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "COVID-19"
+      }
+     },
+     {
+      "disease": {
+       "name": "breast cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "endometriosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "endometrial cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "benign prostatic hyperplasia"
+      }
+     },
+     {
+      "disease": {
+       "name": "prostate cancer"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "Diarrhea"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fd27f4a743a9a0cd3a7efdf9c849ea85661524be91c202a3b4bd290b47451e23",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ESTROGENS, CONJUGATED SYNTHETIC A",
+     "drugType": "Unknown",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor agonist"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "menopause"
+      }
+     },
+     {
+      "disease": {
+       "name": "Atrophy"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": null
+     }
+    ]
+   },
+   {
+    "id": "fecdce16b17329a3f8d27f133dcdd2aec317e3db2b8ce5dade997338911a38b8",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "BAZEDOXIFENE ACETATE",
+     "drugType": "Small molecule",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Estrogen receptor modulator"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "postmenopausal osteoporosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "multiple sclerosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "Anxiety"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 3206,
+  "rows": [
+   {
+    "disease": {
+     "name": "breast cancer"
+    },
+    "score": 0.7356631572956897
+   },
+   {
+    "disease": {
+     "name": "breast carcinoma"
+    },
+    "score": 0.7110829209205298
+   },
+   {
+    "disease": {
+     "name": "osteoporosis"
+    },
+    "score": 0.7101805380073309
+   },
+   {
+    "disease": {
+     "name": "endometriosis"
+    },
+    "score": 0.6676172245306173
+   },
+   {
+    "disease": {
+     "name": "breast neoplasm"
+    },
+    "score": 0.6601486367162668
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.6595230948841362
+   },
+   {
+    "disease": {
+     "name": "Estrogen resistance syndrome"
+    },
+    "score": 0.6574558017792145
+   },
+   {
+    "disease": {
+     "name": "acne"
+    },
+    "score": 0.6105452552312747
+   }
+  ]
+ }
+}

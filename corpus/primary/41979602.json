@@ -1,0 +1,10 @@
+{
+ "pmid": "41979602",
+ "doi": "10.1158/1541-7786.mcr-24-0943",
+ "title": "Comparative ASCL1 Interactome Analysis Reveals CDK2-Cyclin A2 as Suppressors of Differentiation in MYCN-Amplified Neuroblastoma.",
+ "abstract": "Neuroblastoma is a heterogeneous pediatric cancer arising from developmentally arrested neuronal precursors, in which restoring differentiation offers therapeutic promise. Achaete-scute homolog 1 (ASCL1), a proneural transcription factor, is widely expressed in neuroblastoma and can drive either proliferation or differentiation depending on the cellular context. In this study, we show that distinct MYCN-amplified neuroblastoma cell lines exhibit differing differentiation responses to ASCL1 overexpression. By comparing genome-wide ASCL1 chromatin binding, transcriptional changes, and protein-protein interactions, we found that ASCL1 binds more extensively to neuronal proteins in a cell line that is more susceptible to ASCL1-driven differentiation but associates with cell-cycle regulators in less responsive cells. We show that cyclin-dependent kinase 2 (CDK2)-cyclin A2 bind ASCL1 in less responsive cells, with CDK-mediated phosphorylation of ASCL1 limiting the ability of ASCL1 to drive differentiation. Implications Our study reveals that context-dependent interactions of ASCL1 with protein partners on the chromatin control its ability to reengage a differentiation program in neuroblastoma.",
+ "retrieved_at": "2026-09-13T16:46:05",
+ "url": "https://europepmc.org/article/MED/41979602",
+ "corrections": [],
+ "sha256": "9a7c2808df078f42b180acfe9c330eee9e546f9d7c9525ced4a80678724e7dc7"
+}

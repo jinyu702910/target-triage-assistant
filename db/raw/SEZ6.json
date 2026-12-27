@@ -1,0 +1,213 @@
+{
+ "id": "ENSG00000063015",
+ "approvedSymbol": "SEZ6",
+ "approvedName": "seizure related 6 homolog",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "May play a role in cell-cell recognition and in neuronal membrane signaling. Seems to be important for the achievement of the necessary balance between dendrite elongation and branching during the elaboration of a complex dendritic arbor. Involved in the development of appropriate excitatory synaptic connectivity (By similarity). ."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane ; Single-pass type I membrane protein"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 289,
+  "rows": [
+   {
+    "disease": {
+     "name": "smoking initiation"
+    },
+    "score": 0.33017069658827647
+   },
+   {
+    "disease": {
+     "name": "Rare pervasive developmental disorder"
+    },
+    "score": 0.2665594701913412
+   },
+   {
+    "disease": {
+     "name": "ventricular fibrillation"
+    },
+    "score": 0.26144247223004685
+   },
+   {
+    "disease": {
+     "name": "gout"
+    },
+    "score": 0.2573551174926946
+   },
+   {
+    "disease": {
+     "name": "autosomal dominant nonsyndromic hearing loss"
+    },
+    "score": 0.11272185567883404
+   },
+   {
+    "disease": {
+     "name": "small cell lung carcinoma"
+    },
+    "score": 0.09228963178855043
+   },
+   {
+    "disease": {
+     "name": "Alzheimer disease"
+    },
+    "score": 0.07962846017288618
+   },
+   {
+    "disease": {
+     "name": "genetic developmental and epileptic encephalopathy"
+    },
+    "score": 0.07246840261533274
+   }
+  ]
+ }
+}

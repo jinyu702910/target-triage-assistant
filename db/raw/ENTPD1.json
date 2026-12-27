@@ -1,0 +1,219 @@
+{
+ "id": "ENSG00000138185",
+ "approvedSymbol": "ENTPD1",
+ "approvedName": "ectonucleoside triphosphate diphosphohydrolase 1",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Catalyzes the hydrolysis of nucleoside triphosphates (NTPs) and diphosphates (NDPs) (Probable) (PubMed:8529670, PubMed:8626624, PubMed:8955160, PubMed:8996251). The enzyme sequentially removes phosphate groups in two successive steps, converting NTPs to nucleoside monophosphates (NMPs) via NDP intermediates (Probable) (PubMed:8529670, PubMed:8626624, PubMed:8955160, PubMed:8996251). This activity contributes to the regulation of extracellular levels of nucleotides (Probable) (PubMed:8529670, PubMed:8626624, PubMed:8955160, PubMed:8996251). By hydrolyzing proinflammatory ATP and platelet- activating ADP to AMP, it blocks platelet aggregation and supports blood flow (PubMed:8955160, PubMed:8996251). {ECO:0000269|PubMed:8529670, ECO:0000269|PubMed:8626624, ECO:0000269|PubMed:8955160, ECO:0000269|PubMed:8996251, ECO:0000305|PubMed:10636909}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Membrane ; Multi-pass membrane protein"
+  },
+  {
+   "location": "Membrane, caveola"
+  },
+  {
+   "location": "Microtubules"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": true
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 0,
+  "rows": []
+ },
+ "associatedDiseases": {
+  "count": 1060,
+  "rows": [
+   {
+    "disease": {
+     "name": "Autosomal recessive spastic paraplegia type 64"
+    },
+    "score": 0.7613020575068336
+   },
+   {
+    "disease": {
+     "name": "hereditary spastic paraplegia 64"
+    },
+    "score": 0.6814321802524093
+   },
+   {
+    "disease": {
+     "name": "complex hereditary spastic paraplegia"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "neurodevelopmental disorder"
+    },
+    "score": 0.3695798546847018
+   },
+   {
+    "disease": {
+     "name": "diverticular disease"
+    },
+    "score": 0.3586889879715356
+   },
+   {
+    "disease": {
+     "name": "placental abruption"
+    },
+    "score": 0.3325581810097454
+   },
+   {
+    "disease": {
+     "name": "dementia"
+    },
+    "score": 0.28099560752348757
+   },
+   {
+    "disease": {
+     "name": "hereditary disease"
+    },
+    "score": 0.1931793414867929
+   }
+  ]
+ }
+}

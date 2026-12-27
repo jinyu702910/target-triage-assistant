@@ -1,0 +1,27 @@
+{
+  "status": "not_collected",
+  "requirements": [
+    "independent_annotators",
+    "target_and_source_disjoint",
+    "timestamp_freeze_before_evaluation",
+    "two_annotators_and_adjudication",
+    "sample_size_justification",
+    "no_tuning_on_test"
+  ],
+  "schema_version": "2.0",
+  "qa": [],
+  "identity": [],
+  "retrieval": [],
+  "case_schema": {
+    "id": "external-001",
+    "target": "existing_target_key",
+    "question": "question",
+    "expected": "answered|refused|partial",
+    "refs": [
+      "E1"
+    ],
+    "contains": [],
+    "stratum": "external_blind",
+    "label_origin": "independent_annotators"
+  }
+}

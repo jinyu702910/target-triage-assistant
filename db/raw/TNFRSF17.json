@@ -1,0 +1,576 @@
+{
+ "id": "ENSG00000048462",
+ "approvedSymbol": "TNFRSF17",
+ "approvedName": "TNF receptor superfamily member 17",
+ "biotype": "protein_coding",
+ "functionDescriptions": [
+  "Receptor for TNFSF13B/BLyS/BAFF and TNFSF13/APRIL. Promotes B-cell survival and plays a role in the regulation of humoral immunity. Activates NF-kappa-B and JNK. {ECO:0000269|PubMed:10801128, ECO:0000269|PubMed:10903733, ECO:0000269|PubMed:10973284}."
+ ],
+ "subcellularLocations": [
+  {
+   "location": "Cell membrane; Single-pass type III membrane protein"
+  },
+  {
+   "location": "Endomembrane system; Single-pass type III membrane protein"
+  },
+  {
+   "location": "Golgi apparatus"
+  },
+  {
+   "location": "Mitotic spindle"
+  }
+ ],
+ "tractability": [
+  {
+   "modality": "SM",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Structure with Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Ligand",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "High-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Med-Quality Pocket",
+   "value": false
+  },
+  {
+   "modality": "SM",
+   "label": "Druggable Family",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc high conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC high conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt loc med conf",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "UniProt SigP or TMHMM",
+   "value": true
+  },
+  {
+   "modality": "AB",
+   "label": "GO CC med conf",
+   "value": false
+  },
+  {
+   "modality": "AB",
+   "label": "Human Protein Atlas loc",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Approved Drug",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Phase 1 Clinical",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Literature",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "UniProt Ubiquitination",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Database Ubiquitination",
+   "value": true
+  },
+  {
+   "modality": "PR",
+   "label": "Half-life Data",
+   "value": false
+  },
+  {
+   "modality": "PR",
+   "label": "Small Molecule Binder",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Approved Drug",
+   "value": true
+  },
+  {
+   "modality": "OC",
+   "label": "Advanced Clinical",
+   "value": false
+  },
+  {
+   "modality": "OC",
+   "label": "Phase 1 Clinical",
+   "value": false
+  }
+ ],
+ "drugAndClinicalCandidates": {
+  "count": 5,
+  "rows": [
+   {
+    "id": "2653b7be59d7807bc82e67ab9573dcabd6585a4e0c23d1e7a8abf43733826bf7",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "IDECABTAGENE VICLEUCEL",
+     "drugType": "Gene",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tumor necrosis factor receptor superfamily member 17 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "vascular hemostatic disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "immunoproliferative disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "hemorrhagic disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "X-linked lymphoproliferative disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "blood disease"
+      }
+     },
+     {
+      "disease": {
+       "name": "Abnormality of blood and blood-forming tissues"
+      }
+     },
+     {
+      "disease": {
+       "name": "infectious mononucleosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "vascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "immune system disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "monoclonal gammopathy"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "cardiovascular disorder"
+      }
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "therapy-related myeloid neoplasm"
+      }
+     }
+    ]
+   },
+   {
+    "id": "473aeef73314f39f8bb38cc7cf3e816d03ab1858ebe3abb340b5db93d9b549fb",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "BELANTAMAB MAFODOTIN",
+     "drugType": "Antibody drug conjugate",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tumor necrosis factor receptor superfamily member 17 binding agent"
+       },
+       {
+        "mechanismOfAction": "Tubulin inhibitor"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "hematopoietic and lymphoid cell neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "smoldering plasma cell myeloma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "4e391001590718315f7e6e747965b65ca7dbe92f9accf269a2cd543312ca0def",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "CILTACABTAGENE AUTOLEUCEL",
+     "drugType": "Gene",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "Tumor necrosis factor receptor superfamily member 17 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "smoldering plasma cell myeloma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "c3ddd45142b27bf08b9a896dbeaa21ffe98f64119ba5bcaaec1a9a57be4fe42f",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "ELRANATAMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T cell surface glycoprotein CD3 binding agent"
+       },
+       {
+        "mechanismOfAction": "Tumor necrosis factor receptor superfamily member 17 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "smoldering plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "AL amyloidosis"
+      }
+     }
+    ]
+   },
+   {
+    "id": "cd5d226b54d17064d44eecc0647864bdf58a369d73178bac7af2d16f45fc8713",
+    "maxClinicalStage": "APPROVAL",
+    "drug": {
+     "name": "TECLISTAMAB",
+     "drugType": "Antibody",
+     "maximumClinicalStage": "APPROVAL",
+     "mechanismsOfAction": {
+      "rows": [
+       {
+        "mechanismOfAction": "T cell surface glycoprotein CD3 binding agent"
+       },
+       {
+        "mechanismOfAction": "Tumor necrosis factor receptor superfamily member 17 binding agent"
+       }
+      ]
+     }
+    },
+    "diseases": [
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "neoplasm"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell myeloma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "AL amyloidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "amyloidosis"
+      }
+     },
+     {
+      "disease": {
+       "name": "plasma cell leukemia"
+      }
+     },
+     {
+      "disease": {
+       "name": "non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": {
+       "name": "myelodysplastic syndrome"
+      }
+     },
+     {
+      "disease": {
+       "name": "acute myeloid leukemia by FAB classification"
+      }
+     },
+     {
+      "disease": {
+       "name": "mature T-cell and NK-cell non-Hodgkin lymphoma"
+      }
+     },
+     {
+      "disease": null
+     },
+     {
+      "disease": {
+       "name": "primary systemic amyloidosis"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "associatedDiseases": {
+  "count": 436,
+  "rows": [
+   {
+    "disease": {
+     "name": "plasma cell myeloma"
+    },
+    "score": 0.6801174921308886
+   },
+   {
+    "disease": {
+     "name": "neoplasm"
+    },
+    "score": 0.5549484110468081
+   },
+   {
+    "disease": {
+     "name": "gastric carcinoma"
+    },
+    "score": 0.4196107798365275
+   },
+   {
+    "disease": {
+     "name": "neurodegenerative disease"
+    },
+    "score": 0.3849090589999565
+   },
+   {
+    "disease": {
+     "name": "plasma cell neoplasm"
+    },
+    "score": 0.3730946615394496
+   },
+   {
+    "disease": {
+     "name": "monoclonal gammopathy"
+    },
+    "score": 0.3720837037269694
+   },
+   {
+    "disease": {
+     "name": "cardiovascular disorder"
+    },
+    "score": 0.37193079320477945
+   },
+   {
+    "disease": {
+     "name": "immune system disorder"
+    },
+    "score": 0.37165788556739093
+   }
+  ]
+ }
+}

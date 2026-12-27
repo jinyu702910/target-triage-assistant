@@ -1,0 +1,10 @@
+{
+ "pmid": "42612455",
+ "doi": "10.1016/j.bios.2026.119123",
+ "title": "Engineering bubble structures as Cas12a activators for highly sensitive monitoring of WRN helicase function.",
+ "abstract": "The Werner syndrome helicase (WRN) is a critical synthetic lethal target in microsatellite instability cancers, essential for resolving complex genomic structures like replication bubbles and R-loops. However, strategies to simultaneously discriminate WRN activity on DNA versus DNA-RNA substrates in living cells are lacking. Here, we developed a structure-specific CRISPR/Cas12a biosensing strategy to visualize WRN functional activity by engineering bubble-structure probes. These probes were rationally designed to structurally mimic DNA replication bubbles and R-loop associated DNA-RNA hybrids. Upon specific unwinding by WRN, the probes release a sequestered activator strand that triggers Cas12a trans-cleavage, effectively converting the unwinding event into an amplified fluorescent signal. This assay achieves low picomolar sensitivity (LODs: 5.6-6.0 pM) and exceptional selectivity against homologous RecQ helicases. Uniquely, this strategy enables the parallel quantification of WRN activity on both substrate types, providing insights into distinct WRN-mediated pathways for resolving genomic stress. We further demonstrated the strategy's utility by visualizing endogenous WRN dynamics in living cells and profiling the efficacy of small-molecule inhibitors. This work offers a powerful molecular toolkit for dissecting WRN biology and facilitating high-throughput drug screening in targeted cancer therapy.",
+ "retrieved_at": "2026-09-13T17:07:15",
+ "url": "https://europepmc.org/article/MED/42612455",
+ "corrections": [],
+ "sha256": "2aeb9aac28f73bc6fb2375ec059c9818b98cbe790291b5238bbe55d93ae781a0"
+}

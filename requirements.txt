@@ -1,0 +1,2 @@
+# 核心运行无需第三方依赖。Python >=3.10。
+# Agent/绘图/网页验收的可选依赖见 requirements-research.txt。

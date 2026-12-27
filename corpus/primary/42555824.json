@@ -1,0 +1,10 @@
+{
+ "pmid": "42555824",
+ "doi": "10.1091/mbc.e26-03-0142",
+ "title": "Centriolar satellites regulate <i>CEP350</i> mRNA stability and centrosome amplification.",
+ "abstract": "Messenger RNAs (mRNAs) accumulate at centrosomes in mitosis and interphase, yet the mechanisms governing their localization and their functional significance remain poorly understood. Here, we identify a centriolar satellite - RNA-binding protein (RBP) pathway that regulates CEP350 mRNA localization and stability to support centriole overduplication. We find that CEP350 mRNA localizes to centrosomes in S phase in a microtubule (MT)-dependent manner. The RBP, UNK and centriolar satellite protein, CEP131 stabilize CEP350 mRNA and promote its steady-state levels and centrosomal protein accumulation. CEP350 is required for PLK4-induced centriole overduplication but has limited effects on canonical centriole duplication. Disrupting the centriolar satellite - RBP pathway reduces centriole overduplication in triple-negative breast cancer cells, indicating CEP131 and UNK are potential therapeutic targets for reducing centriole overduplication.",
+ "retrieved_at": "2026-09-13T16:57:20",
+ "url": "https://europepmc.org/article/MED/42555824",
+ "corrections": [],
+ "sha256": "be3a4f34c68998b984c92156ac27cbab4a02b7806e7a6b64b8e32a5a9df2844e"
+}

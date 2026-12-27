@@ -1,0 +1,10 @@
+{
+ "pmid": "42451651",
+ "doi": "10.3390/molecules31132283",
+ "title": "Survivin-Targeting Antisense Oligonucleotides in Cancer Therapy.",
+ "abstract": "Survivin (BIRC5) is a key inhibitor of apoptosis that is highly overexpressed in many cancers, where it promotes tumour cell survival, mitotic progression, and resistance to therapy. Because survivin is largely absent from normal adult tissues, it represents a selective and promising target for cancer treatment. Antisense oligonucleotides (ASOs) provide a precise approach to silence survivin by targeting its transcripts. Preclinical studies have shown that ASO-mediated reduction of survivin is associated with increased cancer cell death, inhibition of tumour growth, and enhanced sensitivity to other treatments. Early-phase clinical trials of survivin-targeting ASOs have shown evidence of target engagement but ultimately failed to demonstrate consistent clinical benefit and/or encountered dose-limiting toxicities, which hindered their further development. This review outlines survivin's central role in cancer biology, the principles of ASO therapeutics (sequence design, mechanisms of action, chemical modifications, and delivery strategies), and the progress in preclinical and clinical development of survivin-targeting ASOs, while also discussing key challenges that may contribute to their clinical limitations, including inefficient delivery, off-target effects, and systemic toxicities. Collectively, the current status of survivin-targeting ASOs underscores the need for synergistic optimization of delivery platforms and molecular chemistry to improve efficacy and safety, thereby enabling their use in personalised and combination cancer treatment approaches.",
+ "retrieved_at": "2026-09-13T16:17:46",
+ "url": "https://europepmc.org/article/MED/42451651",
+ "corrections": [],
+ "sha256": "2517636c6e67e127e116376776d82d11fbb209642afa51e3d5349da54fe81e7b"
+}
