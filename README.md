@@ -31,7 +31,7 @@ python -m rag.demo "CLDN18.2" --qa "SPOTLIGHT的样本量是多少"
 python experiments/evaluate_v2.py  # 复现评测
 ```
 
-Python 3.10+。离线查看直接打开 `靶点梳理助手_离线演示.html`。
+Python 3.10+。
 配外部模型请复制 `platform-settings.example.json`，密钥走环境变量。
 
 ## 结果与口径
@@ -53,5 +53,5 @@ Python 3.10+。离线查看直接打开 `靶点梳理助手_离线演示.html`�
 脱敏快照，用于独立查看与复跑。按团队约定不列成员姓名。
 
 脱敏处理：删除厂商密钥清单、vendored 依赖与缓存，开发机绝对路径与协作者姓名已替换。
-历史版本、演示与汇报材料不在本仓库。
+历史版本、离线演示页与汇报材料不在本仓库。
 
