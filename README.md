@@ -49,5 +49,11 @@ Python 3.10+。离线查看直接打开 `靶点梳理助手_离线演示.html`�
 
 ## 发布说明
 
-脱敏后发布：删除了厂商密钥清单、vendored 依赖与缓存，开发机绝对路径与协作者姓名已替换。
+这是**三人团队项目**，团队未建公开代码仓库，开发交付以离线包形式流转；本仓库是我在其中所写代码的
+脱敏快照，用于独立查看与复跑。按团队约定不列成员姓名。
+
+脱敏处理：删除厂商密钥清单、vendored 依赖与缓存，开发机绝对路径与协作者姓名已替换。
 历史版本、演示与汇报材料不在本仓库。
+
+同期的另一个项目见 [`targetdiscovery-agent`](https://github.com/jinyu702910/targetdiscovery-agent)
+与 [`deecamp-research-agent`](https://github.com/jinyu702910/deecamp-research-agent)。
